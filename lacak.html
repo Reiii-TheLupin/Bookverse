@@ -1,0 +1,595 @@
+<!DOCTYPE html><html lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Lacak Pengiriman #BV-202505-8821 — BOOKVERSE</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-primary": "#a5d0b9",
+            "outline": "#717973",
+            "on-primary": "#ffffff",
+            "surface-container-low": "#fdf1ec",
+            "outline-variant": "#c1c8c2",
+            "secondary-container": "#fd9fa4",
+            "inverse-surface": "#352f2c",
+            "on-secondary": "#ffffff",
+            "background": "#fff8f5",
+            "secondary": "#93474d",
+            "on-tertiary": "#ffffff",
+            "surface-variant": "#ece0db",
+            "primary-fixed-dim": "#a5d0b9",
+            "on-primary-fixed-variant": "#274e3d",
+            "secondary-fixed": "#ffdada",
+            "surface-tint": "#3f6653",
+            "inverse-on-surface": "#faeee9",
+            "on-surface-variant": "#414844",
+            "on-primary-container": "#86af99",
+            "surface-dim": "#e3d8d3",
+            "tertiary-container": "#523600",
+            "on-surface": "#201a18",
+            "on-secondary-fixed": "#3d050e",
+            "surface": "#fff8f5",
+            "error": "#ba1a1a",
+            "primary-fixed": "#c1ecd4",
+            "on-secondary-container": "#783339",
+            "on-background": "#201a18",
+            "on-tertiary-container": "#d89a25",
+            "surface-bright": "#fff8f5",
+            "surface-container-high": "#f2e6e1",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-fixed-dim": "#fdba45",
+            "surface-container-highest": "#ece0db",
+            "on-secondary-fixed-variant": "#753137",
+            "tertiary-fixed": "#ffdeae",
+            "secondary-fixed-dim": "#ffb3b6",
+            "error-container": "#ffdad6",
+            "on-tertiary-fixed-variant": "#604100",
+            "primary": "#012d1d",
+            "on-error": "#ffffff",
+            "on-tertiary-fixed": "#281900",
+            "tertiary": "#352200",
+            "on-primary-fixed": "#002114",
+            "on-error-container": "#93000a",
+            "surface-container": "#f8ebe6",
+            "primary-container": "#1b4332"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "gutter": "1rem",
+            "space-md": "1rem",
+            "space-xl": "2.5rem",
+            "space-sm": "0.5rem",
+            "margin": "1rem",
+            "margin-tablet": "2rem",
+            "space-xs": "0.25rem",
+            "margin-desktop": "3rem",
+            "gutter-desktop": "1.5rem"
+          },
+          "fontFamily": {
+            "label-md": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Literata"],
+            "display-lg": ["Literata"],
+            "headline-lg": ["Literata"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Literata"],
+            "body-md": ["Plus Jakarta Sans"],
+            "title-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-md": ["Literata"],
+            "headline-sm": ["Literata"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "body-md": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .book-spine-shadow {
+      box-shadow: inset 3px 0 6px rgba(32, 26, 24, 0.14);
+    }
+    .warm-card-shadow {
+      box-shadow: 0 4px 12px rgba(32, 26, 24, 0.05), 0 1px 3px rgba(32, 26, 24, 0.03);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md min-h-screen flex flex-col antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline sticky top-0 z-40">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 h-16 md:h-20 gap-4">
+<!-- Left: Brand + Search -->
+<div class="flex items-center gap-4 lg:gap-8 flex-1 min-w-0">
+<a class="flex items-center gap-2.5 shrink-0 group" href="beranda.html"><span class="w-9 h-9 rounded-lg bg-[#1b4332] text-white flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px]">menu_book</span></span><div class="flex flex-col"><span class="font-['Literata'] font-bold text-xl text-[#1b4332] tracking-tight leading-none">BOOKVERSE</span><span class="font-['Plus_Jakarta_Sans'] text-[11px] text-[#57534e] mt-0.5 leading-tight">Tambah Ilmu dengan Baca Buku</span></div></a>
+<div class="hidden md:flex items-center flex-1 max-w-md relative">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] absolute left-3.5 pointer-events-none">search</span>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-full py-2 pl-10 pr-4 text-body-sm font-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary transition-all" placeholder="Cari judul, pengarang, penerbit, atau ISBN..." type="search">
+</div>
+</div>
+<!-- Center: Navigation Links (Desktop) -->
+<nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-7">
+<a class="text-body-md font-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="beranda.html#katalog-section">Katalog</a>
+<a class="text-body-md font-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="promo.html">Promo Pelajar</a>
+<a class="text-body-md font-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="dashboard-penjual.html">Titip Jual</a>
+<a class="text-body-md font-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="komunitas.html">Komunitas</a>
+</nav>
+<!-- Right: Trailing Icons & Profile -->
+<div class="flex items-center gap-2 md:gap-3 shrink-0">
+<button aria-label="Favorit" class="p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[22px]">favorite</span>
+</button>
+<button aria-label="Keranjang Belanja" class="p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors duration-200 relative active:scale-95" type="button">
+<span class="material-symbols-outlined text-[22px]">shopping_cart</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-secondary"></span>
+</button>
+<div class="pl-1 border-l border-outline-variant flex items-center gap-2"><button type="button" class="flex items-center gap-2 rounded-full py-1 pl-1 pr-2 hover:bg-surface-container transition-colors"><img alt="Raihan D." class="w-9 h-9 rounded-full object-cover border border-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQy2fzLSRc7PyNNH-Eju7bjak1JCUTJYq5oOTbEHDVtCcrEkDsNsodXhVAZhEHiKQP9xw7iNVK3zg8Pij3xbGUFVHAP2dl0q8V2cjwtwnlBKCDhINkIdKk-CzFzUFIV2Svp9nACQj7znxNDsWLz44xGuBUnaepDi9WeQ4mVYWuksJ3nu99WN0pPBfkryxs1x5YsekjPlr0CWVvLZejxS_ARyqeClQGk6gxALv6tZE"><span class="hidden sm:inline text-body-sm font-body-sm font-semibold text-on-surface">Raihan D.</span><span class="material-symbols-outlined text-[18px] text-on-surface-variant">expand_more</span></button></div>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 py-6 md:py-10">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="mb-6">
+<ol class="flex flex-wrap items-center gap-1.5 text-body-sm font-body-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="beranda.html">Beranda</a></li>
+<li aria-hidden="true"><span class="material-symbols-outlined text-[16px] align-middle">chevron_right</span></li>
+<li><a class="hover:text-primary transition-colors" href="profil.html">Akun Saya</a></li>
+<li aria-hidden="true"><span class="material-symbols-outlined text-[16px] align-middle">chevron_right</span></li>
+<li><a class="hover:text-primary transition-colors" href="profil.html">Riwayat Pembelian</a></li>
+<li aria-hidden="true"><span class="material-symbols-outlined text-[16px] align-middle">chevron_right</span></li>
+<li aria-current="page" class="text-primary font-semibold">Lacak Pengiriman</li>
+</ol>
+</nav>
+<!-- Order Header Card -->
+<section class="bg-surface-container-low border border-outline-variant rounded-xl p-5 md:p-7 mb-6 md:mb-8 warm-card-shadow">
+<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
+<div class="space-y-2.5">
+<div class="flex flex-wrap items-center gap-3">
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              #BV-202505-8821
+            </h1>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed border border-primary text-label-md font-label-md">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+              Sedang Dikirim oleh Kurir
+            </span>
+</div>
+<div class="flex flex-wrap items-center gap-3 pt-1">
+<button class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-surface-container-lowest border border-outline-variant hover:border-primary text-body-sm font-body-sm text-on-surface transition-all active:scale-95" id="copy-resi-btn" onclick="copyResi()" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">local_shipping</span>
+<span>SiCepat Reguler • <strong class="font-semibold">SC-9928104819</strong></span>
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant" id="copy-icon">content_copy</span>
+</button>
+<span class="hidden text-label-sm font-label-sm text-primary bg-primary-fixed px-2.5 py-1 rounded-md" id="copy-feedback">
+              Nomor resi tersalin!
+            </span>
+</div>
+</div>
+<!-- Estimasi Tiba -->
+<div class="bg-surface-container border border-outline-variant rounded-xl px-5 py-3.5 flex items-center gap-3.5 shrink-0">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed shrink-0">
+<span class="material-symbols-outlined text-[22px]">schedule</span>
+</div>
+<div>
+<p class="text-label-sm font-label-sm text-on-surface-variant">Estimasi Tiba</p>
+<p class="text-title-md font-title-md text-primary">Hari ini, 16:00 WIB</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 2-Column Main Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-gutter-desktop items-start">
+<!-- Left Column (Wider): Progress Bar + Vertical Timeline -->
+<div class="lg:col-span-8 space-y-6">
+<!-- Visualisasi Progress Bar Status Pengiriman -->
+<section class="bg-surface-container-low border border-outline-variant rounded-xl p-5 md:p-7 warm-card-shadow">
+<h2 class="font-headline-sm text-headline-sm text-on-surface mb-6">Status Perjalanan Paket</h2>
+<div class="relative">
+<!-- Connecting Track (Desktop) -->
+<div class="hidden sm:block absolute top-5 left-0 right-0 h-1 bg-surface-container-highest rounded-full mx-10">
+<div class="h-full bg-primary rounded-full w-2/3 transition-all duration-500"></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-4 gap-4 sm:gap-2 relative z-10">
+<!-- Step 1: Completed -->
+<div class="flex sm:flex-col items-center sm:text-center gap-3 sm:gap-2.5">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">check</span>
+</div>
+<div>
+<p class="text-label-md font-label-md text-on-surface">Pesanan Dibuat</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">12 Mei, 19:14</p>
+</div>
+</div>
+<!-- Step 2: Completed -->
+<div class="flex sm:flex-col items-center sm:text-center gap-3 sm:gap-2.5">
+<div class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">inventory_2</span>
+</div>
+<div>
+<p class="text-label-md font-label-md text-on-surface">Kurasi &amp; Kemas Selesai</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">13 Mei, 09:30</p>
+</div>
+</div>
+<!-- Step 3: Active -->
+<div class="flex sm:flex-col items-center sm:text-center gap-3 sm:gap-2.5">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed ring-4 ring-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">local_shipping</span>
+</div>
+<div>
+<p class="text-label-md font-label-md text-primary">Dalam Pengiriman</p>
+<p class="text-body-sm font-body-sm text-primary font-medium">Kurir menuju lokasi</p>
+</div>
+</div>
+<!-- Step 4: Pending -->
+<div class="flex sm:flex-col items-center sm:text-center gap-3 sm:gap-2.5 opacity-60">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest text-on-surface-variant border border-outline-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">home_pin</span>
+</div>
+<div>
+<p class="text-label-md font-label-md text-on-surface-variant">Tiba di Tujuan</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Estimasi 16:00</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Timeline Riwayat Perjalanan Paket (Vertikal) -->
+<section class="bg-surface-container-low border border-outline-variant rounded-xl p-5 md:p-7 warm-card-shadow">
+<div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Riwayat Perjalanan Paket</h2>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5">Klik tahapan untuk melihat detail lokasi &amp; pembaruan</p>
+</div>
+<span class="text-body-sm font-body-sm text-on-surface-variant">Pembaruan terakhir: 14:22 WIB</span>
+</div>
+<ol class="relative border-l-2 border-outline-variant ml-3 space-y-5" id="timeline-list">
+<!-- Event 1 (Latest / Active) -->
+<li class="ml-6 relative timeline-item cursor-pointer rounded-xl p-3 -my-1.5 hover:bg-surface-container transition-colors" data-detail="Gerai SiCepat Sleman Utara • Kurir: Mas Bagus (+62 812-3456-7890) • Estimasi tiba: 16:00 WIB" data-location="Jl. Kaliurang KM 6.5, Sleman, DI Yogyakarta" data-time="14 Mei 2025, 14:22 WIB">
+<span class="absolute -left-[33px] top-4 w-4 h-4 rounded-full bg-primary ring-4 ring-primary-fixed"></span>
+<div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+<h3 class="text-title-md font-title-md text-primary flex items-center gap-1.5">
+  Drop Point SiCepat Sleman
+  <span class="material-symbols-outlined text-[16px] text-on-surface-variant timeline-chevron transition-transform">expand_more</span>
+</h3>
+<time class="text-body-sm font-body-sm text-on-surface-variant">14 Mei 2025, 14:22 WIB</time>
+</div>
+<p class="text-body-md font-body-md text-on-surface mt-1">
+                Paket sedang dibawa oleh kurir (Mas Bagus • +62 812-3456-7890) menuju alamat tujuan di Pogung Kidul.
+              </p>
+<div class="timeline-detail hidden mt-3 p-3 rounded-lg bg-surface-container-lowest border border-outline-variant text-body-sm space-y-1">
+<p class="text-on-surface"><span class="font-semibold text-primary">Lokasi:</span> Jl. Kaliurang KM 6.5, Sleman, DI Yogyakarta</p>
+<p class="text-on-surface-variant"><span class="font-semibold text-on-surface">Waktu Pembaruan:</span> 14 Mei 2025, 14:22 WIB</p>
+<p class="text-on-surface-variant"><span class="font-semibold text-on-surface">Catatan:</span> Gerai SiCepat Sleman Utara • Kurir: Mas Bagus (+62 812-3456-7890)</p>
+</div>
+</li>
+<!-- Event 2 -->
+<li class="ml-6 relative timeline-item cursor-pointer rounded-xl p-3 -my-1.5 hover:bg-surface-container transition-colors" data-detail="Pusat Sortir Regional Yogyakarta • Status: Diteruskan ke gerai pengantaran" data-location="Gudang Sortir SiCepat, Ringroad Selatan, Bantul, DIY" data-time="14 Mei 2025, 07:45 WIB">
+<span class="absolute -left-[31px] top-4 w-3 h-3 rounded-full bg-outline"></span>
+<div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+<h3 class="text-title-md font-title-md text-on-surface flex items-center gap-1.5">
+  Transit Hub Yogyakarta
+  <span class="material-symbols-outlined text-[16px] text-on-surface-variant timeline-chevron transition-transform">expand_more</span>
+</h3>
+<time class="text-body-sm font-body-sm text-on-surface-variant">14 Mei 2025, 07:45 WIB</time>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">
+                Paket telah disortir di pusat transit Yogyakarta dan diteruskan ke gerai pengantaran Sleman.
+              </p>
+<div class="timeline-detail hidden mt-3 p-3 rounded-lg bg-surface-container-lowest border border-outline-variant text-body-sm space-y-1">
+<p class="text-on-surface"><span class="font-semibold text-primary">Lokasi:</span> Gudang Sortir SiCepat, Ringroad Selatan, Bantul, DIY</p>
+<p class="text-on-surface-variant"><span class="font-semibold text-on-surface">Waktu Pembaruan:</span> 14 Mei 2025, 07:45 WIB</p>
+<p class="text-on-surface-variant"><span class="font-semibold text-on-surface">Catatan:</span> Pusat Sortir Regional Yogyakarta • Diteruskan ke gerai Sleman</p>
+</div>
+</li>
+<!-- Event 3 -->
+<li class="ml-6 relative timeline-item cursor-pointer rounded-xl p-3 -my-1.5 hover:bg-surface-container transition-colors" data-detail="Penyerahan paket oleh Pustaka Sagan Klasik • Berat paket: 850 gr" data-location="Jl. Sagan Timur No. 14, Gondokusuman, Yogyakarta" data-time="13 Mei 2025, 16:10 WIB">
+<span class="absolute -left-[31px] top-4 w-3 h-3 rounded-full bg-outline"></span>
+<div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+<h3 class="text-title-md font-title-md text-on-surface flex items-center gap-1.5">
+  Dikirim dari Pustaka Sagan Klasik
+  <span class="material-symbols-outlined text-[16px] text-on-surface-variant timeline-chevron transition-transform">expand_more</span>
+</h3>
+<time class="text-body-sm font-body-sm text-on-surface-variant">13 Mei 2025, 16:10 WIB</time>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">
+                Penjual telah menyerahkan paket ke pihak ekspedisi SiCepat Reguler di Yogyakarta.
+              </p>
+<div class="timeline-detail hidden mt-3 p-3 rounded-lg bg-surface-container-lowest border border-outline-variant text-body-sm space-y-1">
+<p class="text-on-surface"><span class="font-semibold text-primary">Lokasi:</span> Jl. Sagan Timur No. 14, Gondokusuman, Yogyakarta</p>
+<p class="text-on-surface-variant"><span class="font-semibold text-on-surface">Waktu Pembaruan:</span> 13 Mei 2025, 16:10 WIB</p>
+<p class="text-on-surface-variant"><span class="font-semibold text-on-surface">Catatan:</span> Penyerahan paket oleh Pustaka Sagan Klasik • Berat: 850 gr</p>
+</div>
+</li>
+<!-- Event 4 -->
+<li class="ml-6 relative timeline-item cursor-pointer rounded-xl p-3 -my-1.5 hover:bg-surface-container transition-colors" data-detail="Kurasi fisik selesai • Kemasan: Karton Pelindung Siku + Dus Sirkular" data-location="Ruang Kurasi Pustaka Sagan Klasik, Yogyakarta" data-time="13 Mei 2025, 09:30 WIB">
+<span class="absolute -left-[31px] top-4 w-3 h-3 rounded-full bg-outline"></span>
+<div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+<h3 class="text-title-md font-title-md text-on-surface flex items-center gap-1.5">
+  Kurasi &amp; Pengemasan Selesai
+  <span class="material-symbols-outlined text-[16px] text-on-surface-variant timeline-chevron transition-transform">expand_more</span>
+</h3>
+<time class="text-body-sm font-body-sm text-on-surface-variant">13 Mei 2025, 09:30 WIB</time>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">
+                Kedua naskah lolos verifikasi kelayakan baca BOOKVERSE dan dikemas dengan pelindung sudut.
+              </p>
+<div class="timeline-detail hidden mt-3 p-3 rounded-lg bg-surface-container-lowest border border-outline-variant text-body-sm space-y-1">
+<p class="text-on-surface"><span class="font-semibold text-primary">Lokasi:</span> Ruang Kurasi Pustaka Sagan Klasik, Yogyakarta</p>
+<p class="text-on-surface-variant"><span class="font-semibold text-on-surface">Waktu Pembaruan:</span> 13 Mei 2025, 09:30 WIB</p>
+<p class="text-on-surface-variant"><span class="font-semibold text-on-surface">Catatan:</span> Kurasi fisik selesai • Karton Pelindung Siku + Dus Sirkular</p>
+</div>
+</li>
+<!-- Event 5 -->
+<li class="ml-6 relative timeline-item cursor-pointer rounded-xl p-3 -my-1.5 hover:bg-surface-container transition-colors" data-detail="Pembayaran terverifikasi via QRIS • ID Transaksi: #BV-202505-8821" data-location="Sistem Pembayaran BOOKVERSE" data-time="12 Mei 2025, 19:14 WIB">
+<span class="absolute -left-[31px] top-4 w-3 h-3 rounded-full bg-outline"></span>
+<div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1">
+<h3 class="text-title-md font-title-md text-on-surface flex items-center gap-1.5">
+  Pesanan Dibuat &amp; Dikonfirmasi
+  <span class="material-symbols-outlined text-[16px] text-on-surface-variant timeline-chevron transition-transform">expand_more</span>
+</h3>
+<time class="text-body-sm font-body-sm text-on-surface-variant">12 Mei 2025, 19:14 WIB</time>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">
+                Pembayaran terverifikasi. Pesanan diteruskan ke Pustaka Sagan Klasik.
+              </p>
+<div class="timeline-detail hidden mt-3 p-3 rounded-lg bg-surface-container-lowest border border-outline-variant text-body-sm space-y-1">
+<p class="text-on-surface"><span class="font-semibold text-primary">Lokasi:</span> Sistem Pembayaran BOOKVERSE</p>
+<p class="text-on-surface-variant"><span class="font-semibold text-on-surface">Waktu Pembaruan:</span> 12 Mei 2025, 19:14 WIB</p>
+<p class="text-on-surface-variant"><span class="font-semibold text-on-surface">Catatan:</span> Pembayaran terverifikasi via QRIS • #BV-202505-8821</p>
+</div>
+</li>
+</ol>
+</section>
+</div>
+<!-- Right Column: Package Summary, Eco Packaging, Address, CTAs -->
+<aside class="lg:col-span-4 space-y-6">
+<!-- Ringkasan Paket (2 Naskah) -->
+<section class="bg-surface-container-low border border-outline-variant rounded-xl p-5 md:p-6 warm-card-shadow">
+<div class="flex items-center justify-between mb-4">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Ringkasan Paket</h2>
+<span class="text-label-md font-label-md text-primary bg-primary-fixed px-2.5 py-0.5 rounded-full">2 Naskah</span>
+</div>
+<div class="space-y-4">
+<!-- Book 1 -->
+<div class="flex gap-3.5 pb-4 border-b border-outline-variant">
+<img alt="Sampul Bumi Manusia" class="w-16 h-24 object-cover rounded border border-outline-variant book-spine-shadow shrink-0" data-alt="Vintage Indonesian literary novel book cover for Bumi Manusia resting on warm archival cream paper, subtle linen texture, muted forest green and golden ochre typography, soft natural window lighting, tactile editorial bookshop aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYZcNVg6m_qwpCKLfA9e919IQ8yXFKRU03Vjlg4Ic1lATzhCyCkaoADfEaOso5u_cNyU-Xs3_itcUpR1Iy29Ps9iffI6iP5PgffQ5ZQv1NB6AztmcowG0x-mdS7eILejv1E4LwFyB2Qnigyk1CqtOArhcC53gLlOaO-5YGV56IcUi58adOixPfu75ENbofczfztRtc1I3a28SeIIAlauyFHugDp9S2b1BCHpc8uKk">
+<div class="min-w-0 flex-1 space-y-1">
+<h3 class="text-title-md font-title-md text-on-surface leading-snug">Bumi Manusia</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Pramoedya Ananta Toer</p>
+<div class="flex flex-wrap items-center gap-1.5 pt-1">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed border border-on-tertiary-fixed-variant text-label-sm font-label-sm">
+                    Bekas - Mulus
+                  </span>
+<span class="inline-flex items-center gap-0.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+                    Skor Kurasi 9.4/10
+                  </span>
+</div>
+</div>
+</div>
+<!-- Book 2 -->
+<div class="flex gap-3.5">
+<img alt="Sampul Cantik Itu Luka" class="w-16 h-24 object-cover rounded border border-outline-variant book-spine-shadow shrink-0" data-alt="Classic Indonesian literary fiction book cover for Cantik Itu Luka on warm aged parchment background, deep maroon and cream editorial design, soft side lighting showing paper grain, independent bookstore archive mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUoCE5dFHQ0T7-7b__1y9bXjWvx0-p9bfIut244Tgz6xRjvi0QWb9c6sjKWfUByGu5_Wm0J3CfhAe4URTG5yXfSqvUL-P-NP4_qFYmKCPDp0bXAYkiJDF-E-Zhtx17OuPOSLARq85hqOmzSzyBp0Hrh8MXxBqLmKNFFd1t1xR_vBCkV-CYUFLvMzoPRLnXrK1IPB5LPaW_Tw82-pNZWjlNgheosQvDVkpTLWSHdQw">
+<div class="min-w-0 flex-1 space-y-1">
+<h3 class="text-title-md font-title-md text-on-surface leading-snug">Cantik Itu Luka</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Eka Kurniawan</p>
+<div class="flex flex-wrap items-center gap-1.5 pt-1">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed border border-secondary text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-[12px]">edit_note</span>
+                    Bekas - Catatan
+                  </span>
+<span class="inline-flex items-center gap-0.5 text-label-sm font-label-sm text-primary">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+                    Skor Kurasi 9.1/10
+                  </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Info Kemasan Ramah Lingkungan -->
+<section class="bg-surface-container border border-outline-variant rounded-xl p-5">
+<div class="flex items-start gap-3">
+<div class="w-9 h-9 rounded-full bg-primary-fixed text-on-primary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">eco</span>
+</div>
+<div>
+<h3 class="text-title-md font-title-md text-on-surface">Kemasan Ramah Lingkungan</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">
+                Karton Pelindung Siku + Dus Sirkular bebas plastik sekali pakai untuk menjaga punggung buku tetap aman.
+              </p>
+</div>
+</div>
+</section>
+<!-- Alamat Tujuan -->
+<section class="bg-surface-container-low border border-outline-variant rounded-xl p-5 warm-card-shadow">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-[22px] mt-0.5">location_on</span>
+<div>
+<h3 class="text-label-md font-label-md text-on-surface-variant uppercase tracking-wide">Alamat Tujuan</h3>
+<p class="text-title-md font-title-md text-on-surface mt-1">Raihan Dwi Putra</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5">
+                Kos Pogung Kidul, Jl. Kaliurang KM 5.5, Sinduadi, Mlati, Sleman, DI Yogyakarta 55284
+              </p>
+</div>
+</div>
+</section>
+<!-- Action Buttons -->
+<div class="space-y-3">
+<button class="w-full py-3 px-5 rounded-lg bg-tertiary-fixed-dim hover:bg-on-tertiary-container text-on-tertiary-fixed font-label-md text-label-md flex items-center justify-center gap-2 transition-colors active:scale-95" onclick="openContactModal('kurir')" type="button">
+<span class="material-symbols-outlined text-[20px]">call</span>
+            Hubungi Kurir
+          </button>
+<button class="w-full py-3 px-5 rounded-lg bg-transparent border border-primary text-primary hover:bg-primary-fixed/40 font-label-md text-label-md flex items-center justify-center gap-2 transition-colors active:scale-95" onclick="openContactModal('penjual')" type="button">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+            Chat Penjual
+          </button>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline mt-12"><div class="w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 py-10"><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-8 border-b border-outline-variant"><div class="space-y-3"><h3 class="text-title-md font-title-md text-on-surface">Tentang BOOKVERSE</h3><ul class="space-y-2 text-body-sm font-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">Kisah Kami</a></li><li><a class="hover:text-primary transition-colors" href="#">Standar Kurasi Buku</a></li><li><a class="hover:text-primary transition-colors" href="#">Program Kemasan Sirkular</a></li><li><a class="hover:text-primary transition-colors" href="#">Karier &amp; Magang</a></li></ul></div><div class="space-y-3"><h3 class="text-title-md font-title-md text-on-surface">Jelajah Platform</h3><ul class="space-y-2 text-body-sm font-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="beranda.html#katalog-section">Katalog Naskah</a></li><li><a class="hover:text-primary transition-colors" href="promo.html">Promo Pelajar</a></li><li><a class="hover:text-primary transition-colors" href="dashboard-penjual.html">Titip Jual Buku</a></li><li><a class="hover:text-primary transition-colors" href="komunitas.html">Komunitas Pembaca</a></li></ul></div><div class="space-y-3"><h3 class="text-title-md font-title-md text-on-surface">Bantuan &amp; Kebijakan</h3><ul class="space-y-2 text-body-sm font-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="chat.html">Pusat Bantuan</a></li><li><a class="hover:text-primary transition-colors" href="#">Garansi 100% Layak Baca</a></li><li><a class="hover:text-primary transition-colors" href="#">Syarat &amp; Ketentuan</a></li><li><a class="hover:text-primary transition-colors" href="#">Kebijakan Privasi</a></li></ul></div><div class="space-y-3"><h3 class="text-title-md font-title-md text-on-surface">Dukungan Logistik &amp; Bayar</h3><ul class="space-y-2 text-body-sm font-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="lacak.html">SiCepat Reguler &amp; Cargo</a></li><li><a class="hover:text-primary transition-colors" href="lacak.html">JNE &amp; Pos Indonesia</a></li><li><a class="hover:text-primary transition-colors" href="keranjang.html">QRIS &amp; Virtual Account</a></li><li><a class="hover:text-primary transition-colors" href="lacak.html">Lacak Pengiriman</a></li></ul></div></div><div class="pt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-body-sm font-body-sm text-on-surface-variant"><p>© 2025 BOOKVERSE Indonesia. Seluruh hak cipta dilindungi.</p><p>Dibuat dengan cinta untuk pembaca buku Indonesia.</p></div></div></footer>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 bg-primary text-on-primary px-4 py-3 rounded-xl shadow-lg border border-primary-container transition-all" id="toast-notification" role="status">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+<span class="text-body-sm font-body-sm font-medium" id="toast-message">Nomor resi tersalin!</span>
+</div>
+<!-- Contact / Quick Message Modal -->
+<div aria-labelledby="modal-title" aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center bg-on-background/50 backdrop-blur-xs p-4" id="contact-modal" role="dialog">
+<div class="bg-surface-container-low border border-outline-variant rounded-xl max-w-md w-full p-6 warm-card-shadow space-y-4">
+<div class="flex items-start justify-between gap-3">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface" id="modal-title">Hubungi Kurir</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5" id="modal-subtitle">Mas Bagus • +62 812-3456-7890</p>
+</div>
+<button aria-label="Tutup modal" class="p-1.5 rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" onclick="closeContactModal()" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="flex flex-wrap gap-2" id="quick-replies"></div>
+<form class="space-y-4" id="contact-form" onsubmit="sendQuickMessage(event)">
+<div>
+<label class="block text-label-md font-label-md text-on-surface mb-1.5" for="modal-message">Pesan Cepat</label>
+<textarea class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg p-3 text-body-sm font-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary focus:border-primary" id="modal-message" placeholder="Tulis pesan Anda di sini..." required="" rows="3"></textarea>
+</div>
+<div class="flex items-center justify-end gap-2.5">
+<button class="px-4 py-2 rounded-lg border border-outline-variant text-body-sm font-body-sm font-medium text-on-surface hover:bg-surface-container transition-colors" onclick="closeContactModal()" type="button">Batal</button>
+<button class="px-5 py-2 rounded-lg bg-primary hover:bg-primary-container text-on-primary text-label-md font-label-md flex items-center gap-1.5 transition-colors active:scale-95" type="submit">
+<span class="material-symbols-outlined text-[18px]">send</span>
+          Kirim Pesan
+        </button>
+</div>
+</form>
+</div>
+</div>
+<script>
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById("toast-notification");
+      const toastMsg = document.getElementById("toast-message");
+      toastMsg.textContent = message;
+      toast.classList.remove("hidden");
+      toast.classList.add("flex");
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add("hidden");
+        toast.classList.remove("flex");
+      }, 2500);
+    }
+
+    function copyResi() {
+      const resi = "SC-9928104819";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(resi);
+      }
+      const feedback = document.getElementById("copy-feedback");
+      const icon = document.getElementById("copy-icon");
+      feedback.classList.remove("hidden");
+      icon.textContent = "check";
+      showToast("Nomor resi tersalin!");
+      setTimeout(() => {
+        feedback.classList.add("hidden");
+        icon.textContent = "content_copy";
+      }, 2200);
+    }
+
+    // Timeline item click to toggle details
+    document.querySelectorAll(".timeline-item").forEach((item) => {
+      item.addEventListener("click", () => {
+        const detail = item.querySelector(".timeline-detail");
+        const chevron = item.querySelector(".timeline-chevron");
+        const isHidden = detail.classList.contains("hidden");
+        detail.classList.toggle("hidden", !isHidden);
+        if (chevron) {
+          chevron.style.transform = isHidden ? "rotate(180deg)" : "rotate(0deg)";
+        }
+      });
+    });
+
+    // Contact Modal logic
+    const modalConfig = {
+      kurir: {
+        title: "Hubungi Kurir",
+        subtitle: "Mas Bagus (SiCepat) • +62 812-3456-7890",
+        chips: ["Saya sudah di kos, silakan masuk.", "Titipkan di pos satpam / meja depan.", "Kira-kira sampai jam berapa ya, Mas?"]
+      },
+      penjual: {
+        title: "Chat Penjual",
+        subtitle: "Pustaka Sagan Klasik • Yogyakarta",
+        chips: ["Halo, terima kasih bukunya sudah dikirim!", "Apakah kedua buku sudah termasuk pembatas buku?", "Saya ingin tanya stok naskah lainnya."]
+      }
+    };
+
+    function openContactModal(type) {
+      const config = modalConfig[type];
+      document.getElementById("modal-title").textContent = config.title;
+      document.getElementById("modal-subtitle").textContent = config.subtitle;
+      const chipsContainer = document.getElementById("quick-replies");
+      chipsContainer.innerHTML = "";
+      config.chips.forEach((text) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "text-label-sm font-label-sm px-3 py-1.5 rounded-full bg-surface-container hover:bg-primary-fixed text-on-surface border border-outline-variant transition-colors text-left";
+        btn.textContent = text;
+        btn.onclick = () => {
+          document.getElementById("modal-message").value = text;
+        };
+        chipsContainer.appendChild(btn);
+      });
+      document.getElementById("modal-message").value = "";
+      const modal = document.getElementById("contact-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeContactModal() {
+      const modal = document.getElementById("contact-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function sendQuickMessage(event) {
+      event.preventDefault();
+      const title = document.getElementById("modal-title").textContent;
+      closeContactModal();
+      showToast(`Pesan berhasil dikirim (${title})!`);
+    }
+
+    document.getElementById("contact-modal").addEventListener("click", (e) => {
+      if (e.target.id === "contact-modal") {
+        closeContactModal();
+      }
+    });
+  </script>
+
+
+
+
+</body></html>

@@ -1,0 +1,599 @@
+<!DOCTYPE html><html class="light" lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Rak Impian (Wishlist) — BOOKVERSE</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-on-surface": "#faeee9",
+            "tertiary-fixed": "#ffdeae",
+            "error-container": "#ffdad6",
+            "outline": "#717973",
+            "on-secondary-fixed": "#3d050e",
+            "inverse-surface": "#352f2c",
+            "secondary-fixed-dim": "#ffb3b6",
+            "on-surface-variant": "#414844",
+            "error": "#ba1a1a",
+            "on-secondary-container": "#783339",
+            "on-secondary-fixed-variant": "#753137",
+            "on-primary": "#ffffff",
+            "surface-tint": "#3f6653",
+            "on-surface": "#201a18",
+            "on-tertiary-fixed-variant": "#604100",
+            "on-secondary": "#ffffff",
+            "surface-container-high": "#f2e6e1",
+            "surface-container-low": "#fdf1ec",
+            "secondary-fixed": "#ffdada",
+            "surface": "#fff8f5",
+            "primary": "#012d1d",
+            "on-tertiary": "#ffffff",
+            "tertiary-fixed-dim": "#fdba45",
+            "surface-container-lowest": "#ffffff",
+            "secondary-container": "#fd9fa4",
+            "primary-fixed-dim": "#a5d0b9",
+            "on-primary-container": "#86af99",
+            "outline-variant": "#c1c8c2",
+            "surface-variant": "#ece0db",
+            "surface-dim": "#e3d8d3",
+            "on-error": "#ffffff",
+            "surface-bright": "#fff8f5",
+            "on-background": "#201a18",
+            "secondary": "#93474d",
+            "on-error-container": "#93000a",
+            "primary-container": "#1b4332",
+            "on-primary-fixed": "#002114",
+            "on-tertiary-container": "#d89a25",
+            "inverse-primary": "#a5d0b9",
+            "on-tertiary-fixed": "#281900",
+            "primary-fixed": "#c1ecd4",
+            "tertiary": "#352200",
+            "on-primary-fixed-variant": "#274e3d",
+            "surface-container-highest": "#ece0db",
+            "background": "#fff8f5",
+            "surface-container": "#f8ebe6",
+            "tertiary-container": "#523600"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin-tablet": "2rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "gutter-desktop": "1.5rem",
+            "space-lg": "1.5rem",
+            "gutter": "1rem",
+            "margin-desktop": "3rem",
+            "margin": "1rem",
+            "space-md": "1rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "label-md": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Literata"],
+            "headline-lg": ["Literata"],
+            "headline-md": ["Literata"],
+            "body-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "title-md": ["Plus Jakarta Sans"],
+            "display-lg": ["Literata"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-sm": ["Literata"],
+            "headline-lg-mobile": ["Literata"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "body-md": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "fontWeight": "600" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .book-spine-shadow {
+      box-shadow: inset 4px 0 8px rgba(32, 26, 24, 0.14), 0 4px 12px rgba(44, 38, 35, 0.08);
+    }
+    .warm-card-shadow {
+      box-shadow: 0 4px 12px rgba(44, 38, 35, 0.05), 0 1px 3px rgba(44, 38, 35, 0.03);
+    }
+    .warm-card-shadow:hover {
+      box-shadow: 0 10px 24px rgba(44, 38, 35, 0.09), 0 3px 6px rgba(44, 38, 35, 0.04);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-40 w-full bg-surface/95 backdrop-blur-sm shadow-[0_2px_10px_rgba(44,38,35,0.04)]">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 h-16 md:h-20 gap-4">
+<!-- Brand & Left Search -->
+<div class="flex items-center gap-6 flex-1 min-w-0">
+<a class="flex items-center gap-2.5 shrink-0 group" href="beranda.html"><div class="w-9 h-9 rounded-lg bg-primary-container text-on-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-[20px]">menu_book</span></div><div class="flex flex-col"><span class="font-headline-md text-xl text-[#1b4332] font-bold tracking-tight leading-none">BOOKVERSE</span><span class="text-[11px] font-body-sm text-[#57534e] mt-0.5">Tambah Ilmu dengan Baca Buku</span></div></a>
+<div class="hidden md:flex items-center relative w-full max-w-md">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] absolute left-3.5 pointer-events-none">search</span>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-full py-2 pl-10 pr-4 text-body-sm font-body-sm text-on-surface placeholder:text-on-surface-variant/70 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all" placeholder="Cari judul, pengarang, penerbit, atau ISBN..." type="text">
+</div>
+</div>
+<!-- Center/Right Navigation Links (Desktop) -->
+<nav class="hidden lg:flex items-center gap-7">
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200" href="beranda.html#katalog-section">Katalog</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200" href="promo.html">Promo Pelajar</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200" href="dashboard-penjual.html">Titip Jual</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors duration-200" href="komunitas.html">Komunitas</a>
+</nav>
+<!-- Trailing Icon Actions & Profile -->
+<div class="flex items-center gap-3 md:gap-4 shrink-0">
+<button aria-label="Wishlist" class="relative p-2 rounded-full text-primary bg-primary-fixed/40 transition-all duration-200 active:scale-95">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="absolute -top-0.5 -right-0.5 bg-secondary text-on-secondary text-label-sm font-label-sm px-1.5 py-0.2 rounded-full" id="nav-wishlist-count">12</span>
+</button>
+<button aria-label="Keranjang Belanja" class="relative p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container-high transition-all duration-200 active:scale-95">
+<span class="material-symbols-outlined text-[22px]">shopping_cart</span>
+<span class="absolute -top-0.5 -right-0.5 bg-primary text-on-primary text-label-sm font-label-sm px-1.5 py-0.2 rounded-full" id="nav-cart-count">2</span>
+</button>
+<a class="flex items-center gap-2 pl-1 pr-2 py-1 rounded-full hover:bg-surface-container-high transition-colors" href="profil.html">
+<img alt="Mahasiswa Terverifikasi" class="w-8 h-8 rounded-full object-cover border border-outline-variant" data-alt="Portrait of a friendly Indonesian male university student named Raihan Dwi Putra wearing round glasses and a casual olive linen shirt, warm natural library lighting, soft cream and deep forest green background, contemporary editorial literary aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCli1yhg1eRMxZKn74GP2m-Y-6nyfTfA_2ohu958jz_gJO2e96ouhXsPpeiPCdlIXwzgRSLXDH--3lQ4LCPLPioPDzHlg5QKbWMdZTal3E3zE5eKm9kbjrDv2QWN_ovDYX8-7GEDUthP0wQNkrB0YImEpsFYQ_L_0l_ISo_yEsy18JK97OLqTaO3xwLtUXB6aiA76BYj8oOGcsFt2G1LSxEzxzKsH2_TA7V5ajELhQ">
+<span class="hidden xl:inline text-label-md font-label-md text-primary">Raihan D.</span>
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">expand_more</span></a>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 py-6 md:py-10">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-2 text-body-sm font-body-sm text-on-surface-variant mb-6">
+<a class="hover:text-primary transition-colors" href="beranda.html">Beranda</a>
+<span class="text-outline">/</span>
+<a class="hover:text-primary transition-colors" href="profil.html">Akun Saya</a>
+<span class="text-outline">/</span>
+<span class="text-primary font-semibold">Rak Impian (Wishlist)</span>
+</nav>
+<!-- 2-Column Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+<!-- Left Sidebar (3 cols on lg) -->
+<aside class="lg:col-span-3 space-y-5">
+<!-- Profile Summary Card -->
+<div class="bg-surface-container-low border border-outline-variant/70 rounded-xl p-5 warm-card-shadow">
+<div class="flex items-center gap-3.5">
+<img class="w-14 h-14 rounded-full object-cover border-2 border-primary/20 shrink-0" data-alt="Close-up portrait of Raihan Dwi Putra, an Indonesian university student with neat hair and glasses, smiling warmly in a quiet independent bookshop, warm archival paper tones and deep forest green accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvQYMO7Rt4q9NJFRcMC4IGytzjrTYaTphcpRX_tYEaL5Z97lieH1q1isQzpTkg-dgvUmzZ3zEiKAFzyPxPrK6zUxskHHXi45fG_yGYiKUxfHefj0IuxVGHdRMwrLbW3Nt4HXtkFq4Mq6nKpTKrjlT9_sZ0961tZsRfqhw-5I3RwMegNbbSLWSW3hwM8x-ZyuPIlkYQA0uIODuQxmC6DYF-xj1cz2cWRupcqKJJml4">
+<div class="min-w-0">
+<h2 class="font-headline-sm text-headline-sm text-primary">Raihan Dwi Putra</h2>
+<div class="inline-flex items-center gap-1 mt-1 px-2 py-0.5 rounded-full bg-primary-fixed/60 text-on-primary-fixed-variant text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>Mahasiswa Terverifikasi - Cyber University</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Account Navigation Menu -->
+<nav class="bg-surface-container-low border border-outline-variant/70 rounded-xl p-2.5 warm-card-shadow space-y-1"><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-primary font-body-md text-body-md transition-colors" href="profil.html"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span>Riwayat Pembelian</span></a><a class="flex items-center justify-between px-3.5 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md transition-all" href="wishlist.html"><span class="flex items-center gap-3"><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">favorite</span><span>Rak Impian (Wishlist)</span></span><span class="px-2 py-0.5 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed text-label-sm font-label-sm" id="sidebar-wishlist-count">12</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-primary font-body-md text-body-md transition-colors" href="dashboard-penjual.html"><span class="material-symbols-outlined text-[20px]">menu_book</span><span>Titip Jual Buku Saya</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-primary font-body-md text-body-md transition-colors" href="alamat.html"><span class="material-symbols-outlined text-[20px]">location_on</span><span>Daftar Alamat Kirim</span></a><a class="flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-primary font-body-md text-body-md transition-colors" href="alamat.html"><span class="material-symbols-outlined text-[20px]">settings</span><span>Pengaturan &amp; Keamanan</span></a></nav>
+</aside>
+<!-- Right Main Content (9 cols on lg) -->
+<section class="lg:col-span-9 space-y-6">
+<!-- Header & Controls -->
+<div class="bg-surface-container-low border border-outline-variant/70 rounded-xl p-5 md:p-6 warm-card-shadow">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-outline-variant/50">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-primary">Rak Impian (Wishlist)</h1>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1"><span id="subtitle-wishlist-count">12</span> Naskah Tersimpan • Pantau ketersediaan &amp; skor kurasi buku incaranmu</p>
+</div>
+<div class="flex items-center gap-2.5 shrink-0">
+<label class="text-label-md font-label-md text-on-surface-variant" for="sort-select">Urutkan:</label>
+<select class="bg-surface-container-lowest border border-outline-variant rounded-lg pl-3.5 pr-9 py-2 text-body-sm font-body-sm text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary cursor-pointer" id="sort-select">
+<option value="newest">Terbaru Disimpan</option>
+<option value="lowest-price">Harga Terendah</option>
+</select>
+</div>
+</div>
+<!-- Filter Chips -->
+<div class="flex items-center gap-2.5 overflow-x-auto pt-4 pb-1 no-scrollbar" id="filter-chips">
+<button class="filter-chip px-4 py-2 rounded-full text-label-md font-label-md bg-primary-container text-on-primary border border-primary-container shrink-0 transition-all" data-filter="all">Semua (<span class="chip-count">12</span>)</button>
+<button class="filter-chip px-4 py-2 rounded-full text-label-md font-label-md bg-surface text-on-surface border border-outline-variant hover:border-primary shrink-0 transition-all" data-filter="available">Tersedia (<span class="chip-count">9</span>)</button>
+<button class="filter-chip px-4 py-2 rounded-full text-label-md font-label-md bg-surface text-on-surface border border-outline-variant hover:border-primary shrink-0 transition-all" data-filter="limited">Stok Terbatas (<span class="chip-count">2</span>)</button>
+<button class="filter-chip px-4 py-2 rounded-full text-label-md font-label-md bg-surface text-on-surface border border-outline-variant hover:border-primary shrink-0 transition-all" data-filter="sold">Terjual / Habis (<span class="chip-count">1</span>)</button>
+</div>
+</div>
+<!-- Wishlist Book Grid (6 Representative Books) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5" id="wishlist-grid">
+<!-- Card 1: Laskar Pelangi -->
+<article class="wishlist-card bg-surface-container-low border border-outline-variant/70 rounded-xl p-4 flex flex-col justify-between warm-card-shadow transition-all duration-200" data-order="0" data-price="45000" data-status="available">
+<div>
+<div class="flex gap-4">
+<div class="w-24 aspect-[2/3] rounded-md overflow-hidden shrink-0 book-spine-shadow bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Vintage Indonesian literary novel book cover for Laskar Pelangi by Andrea Hirata, warm archival cream paper texture, deep forest green and golden ochre typography, nostalgic independent bookshop aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCm-I70nlooyoCbm2Dh1iA0Jh6ciwsiMLPmp1qfQtGxN2q9KAYcegingeBTvvI6r84Y39TPuJokevhLsS1fWcjZD9PugW1Yuac1h9Xwu-AsLOIzJ8SVpLuslzrJWGsmjAmAmcuxEvfhiyUlrpmfevIdwiCviPWSmmZk6ybo13G3j2H928rWzEIAOdHukO6tJ9Ene_v7mE6MQ81w3PeFg0qrSzNv3jIFxGFN913WHE">
+</div>
+<div class="flex-1 min-w-0 flex flex-col justify-between">
+<div>
+<div class="flex items-start justify-between gap-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-primary-fixed text-on-primary-fixed-variant border border-primary-container/30">Tersedia</span>
+<button aria-label="Hapus dari wishlist" class="remove-btn text-on-surface-variant hover:text-error transition-colors p-1 -mr-1 -mt-1">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary leading-snug mt-1.5 line-clamp-2">Laskar Pelangi</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5">Andrea Hirata</p>
+</div>
+<div class="mt-2">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-tertiary-fixed/70 text-on-tertiary-fixed-variant border border-on-tertiary-container/40">
+                      Bekas - Mulus 9.2/10
+                    </span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-outline-variant/50 flex items-baseline gap-2">
+<span class="font-title-md text-title-md text-primary font-bold">Rp 45.000</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant line-through">Rp 89.000</span>
+</div>
+</div>
+<button class="move-to-cart-btn mt-3 w-full py-2.5 px-4 rounded-lg bg-tertiary-fixed-dim hover:bg-on-tertiary-container text-on-tertiary-fixed font-label-md text-label-md flex items-center justify-center gap-2 transition-colors active:scale-[0.98]">
+<span class="material-symbols-outlined text-[18px]">shopping_cart</span>
+<span>Pindah ke Keranjang</span>
+</button>
+</article>
+<!-- Card 2: Filosofi Teras -->
+<article class="wishlist-card bg-surface-container-low border border-outline-variant/70 rounded-xl p-4 flex flex-col justify-between warm-card-shadow transition-all duration-200" data-order="1" data-price="68000" data-status="limited">
+<div>
+<div class="flex gap-4">
+<div class="w-24 aspect-[2/3] rounded-md overflow-hidden shrink-0 book-spine-shadow bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Minimalist editorial book cover for Filosofi Teras by Henry Manampiring, warm ivory paper background with subtle charcoal serif lettering and a delicate terracotta accent, tactile independent bookshop style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_LupL2kfSNtwDWUrKIJ8JBQgM2tcK3IogSVKLxc7TLoTvE8fz9npxsa6HvxhWINSPJyqcmtRMgbxeaE9-Qr0U45l4NYH9npAmqRplaC6GJsLUMXfEA51D06cAvVJm2yJ7RdumW8OFn1BCTqPXhUaSVhVVtjF1ataYgKkIOlNMx3TENMXK9qskn67i7xkTF1NR265mYuv-Q1CcM0rXlO7p-eM-pnPjDMEBDe-P3BA">
+</div>
+<div class="flex-1 min-w-0 flex flex-col justify-between">
+<div>
+<div class="flex items-start justify-between gap-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-secondary-fixed text-on-secondary-fixed-variant border border-secondary/30">Stok 1 Tersisa</span>
+<button aria-label="Hapus dari wishlist" class="remove-btn text-on-surface-variant hover:text-error transition-colors p-1 -mr-1 -mt-1">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary leading-snug mt-1.5 line-clamp-2">Filosofi Teras</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5">Henry Manampiring</p>
+</div>
+<div class="mt-2">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-primary-fixed text-on-primary-fixed-variant border border-primary-container/40">
+                      Baru &amp; Bersih 9.8/10
+                    </span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-outline-variant/50 flex items-baseline gap-2">
+<span class="font-title-md text-title-md text-primary font-bold">Rp 68.000</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant line-through">Rp 98.000</span>
+</div>
+</div>
+<button class="move-to-cart-btn mt-3 w-full py-2.5 px-4 rounded-lg bg-tertiary-fixed-dim hover:bg-on-tertiary-container text-on-tertiary-fixed font-label-md text-label-md flex items-center justify-center gap-2 transition-colors active:scale-[0.98]">
+<span class="material-symbols-outlined text-[18px]">shopping_cart</span>
+<span>Pindah ke Keranjang</span>
+</button>
+</article>
+<!-- Card 3: Laut Bercerita -->
+<article class="wishlist-card bg-surface-container-low border border-outline-variant/70 rounded-xl p-4 flex flex-col justify-between warm-card-shadow transition-all duration-200" data-order="2" data-price="55000" data-status="limited">
+<div>
+<div class="flex gap-4">
+<div class="w-24 aspect-[2/3] rounded-md overflow-hidden shrink-0 book-spine-shadow bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Poetic Indonesian fiction book cover for Laut Bercerita by Leila S. Chudori, deep oceanic teal and warm parchment tones with classic serif typography, soft matte paper texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBx2vHd151PUaOr7DvVO4LyOhXXricV55BGan87WfIP-DVNh4SqIdIa62gdqdvOuWSqwJC_LN0zstAGALdTOrno17ZC6PjeLvLhnpFMm_hBFxT9WxssBkNSkgXm2OPV0kRZfmTNWXdQ8BnqLhIT1u9SFm0JB4gqQh23PTcaFCZhugUu2mN6FBXfwwvY_y-HjFRf_5grduHVJsHl6nOutVKms4kMW-Kr1vPDy7wCY3o">
+</div>
+<div class="flex-1 min-w-0 flex flex-col justify-between">
+<div>
+<div class="flex items-start justify-between gap-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-secondary-fixed text-on-secondary-fixed-variant border border-secondary/30">Stok 1 Tersisa</span>
+<button aria-label="Hapus dari wishlist" class="remove-btn text-on-surface-variant hover:text-error transition-colors p-1 -mr-1 -mt-1">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary leading-snug mt-1.5 line-clamp-2">Laut Bercerita</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5">Leila S. Chudori</p>
+</div>
+<div class="mt-2">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-tertiary-fixed/70 text-on-tertiary-fixed-variant border border-on-tertiary-container/40">
+                      Bekas - Mulus 9.0/10
+                    </span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-outline-variant/50 flex items-baseline gap-2">
+<span class="font-title-md text-title-md text-primary font-bold">Rp 55.000</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant line-through">Rp 105.000</span>
+</div>
+</div>
+<button class="move-to-cart-btn mt-3 w-full py-2.5 px-4 rounded-lg bg-tertiary-fixed-dim hover:bg-on-tertiary-container text-on-tertiary-fixed font-label-md text-label-md flex items-center justify-center gap-2 transition-colors active:scale-[0.98]">
+<span class="material-symbols-outlined text-[18px]">shopping_cart</span>
+<span>Pindah ke Keranjang</span>
+</button>
+</article>
+<!-- Card 4: Negeri 5 Menara -->
+<article class="wishlist-card bg-surface-container-low border border-outline-variant/70 rounded-xl p-4 flex flex-col justify-between warm-card-shadow transition-all duration-200" data-order="3" data-price="38000" data-status="available">
+<div>
+<div class="flex gap-4">
+<div class="w-24 aspect-[2/3] rounded-md overflow-hidden shrink-0 book-spine-shadow bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Classic Indonesian novel book cover for Negeri 5 Menara by A. Fuadi, warm sunset amber and deep forest green palette, architectural silhouette motif on archival paper." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqBu1xgQTdElls9p6rOQoYhT_koYKo1Zxp1e8iWcYJGnnnaAlTr-ujIq1WjBoIFb6mvudkA6xyIkyl1t8fjMcKucbBmqWRXY679MVBJTZb4ae4Hg-lp-L4AHB6jsQxF2j46gAsc-N9AdxnB4M0Iua8ZDFtR6E0qkBczzUhYSczQwJd-Fz4-pnw29Pk4MfJ2geMtdJSjItWTiBcFJ_ynByK25cOtnLEgF2Mf5_W87Y">
+</div>
+<div class="flex-1 min-w-0 flex flex-col justify-between">
+<div>
+<div class="flex items-start justify-between gap-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-primary-fixed text-on-primary-fixed-variant border border-primary-container/30">Tersedia</span>
+<button aria-label="Hapus dari wishlist" class="remove-btn text-on-surface-variant hover:text-error transition-colors p-1 -mr-1 -mt-1">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary leading-snug mt-1.5 line-clamp-2">Negeri 5 Menara</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5">A. Fuadi</p>
+</div>
+<div class="mt-2">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-secondary-fixed/70 text-on-secondary-fixed-variant border border-secondary/30">
+<span class="material-symbols-outlined text-[12px]">edit</span>
+                      Bekas - Catatan 8.4/10
+                    </span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-outline-variant/50 flex items-baseline gap-2">
+<span class="font-title-md text-title-md text-primary font-bold">Rp 38.000</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant line-through">Rp 85.000</span>
+</div>
+</div>
+<button class="move-to-cart-btn mt-3 w-full py-2.5 px-4 rounded-lg bg-tertiary-fixed-dim hover:bg-on-tertiary-container text-on-tertiary-fixed font-label-md text-label-md flex items-center justify-center gap-2 transition-colors active:scale-[0.98]">
+<span class="material-symbols-outlined text-[18px]">shopping_cart</span>
+<span>Pindah ke Keranjang</span>
+</button>
+</article>
+<!-- Card 5: Perahu Kertas -->
+<article class="wishlist-card bg-surface-container-low border border-outline-variant/70 rounded-xl p-4 flex flex-col justify-between warm-card-shadow transition-all duration-200" data-order="4" data-price="49000" data-status="available">
+<div>
+<div class="flex gap-4">
+<div class="w-24 aspect-[2/3] rounded-md overflow-hidden shrink-0 book-spine-shadow bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Artistic Indonesian romance novel cover for Perahu Kertas by Dee Lestari, delicate origami paper boat illustration on textured cream paper with soft sage and warm gold accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDCFDwBPk-LUkVBQWmoL3eJSyqh_QgyMq5vEmC2rdojptX3n_L6s430C3ej2WLfXUA7w-SZqdWkO_SoXuYsW8AbQrn1QKh55XKIjTjHdQgp9T6AF7SkBV5Xl5tl3_98lrKfreRftaNk8xcU4lmegRv7dqr6vRvAHhvjZ2zBNXBxind6HMgyN6zoI1zwVSIwz2CbhOJf9Jhj8QDqlsCqEWwDNtt6SZbHnkDHj_hoA4">
+</div>
+<div class="flex-1 min-w-0 flex flex-col justify-between">
+<div>
+<div class="flex items-start justify-between gap-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-primary-fixed text-on-primary-fixed-variant border border-primary-container/30">Tersedia</span>
+<button aria-label="Hapus dari wishlist" class="remove-btn text-on-surface-variant hover:text-error transition-colors p-1 -mr-1 -mt-1">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary leading-snug mt-1.5 line-clamp-2">Perahu Kertas</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5">Dee Lestari</p>
+</div>
+<div class="mt-2">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-tertiary-fixed/70 text-on-tertiary-fixed-variant border border-on-tertiary-container/40">
+                      Bekas - Mulus 9.1/10
+                    </span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-outline-variant/50 flex items-baseline gap-2">
+<span class="font-title-md text-title-md text-primary font-bold">Rp 49.000</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant line-through">Rp 95.000</span>
+</div>
+</div>
+<button class="move-to-cart-btn mt-3 w-full py-2.5 px-4 rounded-lg bg-tertiary-fixed-dim hover:bg-on-tertiary-container text-on-tertiary-fixed font-label-md text-label-md flex items-center justify-center gap-2 transition-colors active:scale-[0.98]">
+<span class="material-symbols-outlined text-[18px]">shopping_cart</span>
+<span>Pindah ke Keranjang</span>
+</button>
+</article>
+<!-- Card 6: Pulang -->
+<article class="wishlist-card bg-surface-container-low border border-outline-variant/70 rounded-xl p-4 flex flex-col justify-between warm-card-shadow transition-all duration-200" data-order="5" data-price="62000" data-status="available">
+<div>
+<div class="flex gap-4">
+<div class="w-24 aspect-[2/3] rounded-md overflow-hidden shrink-0 book-spine-shadow bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Literary historical fiction book cover for Pulang by Leila S. Chudori, deep maroon and vintage sepia tones with classic serif title, warm independent bookshop aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIjFS4Iz6s2Yvttl6ggHwh9Y02ZQaNG9mxpKfUkERoRxope4ovAH8C5BbIUQsmvX0C5qQJp87CcAVue7qeduwHhvHditafchJNQD4RVbz7bw4Y65NWBxoXGEs_y_9GGtAH7K7dsi1pL_YENl6TKu8Ga0NveFps40gsk8CH5bqRNGsGVUV3FEM3X_TJ1PPe71zc6mdzP1zG-Ncw6hKKJ1Q4IvxxlT19h85RG0c8-Dk">
+</div>
+<div class="flex-1 min-w-0 flex flex-col justify-between">
+<div>
+<div class="flex items-start justify-between gap-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-primary-fixed text-on-primary-fixed-variant border border-primary-container/30">Tersedia</span>
+<button aria-label="Hapus dari wishlist" class="remove-btn text-on-surface-variant hover:text-error transition-colors p-1 -mr-1 -mt-1">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary leading-snug mt-1.5 line-clamp-2">Pulang</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5">Leila S. Chudori</p>
+</div>
+<div class="mt-2">
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-label-sm font-label-sm bg-tertiary-fixed/70 text-on-tertiary-fixed-variant border border-on-tertiary-container/40">
+                      Bekas - Mulus 9.4/10
+                    </span>
+</div>
+</div>
+</div>
+<div class="mt-4 pt-3 border-t border-outline-variant/50 flex items-baseline gap-2">
+<span class="font-title-md text-title-md text-primary font-bold">Rp 62.000</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant line-through">Rp 115.000</span>
+</div>
+</div>
+<button class="move-to-cart-btn mt-3 w-full py-2.5 px-4 rounded-lg bg-tertiary-fixed-dim hover:bg-on-tertiary-container text-on-tertiary-fixed font-label-md text-label-md flex items-center justify-center gap-2 transition-colors active:scale-[0.98]">
+<span class="material-symbols-outlined text-[18px]">shopping_cart</span>
+<span>Pindah ke Keranjang</span>
+</button>
+</article>
+</div>
+<!-- Empty State -->
+<div class="hidden bg-surface-container-low border border-outline-variant/70 rounded-xl p-8 text-center warm-card-shadow" id="empty-state">
+<span class="material-symbols-outlined text-[40px] text-outline">menu_book</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-2">Tidak ada naskah di kategori ini</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">Coba pilih filter ketersediaan lain atau jelajahi katalog kami.</p>
+</div>
+<!-- Rekomendasi Serupa untuk Rak Anda -->
+<div class="pt-6 border-t border-outline-variant/60">
+<div class="flex items-center justify-between mb-4">
+<h2 class="font-headline-md text-headline-md text-primary">Rekomendasi Serupa untuk Rak Anda</h2>
+<a class="text-label-md font-label-md text-secondary hover:underline" href="#">Lihat Semua</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+<!-- Rec 1 -->
+<div class="bg-surface-container-low border border-outline-variant/70 rounded-xl p-4 flex gap-3.5 items-center warm-card-shadow">
+<div class="w-16 aspect-[2/3] rounded overflow-hidden shrink-0 book-spine-shadow bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Classic Indonesian literature book cover for Bumi Manusia by Pramoedya Ananta Toer, archival sepia paper with deep forest green and gold foil lettering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBz-1RRF9IY_9jSGdkJVYRb4Wx9mZMMaaC7NY82LOb2GMAOTCHp1OVM6XZa8494Ru5NcMBP7V5yY_AHls7yotTw1F2fNYiRdVF__XilzFMNtAygRWEXT29fmHIqgXw60ABuGQW3VE8VWDnVNRP1C-m84yMh7kEg-KmDfiAwpzcy2qS9owpk1uQrHC9yyZGlsEkRKk7RUeyY_eH7xoXD6EIxt5l4sLDGAXkv-s11G0">
+</div>
+<div class="min-w-0 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-primary truncate">Bumi Manusia</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant truncate">Pramoedya Ananta Toer</p>
+<p class="font-title-md text-title-md text-primary font-bold mt-1.5">Rp 72.000</p>
+</div>
+</div>
+<!-- Rec 2 -->
+<div class="bg-surface-container-low border border-outline-variant/70 rounded-xl p-4 flex gap-3.5 items-center warm-card-shadow">
+<div class="w-16 aspect-[2/3] rounded overflow-hidden shrink-0 book-spine-shadow bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Literary novel book cover for Cantik Itu Luka by Eka Kurniawan, vintage botanical illustration on warm cream paper with maroon serif title." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrpCLBflpqFIJRaRVKa1NdUuShZyuGfhREp1aD2qtNbsDFZ9G4YnEKtrI45bLC5ZxkiOjKZZt0AS_OLqj72FR-BThkL40uoadyekcFVK_AdC0dHXdZhUPO_8gsQbp8yYv4bu7R1Kzs7eV2MQQ7GjjP7CsWFpOfifC2htSnYSc_PX4jXo340Zqvt7C-uNISb7RDQMTrmsWZ14imw3JcGoIAt43XUERyKKyg9xcJa9g">
+</div>
+<div class="min-w-0 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-primary truncate">Cantik Itu Luka</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant truncate">Eka Kurniawan</p>
+<p class="font-title-md text-title-md text-primary font-bold mt-1.5">Rp 64.000</p>
+</div>
+</div>
+<!-- Rec 3 -->
+<div class="bg-surface-container-low border border-outline-variant/70 rounded-xl p-4 flex gap-3.5 items-center warm-card-shadow">
+<div class="w-16 aspect-[2/3] rounded overflow-hidden shrink-0 book-spine-shadow bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Modern Indonesian literary novel cover for Saman by Ayu Utami, minimalist warm terracotta and archival cream aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcmgtgzjDLzXbxRPrR8Fwd-k4FtzbLVeu7LLxl5cuSouiADCPw0nyzllb0I6ThdUIT7FXn6sAotGvafcaGifLJqBuSMmqQ5twjry2_Ja0RuYYLizJnkVVSzTOqSwwT8VI-lHq5JqRtoBxEM7nwEECLCqAyTxyQkbEV3h4UFzS7-5Ua3n4dDt4kGik9xl3Dw6P1GNKQHF92vQpiLyWyZ7w0K7KcXu4NoBIF4BWIV1Y">
+</div>
+<div class="min-w-0 flex-1">
+<h3 class="font-headline-sm text-headline-sm text-primary truncate">Saman</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant truncate">Ayu Utami</p>
+<p class="font-title-md text-title-md text-primary font-bold mt-1.5">Rp 42.000</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant mt-12"><div class="w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 py-12"><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-outline-variant/60"><div><h4 class="font-headline-sm text-headline-sm text-primary font-bold mb-4">Tentang BOOKVERSE</h4><ul class="space-y-2.5 text-body-sm font-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">Profil Perusahaan</a></li><li><a class="hover:text-primary transition-colors" href="#">Standar Kurasi Buku</a></li><li><a class="hover:text-primary transition-colors" href="#">Program Literasi Kampus</a></li><li><a class="hover:text-primary transition-colors" href="#">Karir &amp; Kolaborasi</a></li></ul></div><div><h4 class="font-headline-sm text-headline-sm text-primary font-bold mb-4">Jelajah Platform</h4><ul class="space-y-2.5 text-body-sm font-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="beranda.html#katalog-section">Katalog Buku Pilihan</a></li><li><a class="hover:text-primary transition-colors" href="promo.html">Promo Pelajar &amp; Mahasiswa</a></li><li><a class="hover:text-primary transition-colors" href="dashboard-penjual.html">Titip Jual Buku Bekas</a></li><li><a class="hover:text-primary transition-colors" href="komunitas.html">Komunitas Pembaca</a></li></ul></div><div><h4 class="font-headline-sm text-headline-sm text-primary font-bold mb-4">Bantuan &amp; Kebijakan</h4><ul class="space-y-2.5 text-body-sm font-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="chat.html">Pusat Bantuan (FAQ)</a></li><li><a class="hover:text-primary transition-colors" href="#">Garansi 100% Layak Baca</a></li><li><a class="hover:text-primary transition-colors" href="#">Syarat &amp; Ketentuan</a></li><li><a class="hover:text-primary transition-colors" href="#">Kebijakan Privasi</a></li></ul></div><div><h4 class="font-headline-sm text-headline-sm text-primary font-bold mb-4">Dukungan Logistik &amp; Bayar</h4><ul class="space-y-2.5 text-body-sm font-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" href="keranjang.html">Metode Pembayaran</a></li><li><a class="hover:text-primary transition-colors" href="lacak.html">Pengiriman Reguler &amp; Instan</a></li><li><a class="hover:text-primary transition-colors" href="lacak.html">Lacak Status Pesanan</a></li><li><a class="hover:text-primary transition-colors" href="chat.html">Hubungi Layanan Pelanggan</a></li></ul></div></div><div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-body-sm font-body-sm text-on-surface-variant"><p>© 2025 BOOKVERSE Indonesia. Seluruh hak cipta dilindungi.</p><p>Dibuat dengan cinta untuk pembaca buku Indonesia.</p></div></div></footer>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 bg-primary-container text-on-primary px-4 py-3 rounded-xl shadow-lg text-body-sm font-body-sm" id="toast">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed-dim">check_circle</span>
+<span id="toast-message">Buku dipindahkan ke keranjang!</span>
+</div>
+<script>
+    const filterChips = document.querySelectorAll('.filter-chip');
+    const grid = document.getElementById('wishlist-grid');
+    const emptyState = document.getElementById('empty-state');
+    const sortSelect = document.getElementById('sort-select');
+    const cartCountEl = document.getElementById('nav-cart-count');
+    const navWishlistCountEl = document.getElementById('nav-wishlist-count');
+    const sidebarWishlistCountEl = document.getElementById('sidebar-wishlist-count');
+    const subtitleWishlistCountEl = document.getElementById('subtitle-wishlist-count');
+    const toast = document.getElementById('toast');
+    const toastMsg = document.getElementById('toast-message');
+    let activeFilter = 'all';
+    let toastTimer;
+
+    function showToast(msg) {
+      clearTimeout(toastTimer);
+      toastMsg.textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2500);
+    }
+
+    function applyFilter() {
+      const currentCards = Array.from(grid.querySelectorAll('.wishlist-card'));
+      let visibleCount = 0;
+      currentCards.forEach(card => {
+        if (activeFilter === 'all' || card.dataset.status === activeFilter) {
+          card.style.display = 'flex';
+          visibleCount++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+      if (visibleCount === 0) {
+        emptyState.classList.remove('hidden');
+      } else {
+        emptyState.classList.add('hidden');
+      }
+    }
+
+    function decrementCounts(status) {
+      const total = Math.max(0, Number(navWishlistCountEl.textContent) - 1);
+      navWishlistCountEl.textContent = total;
+      sidebarWishlistCountEl.textContent = total;
+      subtitleWishlistCountEl.textContent = total;
+
+      const allChipCount = document.querySelector('.filter-chip[data-filter="all"] .chip-count');
+      if (allChipCount) {
+        allChipCount.textContent = Math.max(0, Number(allChipCount.textContent) - 1);
+      }
+      const statusChipCount = document.querySelector(`.filter-chip[data-filter="${status}"] .chip-count`);
+      if (statusChipCount) {
+        statusChipCount.textContent = Math.max(0, Number(statusChipCount.textContent) - 1);
+      }
+    }
+
+    filterChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        filterChips.forEach(c => {
+          c.classList.remove('bg-primary-container', 'text-on-primary', 'border-primary-container');
+          c.classList.add('bg-surface', 'text-on-surface', 'border-outline-variant');
+        });
+        chip.classList.add('bg-primary-container', 'text-on-primary', 'border-primary-container');
+        chip.classList.remove('bg-surface', 'text-on-surface', 'border-outline-variant');
+
+        activeFilter = chip.dataset.filter;
+        applyFilter();
+      });
+    });
+
+    sortSelect.addEventListener('change', () => {
+      const currentCards = Array.from(grid.querySelectorAll('.wishlist-card'));
+      const sorted = currentCards.sort((a, b) => {
+        if (sortSelect.value === 'lowest-price') {
+          return Number(a.dataset.price) - Number(b.dataset.price);
+        }
+        return Number(a.dataset.order) - Number(b.dataset.order);
+      });
+      sorted.forEach(card => grid.appendChild(card));
+    });
+
+    document.querySelectorAll('.move-to-cart-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        cartCountEl.textContent = Number(cartCountEl.textContent) + 1;
+        showToast('Naskah berhasil dipindahkan ke keranjang!');
+      });
+    });
+
+    document.querySelectorAll('.remove-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        const card = e.target.closest('.wishlist-card');
+        const status = card.dataset.status;
+        card.style.opacity = '0';
+        setTimeout(() => {
+          card.remove();
+          decrementCounts(status);
+          applyFilter();
+        }, 200);
+        showToast('Naskah dihapus dari Rak Impian.');
+      });
+    });
+  </script>
+
+
+
+
+</body></html>

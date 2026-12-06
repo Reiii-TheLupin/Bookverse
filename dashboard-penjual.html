@@ -1,0 +1,1221 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400&amp;family=Plus+Jakarta+Sans:ital,wght@0,400..700;1,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "on-error": "#ffffff",
+        "on-secondary": "#ffffff",
+        "inverse-primary": "#a5d0b9",
+        "on-primary-fixed": "#002114",
+        "error-container": "#ffdad6",
+        "primary": "#012d1d",
+        "surface-container-high": "#f2e6e1",
+        "background": "#fff8f5",
+        "on-surface": "#201a18",
+        "on-error-container": "#93000a",
+        "on-tertiary-container": "#d89a25",
+        "secondary": "#93474d",
+        "secondary-container": "#fd9fa4",
+        "on-tertiary-fixed-variant": "#604100",
+        "surface-bright": "#fff8f5",
+        "secondary-fixed-dim": "#ffb3b6",
+        "outline-variant": "#c1c8c2",
+        "inverse-on-surface": "#faeee9",
+        "surface-variant": "#ece0db",
+        "primary-container": "#1b4332",
+        "on-secondary-fixed": "#3d050e",
+        "tertiary-fixed-dim": "#fdba45",
+        "on-background": "#201a18",
+        "outline": "#717973",
+        "on-secondary-fixed-variant": "#753137",
+        "tertiary-fixed": "#ffdeae",
+        "on-secondary-container": "#783339",
+        "on-primary": "#ffffff",
+        "tertiary": "#352200",
+        "tertiary-container": "#523600",
+        "surface-container-lowest": "#ffffff",
+        "surface-container-highest": "#ece0db",
+        "surface-tint": "#3f6653",
+        "on-tertiary": "#ffffff",
+        "on-surface-variant": "#414844",
+        "primary-fixed": "#c1ecd4",
+        "surface": "#fff8f5",
+        "surface-container-low": "#fdf1ec",
+        "error": "#ba1a1a",
+        "surface-container": "#f8ebe6",
+        "secondary-fixed": "#ffdada",
+        "primary-fixed-dim": "#a5d0b9",
+        "on-primary-container": "#86af99",
+        "inverse-surface": "#352f2c",
+        "on-tertiary-fixed": "#281900",
+        "on-primary-fixed-variant": "#274e3d",
+        "surface-dim": "#e3d8d3"
+      },
+      "borderRadius": {
+        "DEFAULT": "0.25rem",
+        "lg": "0.5rem",
+        "xl": "0.75rem",
+        "full": "9999px"
+      },
+      "spacing": {
+        "space-xl": "2.5rem",
+        "space-lg": "1.5rem",
+        "gutter": "1rem",
+        "margin": "1rem",
+        "space-md": "1rem",
+        "space-sm": "0.5rem",
+        "space-xs": "0.25rem",
+        "margin-tablet": "2rem",
+        "gutter-desktop": "1.5rem",
+        "margin-desktop": "3rem"
+      },
+      "fontFamily": {
+        "body-lg": ["Plus Jakarta Sans"],
+        "headline-md": ["Literata"],
+        "headline-lg-mobile": ["Literata"],
+        "body-md": ["Plus Jakarta Sans"],
+        "body-sm": ["Plus Jakarta Sans"],
+        "title-md": ["Plus Jakarta Sans"],
+        "headline-sm": ["Literata"],
+        "display-lg": ["Literata"],
+        "label-sm": ["Plus Jakarta Sans"],
+        "headline-lg": ["Literata"],
+        "display-lg-mobile": ["Literata"],
+        "label-md": ["Plus Jakarta Sans"]
+      },
+      "fontSize": {
+        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+        "body-md": ["15px", {"lineHeight": "22px", "fontWeight": "400"}],
+        "body-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
+        "title-md": ["16px", {"lineHeight": "24px", "fontWeight": "600"}],
+        "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+        "display-lg": ["48px", {"lineHeight": "56px", "fontWeight": "600"}],
+        "label-sm": ["11px", {"lineHeight": "14px", "fontWeight": "600"}],
+        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+        "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+        "label-md": ["12px", {"lineHeight": "16px", "fontWeight": "700"}]
+      }
+    }
+  }
+};</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(44,38,35,0.06)]"><div class="h-20 max-w-7xl mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-sm shrink-0 cursor-pointer" onclick="location.href='beranda.html'"><div class="w-9 h-9 rounded-lg bg-[#1b4332] text-on-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-headline-sm">menu_book</span></div><div class="flex flex-col"><span class="font-['Literata'] font-bold text-xl tracking-tight text-[#1b4332] leading-tight">BOOKVERSE</span><span class="font-['Plus_Jakarta_Sans'] text-[11px] text-[#57534e] tracking-normal hidden sm:inline">Tambah Ilmu dengan Baca Buku</span></div></div><div class="hidden md:flex flex-1 max-w-md mx-space-md"><div class="relative w-full"><span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-title-md">search</span><input class="w-full pl-10 pr-space-md py-space-xs rounded-full bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-sm text-body-sm focus:outline-none focus:ring-1 focus:ring-primary shadow-[0_1px_3px_rgba(44,38,35,0.04)]" placeholder="Cari judul, pengarang, penerbit, atau ISBN..." type="text"></div></div><nav class="hidden xl:flex items-center gap-space-xs" data-active-classes="bg-primary text-on-primary rounded-lg"><a class="px-space-sm py-space-xs rounded font-title-md text-title-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" data-path="katalog" href="beranda.html#katalog-section">Katalog</a><a class="px-space-sm py-space-xs rounded font-title-md text-title-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" data-path="promo-pelajar" href="promo.html">Promo Pelajar</a><a class="px-space-sm py-space-xs rounded font-title-md text-title-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" data-path="titip-jual" href="dashboard-penjual.html">Titip Jual</a><a class="px-space-sm py-space-xs rounded font-title-md text-title-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" data-path="komunitas-buku" href="komunitas.html">Komunitas</a></nav><div class="flex items-center gap-space-sm shrink-0"><button onclick="location.href='wishlist.html'" aria-label="Favorit Saya" class="p-space-xs rounded-full hover:bg-surface-container-high text-on-surface-variant transition-colors"><span class="material-symbols-outlined text-headline-sm">favorite</span></button><a aria-label="Keranjang Belanja" class="relative p-space-xs rounded-full hover:bg-surface-container-high text-on-surface-variant transition-colors" data-path="keranjang" href="keranjang.html"><span class="material-symbols-outlined text-headline-sm">shopping_bag</span><span class="absolute top-0 right-0 h-4 w-4 bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-sm text-label-sm font-bold rounded-full flex items-center justify-center">3</span></a><div class="flex items-center gap-space-xs pl-space-xs cursor-pointer" onclick="location.href='profil.html'"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwSxpihGqyDp_pd__7lRpMOXQOcudOpPwz1gAOLN6zhaXuisrMC49dELmsNE9M0V7ONpBMad3dn1JhKy0F-v06goGYB24fW0r1Cxne2qEwhyr7KcGka5-rqXjejGBk_0R1MITPitKC5N_ktpxeLlWUgCBOZmquv8HCDYMN-QyDQsMPleDRzkeSqbFcSchLLHeodpPFKrBEqTHmKvmp91GuL6o22dFPjLrOGj_vv7s"><span class="hidden sm:inline font-title-md text-body-sm text-on-surface font-semibold">Raihan D.</span><span class="material-symbols-outlined text-outline text-title-md hidden sm:block">expand_more</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Breadcrumb Navigation Bar -->
+<div class="w-full bg-surface-container-low shadow-sm">
+<div class="max-w-7xl mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-sm flex items-center justify-between text-body-sm">
+<nav class="flex items-center gap-space-xs text-on-surface-variant font-body-sm">
+<a class="hover:text-primary transition-colors flex items-center gap-1" href="beranda.html">
+<span class="material-symbols-outlined text-title-md">home</span>
+<span>Beranda</span>
+</a>
+<span class="material-symbols-outlined text-outline-variant text-label-sm">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="dashboard-penjual.html">Dashboard Penjual</a>
+<span class="material-symbols-outlined text-outline-variant text-label-sm">chevron_right</span>
+<span class="font-title-md text-primary" id="breadcrumb-current">Tambah Buku Baru</span>
+</nav>
+<div class="hidden sm:flex items-center gap-space-xs text-on-surface-variant font-label-md">
+<span class="inline-block w-2 h-2 rounded-full bg-primary-fixed-dim animate-pulse"></span>
+<span>Sistem Kurasi Otomatis v2.4 Aktif</span>
+</div>
+</div>
+</div>
+<!-- Header Section: Store Welcome & Metrics Banner -->
+<section class="w-full bg-surface-container-high py-space-lg">
+<div class="max-w-7xl mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop">
+<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-space-md">
+<!-- Mitra Identity -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="px-space-xs py-0.5 rounded-full bg-primary text-on-primary font-label-sm uppercase tracking-wider">Dashboard Mitra &amp; Kurasi Buku</span>
+<span class="px-space-xs py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-label-md" style="font-variation-settings: 'FILL' 1;">verified</span>
+              Kurator Terverifikasi ⭐ 4.95
+            </span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Pustaka Sagan Klasik</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-title-md text-secondary">location_on</span>
+            Mitra Hub Sagan Yogyakarta (ID Konsinyasi: #SG-88421) • Aktif sejak Agustus 2023
+          </p>
+</div>
+<!-- Sales Balance Quick Widget -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-md min-w-[320px]">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Saldo Hasil Penjualan</span>
+<span class="font-headline-md text-headline-md text-primary font-bold">Rp 1.420.000</span>
+<span class="font-label-sm text-label-sm text-outline">Tersedia ditarik ke BCA / GoPay</span>
+</div>
+</div>
+<button class="w-full sm:w-auto px-space-md py-space-xs rounded-lg bg-primary text-on-primary font-title-md hover:bg-primary-container transition-all flex items-center justify-center gap-1 shadow-sm" id="btn-tarik-saldo" type="button">
+<span class="material-symbols-outlined text-title-md">payments</span>
+<span>Tarik Saldo</span>
+</button>
+</div>
+</div>
+<!-- Navigation Tabs -->
+<div class="mt-space-lg flex items-center gap-space-xs overflow-x-auto pb-space-xs" id="dashboard-tabs">
+<button class="dashboard-tab px-space-md py-space-sm rounded-lg bg-primary text-on-primary font-title-md text-title-md flex items-center gap-2 whitespace-nowrap shadow-sm transition-colors" data-tab="upload" type="button">
+<span class="material-symbols-outlined text-title-md">add_circle</span>
+<span>Upload Buku Baru</span>
+</button>
+<button class="dashboard-tab px-space-md py-space-sm rounded-lg bg-surface text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-title-md text-title-md flex items-center gap-2 whitespace-nowrap transition-colors" data-tab="koleksi" type="button">
+<span class="material-symbols-outlined text-title-md">library_books</span>
+<span>Koleksi Listing Aktif</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface text-label-sm" id="tab-count-koleksi">24</span>
+</button>
+<button class="dashboard-tab px-space-md py-space-sm rounded-lg bg-surface text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-title-md text-title-md flex items-center gap-2 whitespace-nowrap transition-colors" data-tab="kemas" type="button">
+<span class="material-symbols-outlined text-title-md">inventory_2</span>
+<span>Pesanan Perlu Dikemas</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-bold text-label-sm">3</span>
+</button>
+<button class="dashboard-tab px-space-md py-space-sm rounded-lg bg-surface text-on-surface-variant hover:text-on-surface hover:bg-surface-container font-title-md text-title-md flex items-center gap-2 whitespace-nowrap transition-colors" data-tab="riwayat" type="button">
+<span class="material-symbols-outlined text-title-md">receipt_long</span>
+<span>Riwayat Penjualan &amp; Saldo</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Main Content Layout (8 : 4 Grid) -->
+<main class="w-full max-w-7xl mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-start">
+<!-- LEFT COLUMN: Comprehensive Book Upload & Physical Verification Form (Span 8) -->
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<!-- TAB PANEL 1: Form Upload Buku -->
+<div id="panel-upload">
+<!-- Form Container -->
+<form class="flex flex-col gap-space-lg" id="book-upload-form" novalidate="">
+<!-- SECTION 1: Multiple Real Photos Upload -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="w-7 h-7 rounded-full bg-primary text-on-primary font-headline-sm flex items-center justify-center text-label-md">1</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary">Unggah Foto Asli Buku</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pastikan kondisi nyata fisik buku terlihat jernih dari 5 sudut penting.</p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs self-start sm:self-auto">
+<span class="px-space-xs py-1 rounded bg-primary-fixed text-on-primary-fixed-variant font-label-sm flex items-center gap-1" id="photo-status-badge">
+<span class="material-symbols-outlined text-label-md">auto_awesome</span>
+<span id="photo-count-label">5 Sudut Lengkap</span>
+</span>
+<button class="px-space-sm py-1.5 rounded-lg bg-primary text-on-primary hover:bg-primary-container font-label-md flex items-center gap-1 shadow-sm transition-colors" id="btn-upload-photo" type="button">
+<span class="material-symbols-outlined text-label-md">add_a_photo</span>
+<span>Unggah Foto Buku</span>
+</button>
+</div>
+</div>
+<!-- Curatorial Guideline Callout -->
+<div class="p-space-sm rounded-lg bg-surface-container-low flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-headline-sm shrink-0">camera_enhance</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+<strong class="text-on-surface">Panduan Kurasi:</strong> Gunakan foto asli tanpa filter berlebih atau manipulasi pencahayaan. Tunjukkan sudut asli naskah, ketebalan kertas, dan jilid agar calon pembeli merasa yakin dan bertransaksi tanpa ragu.
+              </p>
+</div>
+<!-- Upload Slots Grid -->
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-space-sm" id="photo-slots-grid">
+<!-- Slot 1: Cover Depan -->
+<div class="photo-slot flex flex-col gap-space-xs">
+<div class="relative group aspect-[3/4] rounded-lg overflow-hidden bg-surface-container shadow-sm flex flex-col items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="Clear high quality photo of a vintage Indonesian novel cover Tenggelamnya Kapal Van der Wijck with authentic aged paperback patina, cream paper tones and elegant retro typography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABLe6ggsunIZsz7IZv41LcPUdkyosgl3vDHJIKsz_yELbf8PCny28qYg17Fj0sB3dBGuQ3P23zoVJeEjD4zHTyF83Ge1c6yfxfrHEcqa6xI7tfk7sAUt2J2L3c4iA7ACLrldLbpo9IujPTLmRJR2rPPhUqmedR-xAe4cAAf_HS9Msj3iHGwn_W8ifNhsjl2egkVgAJZ0pKIrniICS89qOWxrhZEr8jMUuGcQwZVY8">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-1">
+<button aria-label="Ganti foto" class="btn-replace-photo p-1 rounded bg-surface-container-lowest text-primary hover:bg-surface" type="button"><span class="material-symbols-outlined text-body-md">sync</span></button>
+<button aria-label="Hapus foto" class="btn-delete-photo p-1 rounded bg-surface-container-lowest text-error hover:bg-error-container" type="button"><span class="material-symbols-outlined text-body-md">delete</span></button>
+</div>
+<span class="absolute top-1 right-1 px-1.5 py-0.5 rounded bg-primary text-on-primary font-label-sm text-[10px]">Utama</span>
+</div>
+<div class="text-center">
+<span class="font-title-md text-label-md text-primary block">Foto 1: Cover</span>
+<span class="font-label-sm text-outline text-[11px]">Sampul Depan</span>
+</div>
+</div>
+<!-- Slot 2: Punggung Buku -->
+<div class="photo-slot flex flex-col gap-space-xs">
+<div class="relative group aspect-[3/4] rounded-lg overflow-hidden bg-surface-container shadow-sm flex flex-col items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="Vertical close-up photo of book spine of Tenggelamnya Kapal Van der Wijck, displaying publisher logo and classic sewn binding integrity with soft warm natural studio light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZD_gg20sgo3iQwaIvGituH6KAUnhXsi04kPufO0AUFGDVUTLLotuu9upF04NJPbpIxzY5lyuJI1TLIln7z_96E9SalJr6QEKIJ09iIuuKhxWpsr2D7CyLs53TAMsBYJ3RVRiRzhA4TSnwqEO9kQU7xd5G_rA5Ndw4v7rBrstiqA2IuX7J52wHrE52tPCNxBEY1h5wGpMHoC0wRCQBwrmcV2wtgAviPPi27QU_rNc">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-1">
+<button aria-label="Ganti foto" class="btn-replace-photo p-1 rounded bg-surface-container-lowest text-primary hover:bg-surface" type="button"><span class="material-symbols-outlined text-body-md">sync</span></button>
+<button aria-label="Hapus foto" class="btn-delete-photo p-1 rounded bg-surface-container-lowest text-error hover:bg-error-container" type="button"><span class="material-symbols-outlined text-body-md">delete</span></button>
+</div>
+</div>
+<div class="text-center">
+<span class="font-title-md text-label-md text-primary block">Foto 2: Punggung</span>
+<span class="font-label-sm text-outline text-[11px]">Jilid &amp; Spine</span>
+</div>
+</div>
+<!-- Slot 3: Sisi Lembaran Kertas -->
+<div class="photo-slot flex flex-col gap-space-xs">
+<div class="relative group aspect-[3/4] rounded-lg overflow-hidden bg-surface-container shadow-sm flex flex-col items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="Angle view showing the book fore-edge paper pages with authentic aged warm golden tint and clean edge without water damages or mold." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzfWh7TgoHONfJu-FpNZ4VbNTyhBMmnWVFkEu0N-sBRHPwC2FB0UMh0_024SSj70pPti_GE7fpKGLkQ1Ny7l6CHAhC5PIV9YI4vqOqz_kw17yd1j7kj1w-SNdHKCvGfOiQuPb2ArJfydlwFC4uex6Hb3LRjgp8xBHAHvdGSJdLq_MFi5j9YwTdI-_-1xwoOAV7MMSFVBW-1xEep8SmncTnnd8vR4wG90yqsuivYs4">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-1">
+<button aria-label="Ganti foto" class="btn-replace-photo p-1 rounded bg-surface-container-lowest text-primary hover:bg-surface" type="button"><span class="material-symbols-outlined text-body-md">sync</span></button>
+<button aria-label="Hapus foto" class="btn-delete-photo p-1 rounded bg-surface-container-lowest text-error hover:bg-error-container" type="button"><span class="material-symbols-outlined text-body-md">delete</span></button>
+</div>
+</div>
+<div class="text-center">
+<span class="font-title-md text-label-md text-primary block">Foto 3: Sisi Kertas</span>
+<span class="font-label-sm text-outline text-[11px]">Edge / Kerapatan</span>
+</div>
+</div>
+<!-- Slot 4: Lembar Pertama / Catatan -->
+<div class="photo-slot flex flex-col gap-space-xs">
+<div class="relative group aspect-[3/4] rounded-lg overflow-hidden bg-surface-container shadow-sm flex flex-col items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="Open book first title page showing vintage publisher stamp and small neat handwritten signature on cream archival paper." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGRCcEFld4bvhfz33FpLuwx5j6Fa3RoH0RJk38_5uOl8XPuqehtkLIHwwSuKl9d2MFodFHrdKm0m130-eub-XoFtFkDpf8YN9OfXsTinFyn4yOttc0mouW2NqLXodMd-rKMLgjuHONHM6UKqFFySrdJnWTFM5uWlPU8mPN0z-UkG2zDh_6K7qBthqjhKh2iu3uu2uhsJmEgwIWWkue-o1dVA2DD_J6tnonDMgL9tw">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-1">
+<button aria-label="Ganti foto" class="btn-replace-photo p-1 rounded bg-surface-container-lowest text-primary hover:bg-surface" type="button"><span class="material-symbols-outlined text-body-md">sync</span></button>
+<button aria-label="Hapus foto" class="btn-delete-photo p-1 rounded bg-surface-container-lowest text-error hover:bg-error-container" type="button"><span class="material-symbols-outlined text-body-md">delete</span></button>
+</div>
+</div>
+<div class="text-center">
+<span class="font-title-md text-label-md text-primary block">Foto 4: Lembar Buka</span>
+<span class="font-label-sm text-outline text-[11px]">Cap / Tanda Tangan</span>
+</div>
+</div>
+<!-- Slot 5: Sampul Belakang -->
+<div class="photo-slot flex flex-col gap-space-xs">
+<div class="relative group aspect-[3/4] rounded-lg overflow-hidden bg-surface-container shadow-sm flex flex-col items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="Back cover view of classical Indonesian paperback book with original synopsis, barcode print, and mild natural edge shelfwear." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtEHMdUK1xNH_W9nzU8qijYjgO0OyguRrECmodX9tw42JP0fhYOZC-1hhQqPWzYf2Ci3St5wn6H9JjmKXCpvDcHWEq_Os5l9GGBlY1KnMGnaJEDwUi2PgqWaZnZHu7XWPot5ye9hSxbLAZqCgNYPSxq-eRQUMPnM9UblN0EjWuzd5m2Yr3WibCC6lupxsIJ4RrBDWWWyY9otDIHKlHzBVoq3l5yy89dScqnPIg8Fs">
+<div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-1">
+<button aria-label="Ganti foto" class="btn-replace-photo p-1 rounded bg-surface-container-lowest text-primary hover:bg-surface" type="button"><span class="material-symbols-outlined text-body-md">sync</span></button>
+<button aria-label="Hapus foto" class="btn-delete-photo p-1 rounded bg-surface-container-lowest text-error hover:bg-error-container" type="button"><span class="material-symbols-outlined text-body-md">delete</span></button>
+</div>
+</div>
+<div class="text-center">
+<span class="font-title-md text-label-md text-primary block">Foto 5: Belakang</span>
+<span class="font-label-sm text-outline text-[11px]">Sinopsis &amp; Barcode</span>
+</div>
+</div>
+</div>
+<!-- Kurator AI Validation Status -->
+<div class="p-space-xs px-space-sm rounded-lg bg-surface-container flex items-center justify-between text-body-sm">
+<div class="flex items-center gap-space-xs text-primary font-title-md">
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span id="photo-ai-status">5 dari 5 Foto Lolos Rekomendasi Resolusi AI Kurator (Skor Ketajaman: 96%)</span>
+</div>
+<button class="text-secondary hover:text-on-secondary-container font-label-md uppercase tracking-wider underline" id="btn-reset-photos" type="button">Reset 5 Foto</button>
+</div>
+</div>
+<!-- SECTION 2: Basic Book Details & Identification -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="w-7 h-7 rounded-full bg-primary text-on-primary font-headline-sm flex items-center justify-center text-label-md">2</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary">Informasi Dasar &amp; Identitas Buku</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Lengkapi metadata naskah agar terhubung dengan mesin pencari kuratorial BOOKVERSE.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Judul Lengkap -->
+<div class="md:col-span-2 flex flex-col gap-1">
+<label class="font-title-md text-title-md text-on-surface flex items-center justify-between" for="book-title">
+<span>Judul Lengkap Buku <span class="text-error">*</span></span>
+<span class="text-outline font-body-sm text-body-sm">Sesuai cover / halaman judul</span>
+</label>
+<div class="relative">
+<input class="w-full px-space-md py-space-sm rounded-lg bg-surface text-on-surface font-body-md focus:bg-surface-container-lowest focus:outline-none shadow-sm border border-transparent" id="book-title" placeholder="Contoh: Tenggelamnya Kapal Van der Wijck" required="" type="text" value="Tenggelamnya Kapal Van der Wijck">
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-primary text-title-md" id="title-valid-icon" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<span class="text-error font-label-sm hidden" id="error-book-title">Judul lengkap buku wajib diisi.</span>
+</div>
+<!-- Nama Penulis -->
+<div class="flex flex-col gap-1">
+<label class="font-title-md text-title-md text-on-surface" for="book-author">
+                  Nama Penulis / Pengarang <span class="text-error">*</span>
+</label>
+<input class="w-full px-space-md py-space-sm rounded-lg bg-surface text-on-surface font-body-md focus:bg-surface-container-lowest focus:outline-none shadow-sm border border-transparent" id="book-author" placeholder="Nama pengarang" required="" type="text" value="Buya Hamka (Prof. Dr. H. Abdul Malik Karim Amrullah)">
+<span class="text-error font-label-sm hidden" id="error-book-author">Nama penulis wajib diisi.</span>
+</div>
+<!-- Penerbit & Tahun Cetakan -->
+<div class="flex flex-col gap-1">
+<label class="font-title-md text-title-md text-on-surface" for="book-publisher">
+                  Penerbit &amp; Tahun Cetakan <span class="text-error">*</span>
+</label>
+<input class="w-full px-space-md py-space-sm rounded-lg bg-surface text-on-surface font-body-md focus:bg-surface-container-lowest focus:outline-none shadow-sm border border-transparent" id="book-publisher" placeholder="Contoh: Bulan Bintang (1982)" required="" type="text" value="Bulan Bintang (Cetakan ke-12, 1982)">
+<span class="text-error font-label-sm hidden" id="error-book-publisher">Penerbit &amp; tahun cetakan wajib diisi.</span>
+</div>
+<!-- Dropdown Genre / Kategori -->
+<div class="flex flex-col gap-1">
+<label class="font-title-md text-title-md text-on-surface" for="book-genre">
+                  Genre / Kategori Buku <span class="text-error">*</span>
+</label>
+<div class="relative">
+<select class="w-full px-space-md py-space-sm rounded-lg bg-surface text-on-surface font-body-md focus:bg-surface-container-lowest focus:outline-none appearance-none shadow-sm" id="book-genre">
+<option selected="">Sastra Klasik Indonesia</option>
+<option>Buku Teks Kuliah &amp; Akademik</option>
+<option>Filsafat &amp; Pemikiran Kritis</option>
+<option>Sejarah Nusantara &amp; Kolonial</option>
+<option>Sains &amp; Matematika</option>
+<option>Biografi &amp; Memoar</option>
+<option>Seni, Desain &amp; Arsitektur</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline pointer-events-none">expand_more</span>
+</div>
+</div>
+<!-- Input ISBN (Opsional) -->
+<div class="flex flex-col gap-1">
+<label class="font-title-md text-title-md text-on-surface flex items-center justify-between" for="book-isbn">
+<span>Nomor ISBN (Opsional)</span>
+<span class="font-label-sm text-secondary">Auto-fill data resmi</span>
+</label>
+<div class="relative">
+<input class="w-full px-space-md py-space-sm rounded-lg bg-surface text-on-surface font-body-md focus:bg-surface-container-lowest focus:outline-none shadow-sm" id="book-isbn" placeholder="Contoh: 978-602-xxx-xxx-x" type="text" value="978-979-418-055-6">
+<button class="absolute right-2 top-1/2 -translate-y-1/2 px-space-xs py-1 rounded bg-surface-container font-label-sm text-primary hover:bg-surface-container-high transition-colors" id="btn-cek-isbn" type="button">Cek ISBN</button>
+</div>
+</div>
+</div>
+</div>
+<!-- SECTION 3: Physical Condition Verification Sheet (BOOKVERSE Signature Feature) -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="w-7 h-7 rounded-full bg-secondary text-on-secondary font-headline-sm flex items-center justify-center text-label-md">3</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary">Lembar Verifikasi Kondisi Fisik</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sistem kurasi transparan BOOKVERSE untuk melindungi kepuasan pembeli.</p>
+</div>
+</div>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-md uppercase tracking-wide">Signature Standard</span>
+</div>
+<!-- Condition Level Interactive Radio Cards -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-title-md text-title-md text-on-surface">Pilih Tingkat Kondisi Utama:</span>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-sm" id="condition-radio-group">
+<!-- Condition 1: Mint -->
+<label class="cursor-pointer p-space-sm rounded-xl bg-surface hover:bg-surface-container-low transition-all shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm font-bold">10 / 10</span>
+<input class="accent-primary" name="main-condition" type="radio" value="mint">
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-primary leading-snug">Baru &amp; Segel</h3>
+<p class="font-body-sm text-body-sm text-outline mt-0.5">Sisa stok gudang belum pernah dibaca.</p>
+</div>
+</label>
+<!-- Condition 2: Collector -->
+<label class="cursor-pointer p-space-sm rounded-xl bg-surface hover:bg-surface-container-low transition-all shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm font-bold">9.0 - 9.5</span>
+<input class="accent-primary" name="main-condition" type="radio" value="kolektor">
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-primary leading-snug">Bekas - Mulus</h3>
+<p class="font-body-sm text-body-sm text-outline mt-0.5">Koleksi pribadi tanpa cacat berarti.</p>
+</div>
+</label>
+<!-- Condition 3: Sangat Layak (Selected) -->
+<label class="cursor-pointer p-space-sm rounded-xl bg-primary text-on-primary transition-all shadow-md flex flex-col gap-space-xs relative">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-sm font-bold">8.0 - 8.9</span>
+<input checked="" class="accent-tertiary-fixed-dim" name="main-condition" type="radio" value="sangat-layak">
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-on-primary leading-snug">Bekas - Sangat Layak</h3>
+<p class="font-body-sm text-body-sm text-on-primary-container mt-0.5">Teks prima, kertas menguning wajar.</p>
+</div>
+<span class="absolute -top-2 -right-2 px-2 py-0.5 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-sm text-[10px] font-bold shadow-sm">Pilihan Anda</span>
+</label>
+<!-- Condition 4: Wajar dengan Catatan -->
+<label class="cursor-pointer p-space-sm rounded-xl bg-surface hover:bg-surface-container-low transition-all shadow-sm flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm font-bold">6.5 - 7.9</span>
+<input class="accent-primary" name="main-condition" type="radio" value="catatan">
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-primary leading-snug">Bekas - Wajar</h3>
+<p class="font-body-sm text-body-sm text-outline mt-0.5">Terdapat stabilo / catatan pembaca.</p>
+</div>
+</label>
+</div>
+</div>
+<!-- Detailed Checklists -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<span class="font-title-md text-title-md text-on-surface">Detail Checklist Integritas Fisik:</span>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm bg-surface-container p-space-md rounded-xl" id="checklist-kelayakan">
+<!-- Checklist 1 -->
+<label class="flex items-start gap-space-xs cursor-pointer">
+<input checked="" class="checklist-item mt-1 w-4 h-4 rounded text-primary accent-primary" type="checkbox">
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Halaman 100% Lengkap</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tidak ada lembaran yang hilang, lepas, atau sobek parah.</span>
+</div>
+</label>
+<!-- Checklist 2 -->
+<label class="flex items-start gap-space-xs cursor-pointer">
+<input checked="" class="checklist-item mt-1 w-4 h-4 rounded text-primary accent-primary" type="checkbox">
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Kerapatan Jilid Masih Kuat</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Punggung lem/jahitan orisinal masih menyatu kokoh.</span>
+</div>
+</label>
+<!-- Checklist 3 -->
+<label class="flex items-start gap-space-xs cursor-pointer">
+<input checked="" class="checklist-item mt-1 w-4 h-4 rounded text-primary accent-primary" type="checkbox">
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Kertas Menguning Alami / Vintage Patina</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tanning wajar karena usia buku cetakan lama (1982).</span>
+</div>
+</label>
+<!-- Checklist 4 -->
+<label class="flex items-start gap-space-xs cursor-pointer">
+<input class="checklist-item mt-1 w-4 h-4 rounded text-primary accent-primary" type="checkbox">
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Bekas Lipatan Sudut (Dog-ear)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Terdapat beberapa bekas lipatan pembatas bab.</span>
+</div>
+</label>
+</div>
+<!-- Special Inscription / Stamping field -->
+<div class="mt-space-xs p-space-sm rounded-lg bg-surface-container-low flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-headline-sm">ink_pen</span>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md text-on-surface">Ada Coretan Stabilo / Cap Pemilik Eksplisit?</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Beri rincian posisi coretan agar pembeli mengetahui riwayat naskah.</span>
+</div>
+</div>
+<input class="w-full sm:w-72 px-space-sm py-space-xs rounded bg-surface text-on-surface font-body-sm focus:outline-none shadow-sm" id="seller-inscription" type="text" value="Hanya cap nama eks pemilik di lembar pembuka kosong">
+</div>
+</div>
+<!-- Textarea: Honest Seller Notes -->
+<div class="flex flex-col gap-1">
+<label class="font-title-md text-title-md text-on-surface flex items-center justify-between" for="seller-story">
+<span>Catatan Kejujuran Penjual / Deskripsi Khusus</span>
+<span class="font-body-sm text-body-sm text-outline" id="story-char-count">414 / 600 karakter</span>
+</label>
+<textarea class="w-full p-space-md rounded-lg bg-surface text-on-surface font-body-md focus:bg-surface-container-lowest focus:outline-none shadow-sm leading-relaxed" id="seller-story" maxlength="600" placeholder="Ceritakan riwayat buku ini dengan hangat dan jujur..." rows="4">Buku karya legendaris Buya Hamka edisi terbitan Bulan Bintang tahun 1982. Seluruh halaman teks bersih dari coretan spidol maupun stabilo. Kertas sudah menguning khas buku lawas (vintage patina) yang aromanya harum khas perpustakaan tua. Hanya ada cap nama kecil milik kakek saya di halaman flyleaf pertama. Sangat layak untuk koleksi maupun bacaan santai penikmat roman klasik Indonesia.</textarea>
+</div>
+<!-- Live Curation Score Preview Bar -->
+<div class="p-space-md rounded-xl bg-surface-container-low border border-outline-variant/40 flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-title-md" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-title-md text-title-md text-primary">Preview Skor Kurasi Otomatis</span>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-primary text-on-primary font-label-md font-bold" id="curation-score-badge">96 / 100 (Sangat Layak)</span>
+</div>
+<div class="w-full h-2.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary transition-all duration-300 rounded-full" id="curation-score-bar" style="width: 96%;"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="curation-score-note">Kelengkapan foto (5/5), metadata naskah, dan transparansi kondisi fisik memenuhi standar kurasi utama BOOKVERSE.</p>
+</div>
+</div>
+<!-- SECTION 4: Pricing & Smart Market Estimator -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="w-7 h-7 rounded-full bg-primary text-on-primary font-headline-sm flex items-center justify-center text-label-md">4</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary">Penentuan Harga &amp; Estimasi Pasar</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Gunakan data transaksi buku serupa di platform untuk rekomendasi harga terbaik.</p>
+</div>
+</div>
+<!-- Smart Estimator Calculator Box -->
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-space-md">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<!-- Banderol Asli -->
+<div class="flex flex-col gap-1">
+<label class="font-title-md text-title-md text-on-surface" for="original-price">Harga Buku Baru / Banderol Toko</label>
+<div class="relative">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 font-title-md text-outline">Rp</span>
+<input class="w-full pl-10 pr-space-md py-space-sm rounded-lg bg-surface text-on-surface font-title-md focus:outline-none shadow-sm" id="original-price" type="text" value="85.000">
+</div>
+<span class="font-label-sm text-outline">Referensi cetakan terkini di toko buku besar</span>
+</div>
+<!-- Harga Jual Mitra -->
+<div class="flex flex-col gap-1">
+<label class="font-title-md text-title-md text-primary flex items-center justify-between" for="seller-price">
+<span>Harga Jual Anda <span class="text-error">*</span></span>
+<span class="font-label-sm text-secondary font-bold" id="discount-badge">Hemat 43%</span>
+</label>
+<div class="relative">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 font-title-md text-primary font-bold">Rp</span>
+<input class="w-full pl-10 pr-space-md py-space-sm rounded-lg bg-surface-container-lowest text-primary font-headline-sm font-bold focus:outline-none shadow-sm border border-transparent" id="seller-price" required="" type="text" value="48.000">
+</div>
+<span class="font-label-sm text-on-surface-variant" id="net-income-text">Estimasi pendapatan bersih: <strong>Rp 44.160</strong> (Biaya platform kurasi 8%)</span>
+<span class="text-error font-label-sm hidden" id="error-seller-price">Harga jual harus lebih dari Rp 5.000.</span>
+</div>
+</div>
+<!-- Smart Recommendation Badge -->
+<div class="p-space-sm rounded-lg bg-surface-container-highest flex items-start gap-space-sm text-primary">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-headline-sm shrink-0" style="font-variation-settings: 'FILL' 1;">recommend</span>
+<p class="font-body-sm text-body-sm leading-relaxed" id="smart-price-recommendation">
+<strong>✨ Harga Kompetitif &amp; Teruji:</strong> Penawaran Anda <span class="font-bold">43% lebih hemat</span> dari harga baru. Berdasarkan algoritma pembeli aktif BOOKVERSE di Yogyakarta &amp; Jakarta, judul ini diprediksi laku dalam kurun waktu <strong>kurang dari 48 jam!</strong>
+</p>
+</div>
+</div>
+<!-- Additional Curatorial Checkboxes -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<label class="flex items-center gap-space-xs cursor-pointer p-space-xs rounded-lg hover:bg-surface-container transition-colors">
+<input checked="" class="w-4 h-4 rounded text-primary accent-primary" type="checkbox">
+<span class="font-body-md text-body-md text-on-surface">Sediakan Opsi Ambil di Hub Offline (Click &amp; Collect Hub Sagan Yogyakarta - Bebas Ongkir)</span>
+</label>
+<label class="flex items-center gap-space-xs cursor-pointer p-space-xs rounded-lg hover:bg-surface-container transition-colors">
+<input checked="" class="w-4 h-4 rounded text-primary accent-primary" type="checkbox">
+<span class="font-body-md text-body-md text-on-surface">Berikan Bonus Sampul Plastik Baru Gratis &amp; Pembatas Buku BOOKVERSE Ramah Lingkungan</span>
+</label>
+</div>
+</div>
+<!-- Bottom Action Buttons -->
+<div class="flex flex-col sm:flex-row items-center justify-end gap-space-sm pt-space-sm pb-space-lg">
+<button class="w-full sm:w-auto px-space-lg py-space-sm rounded-lg bg-surface-container-high text-primary hover:bg-surface-container-highest font-title-md transition-colors flex items-center justify-center gap-2" id="btn-save-draft" type="button">
+<span class="material-symbols-outlined text-title-md">bookmark</span>
+<span>Simpan sebagai Draf</span>
+</button>
+<button class="w-full sm:w-auto px-space-xl py-space-sm rounded-lg bg-tertiary-fixed-dim text-on-tertiary-fixed font-title-md hover:bg-tertiary-fixed transition-all flex items-center justify-center gap-2 shadow-md hover:shadow-lg" id="btn-submit-curation" type="submit">
+<span class="material-symbols-outlined text-title-md" style="font-variation-settings: 'FILL' 1;">publish</span>
+<span>Ajukan Kurasi &amp; Tayangkan</span>
+</button>
+</div>
+</form>
+</div>
+<!-- TAB PANEL 2: Daftar Buku yang Sedang Dititip-Jualkan (Hidden by default) -->
+<div class="hidden flex-col gap-space-md" id="panel-consignment">
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary" id="consignment-panel-title">Koleksi Buku Dititip-Jualkan</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pantau status kurasi, penayangan, dan pengiriman buku Anda secara real-time.</p>
+</div>
+<button class="px-space-md py-space-xs rounded-lg bg-primary text-on-primary font-title-md text-body-sm flex items-center gap-1 self-start sm:self-auto" id="btn-back-to-upload" type="button">
+<span class="material-symbols-outlined text-title-md">add</span>
+<span>Tambah Buku Baru</span>
+</button>
+</div>
+<!-- Filter Status Pills -->
+<div class="flex flex-wrap items-center gap-space-xs" id="consignment-filter-pills">
+<button class="consignment-filter px-space-sm py-1 rounded-full bg-primary text-on-primary font-label-md transition-colors" data-status="all" type="button">Semua (5)</button>
+<button class="consignment-filter px-space-sm py-1 rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high font-label-md transition-colors" data-status="Aktif" type="button">Aktif di Katalog</button>
+<button class="consignment-filter px-space-sm py-1 rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high font-label-md transition-colors" data-status="Kurasi" type="button">Proses Kurasi</button>
+<button class="consignment-filter px-space-sm py-1 rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high font-label-md transition-colors" data-status="Kemas" type="button">Perlu Dikemas</button>
+<button class="consignment-filter px-space-sm py-1 rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high font-label-md transition-colors" data-status="Terjual" type="button">Terjual &amp; Selesai</button>
+</div>
+<!-- Consignment List Container -->
+<div class="flex flex-col gap-space-sm" id="consignment-list-container"></div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Guidelines, Mini Stats & Live Shop Collection (Span 4) -->
+<div class="lg:col-span-4 flex flex-col gap-space-md lg:sticky lg:top-24">
+<!-- WIDGET 1: Tips Sukses Menjual Buku Bekas Cepat -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs text-primary">
+<span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Tips Kurator: Cepat Laku</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Buku bekas berkualitas selalu dinanti para pembaca setia. Terapkan 4 kebiasaan ini:</p>
+<div class="flex flex-col gap-space-sm mt-space-xs">
+<div class="flex items-start gap-space-xs">
+<span class="w-6 h-6 rounded-full bg-surface-container text-primary font-bold text-label-sm flex items-center justify-center shrink-0">1</span>
+<div>
+<h4 class="font-title-md text-label-md text-on-surface">Pencahayaan Alami (Siang Hari)</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Foto di dekat jendela agar warna asli kertas tidak bias oleh lampu ruangan.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-xs">
+<span class="w-6 h-6 rounded-full bg-surface-container text-primary font-bold text-label-sm flex items-center justify-center shrink-0">2</span>
+<div>
+<h4 class="font-title-md text-label-md text-on-surface">Jujur Soal Noda &amp; Coretan</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Penjual transparan memiliki tingkat ulasan bintang lima 98% lebih tinggi.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-xs">
+<span class="w-6 h-6 rounded-full bg-surface-container text-primary font-bold text-label-sm flex items-center justify-center shrink-0">3</span>
+<div>
+<h4 class="font-title-md text-label-md text-on-surface">Harga Bersahabat untuk Pelajar</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pemberian diskon 35% - 50% dari harga baru menjamin rotasi buku lebih kencang.</p>
+</div>
+</div>
+<div class="flex items-start gap-space-xs">
+<span class="w-6 h-6 rounded-full bg-surface-container text-primary font-bold text-label-sm flex items-center justify-center shrink-0">4</span>
+<div>
+<h4 class="font-title-md text-label-md text-on-surface">Kemas Rapi &amp; Tebal</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Gunakan karton selongsong atau lapisan kardus bekas agar sudut buku tidak terbentur.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- WIDGET 2: Ringkasan Listing Aktif Toko Anda -->
+<div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-primary">Listing Toko Anda</h3>
+<span class="font-label-sm text-secondary font-semibold">24 Aktif</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pantau minat pembeli langsung dari katalog:</p>
+<!-- Quick Mini Filter -->
+<div class="flex items-center gap-1" id="sidebar-listing-filters">
+<button class="sidebar-filter px-2.5 py-1 rounded-full bg-primary text-on-primary font-label-sm transition-colors" data-status="all" type="button">Semua</button>
+<button class="sidebar-filter px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high font-label-sm transition-colors" data-status="Aktif" type="button">Aktif</button>
+<button class="sidebar-filter px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high font-label-sm transition-colors" data-status="Kemas" type="button">Kemas</button>
+</div>
+<div class="flex flex-col gap-space-sm mt-space-xs" id="sidebar-listing-items">
+<!-- Book 1 -->
+<div class="sidebar-listing-item p-space-xs rounded-lg bg-surface flex items-center justify-between gap-space-xs" data-status="Aktif">
+<div class="flex items-center gap-space-xs min-w-0">
+<div class="w-10 h-14 rounded overflow-hidden bg-surface-container shrink-0">
+<img class="w-full h-full object-cover" data-alt="Miniature book cover of Bumi Manusia by Pramoedya Ananta Toer vintage edition with deep green tone." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEOmDPKVeBKfWlaJ9iDXqal2dkB82h8su9ECjuaq4nAM5LauNyPgt8ka2LM5lKaMhZsWxh6ZaVHWVlBL4X_nOnh4Ld9tz-S2jvpI3Jy3vi1ayjU8SDPilFjdX7lmmh10Pg0j7X4-U4U_SR3tQgFFWbVpJD2m9woaFQpfivhDRofvggYi_2Un5cPGF9qMsJll_c5DXt6NqpiN34IduEmyjmG8AHIp4LbLNXzRee-A0">
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-body-md text-primary font-bold truncate">Bumi Manusia</span>
+<span class="font-body-sm text-body-sm text-secondary font-semibold">Rp 65.000</span>
+<span class="font-label-sm text-outline text-[11px]">Dilihat 342x • 3 di keranjang</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm shrink-0">Aktif</span>
+</div>
+<!-- Book 2 -->
+<div class="sidebar-listing-item p-space-xs rounded-lg bg-surface flex items-center justify-between gap-space-xs" data-status="Aktif">
+<div class="flex items-center gap-space-xs min-w-0">
+<div class="w-10 h-14 rounded overflow-hidden bg-surface-container shrink-0">
+<img class="w-full h-full object-cover" data-alt="Miniature book cover of Cantik Itu Luka by Eka Kurniawan modern literary classic cover." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2vvKBQT8zOdJkdZwj5b2_9IIMHT6jYS0ah3uFYiJTwIRjQJAEkgejKtbd2cLOlt0M1n8PvGQar_L5dRXYVRg-UyaSE0VqXMVLvJoeZqzoMsBNQE0_GSiZyKQBS3_Vew4Yka_k95e0S9xzSRae_2VQxx7AFyKmnQdDzUYhiUwTgO1tEXAya6NIjSQKh_2fXjVhbPHs0fHfgHKylGVZhlVOehNtobfywchhEf__gtA">
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-body-md text-primary font-bold truncate">Cantik Itu Luka</span>
+<span class="font-body-sm text-body-sm text-secondary font-semibold">Rp 60.000</span>
+<span class="font-label-sm text-outline text-[11px]">Dilihat 189x • 1 di keranjang</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm shrink-0">Aktif</span>
+</div>
+<!-- Book 3 -->
+<div class="sidebar-listing-item p-space-xs rounded-lg bg-surface flex items-center justify-between gap-space-xs" data-status="Kemas">
+<div class="flex items-center gap-space-xs min-w-0">
+<div class="w-10 h-14 rounded overflow-hidden bg-surface-container shrink-0">
+<img class="w-full h-full object-cover" data-alt="Miniature book cover of Max Havelaar by Multatuli classic paperback edition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsCXM6GdcqSSCeV36kAG2MUxCsnfoby8vYFzVqAvPinwCfHvKRXx3_RkSC2YS-ezD4rHthd7H7SSNbc4g9gMJfZptPIwcQiG5T1B1PnFcfS6dNr8mgSWdIHYVlDrm_P6gqKdNR5u87YzmtwyVAROWIq-c9AhTi_KPsMHeHIjU5nQRO4JjdoOKAjVrmFVLvo_iLDb80MQrP_z3FXCWxqJjb8K7e51Gj-aVYfZj0sbo">
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-title-md text-body-md text-primary font-bold truncate">Max Havelaar</span>
+<span class="font-body-sm text-body-sm text-secondary font-semibold">Rp 64.000</span>
+<span class="font-label-sm text-outline text-[11px]">Terjual ke Sleman</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm shrink-0">Kemas</span>
+</div>
+</div>
+<button class="mt-space-xs text-center py-space-xs rounded-lg bg-surface-container hover:bg-surface-container-high text-primary font-title-md text-body-sm transition-colors block w-full" id="btn-lihat-semua-koleksi" type="button">
+            Lihat Semua 24 Koleksi Toko →
+          </button>
+</div>
+<!-- WIDGET 3: Dukungan Kurator Offline Hub -->
+<div class="p-space-lg rounded-xl bg-primary text-on-primary shadow-md flex flex-col gap-space-sm relative overflow-hidden">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-headline-sm" style="font-variation-settings: 'FILL' 1;">storefront</span>
+<h3 class="font-headline-sm text-headline-sm text-on-primary">Dukungan Hub Offline</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-primary-container leading-relaxed">
+            Punya lebih dari <strong>20 buku koleksi</strong> dan repot memotret satu per satu?
+          </p>
+<p class="font-body-sm text-body-sm text-on-primary/90 leading-relaxed">
+            Bawa tumpukan naskah Anda langsung ke <strong>Offline Hub Sagan (Yogya)</strong> atau <strong>Hub Blok M (Jakarta)</strong>. Tim kurator BOOKVERSE siap membantu kurasi fisik, foto profesional, dan pengemasan secara gratis!
+          </p>
+<div class="pt-space-xs flex items-center justify-between">
+<a class="inline-flex items-center gap-1 font-title-md text-label-md text-tertiary-fixed hover:underline" href="komunitas.html">
+<span>Jadwalkan Drop-off Buku</span>
+<span class="material-symbols-outlined text-title-md">arrow_forward</span>
+</a>
+<span class="material-symbols-outlined text-4xl text-on-primary/10 absolute -bottom-2 -right-2 pointer-events-none">menu_book</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+<!-- Success Modal -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-on-surface/50 backdrop-blur-sm p-4" id="success-modal">
+<div class="bg-surface-container-lowest rounded-2xl shadow-xl max-w-md w-full p-space-lg flex flex-col gap-space-md animate-[fadeIn_0.2s_ease-out]">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded-full bg-primary-fixed text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-headline-md" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<button aria-label="Tutup modal" class="p-1 rounded-full hover:bg-surface-container text-outline" id="btn-close-modal" type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">Naskah Berhasil Diajukan!</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Buku Anda telah masuk ke antrean kurasi otomatis BOOKVERSE dan siap ditayangkan di katalog.</p>
+</div>
+<div class="bg-surface-container-low p-space-md rounded-xl flex flex-col gap-1.5 text-body-sm" id="modal-summary">
+<!-- Populated by JS -->
+</div>
+<div class="flex items-center justify-end gap-space-xs pt-space-xs">
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container text-on-surface font-title-md hover:bg-surface-container-high transition-colors" id="btn-modal-tutup" type="button">Tutup</button>
+<button class="px-space-md py-space-xs rounded-lg bg-primary text-on-primary font-title-md hover:bg-primary-container transition-colors" id="btn-modal-lihat-koleksi" type="button">Lihat di Koleksi</button>
+</div>
+</div>
+</div>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 hidden items-center gap-space-xs px-space-md py-space-sm rounded-xl bg-inverse-surface text-inverse-on-surface shadow-lg font-body-sm" id="toast-notification">
+<span class="material-symbols-outlined text-primary-fixed-dim text-title-md" id="toast-icon">info</span>
+<span id="toast-message">Notifikasi</span>
+</div>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    // --- Toast Helper ---
+    const toastEl = document.getElementById('toast-notification');
+    const toastMsg = document.getElementById('toast-message');
+    const toastIcon = document.getElementById('toast-icon');
+    let toastTimer;
+
+    function showToast(message, iconName = 'check_circle') {
+      toastMsg.textContent = message;
+      toastIcon.textContent = iconName;
+      toastEl.classList.remove('hidden');
+      toastEl.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toastEl.classList.add('hidden');
+        toastEl.classList.remove('flex');
+      }, 3200);
+    }
+
+    // --- 1. Interactive Physical Condition Radio Cards ---
+    const radioContainer = document.getElementById('condition-radio-group');
+    if (radioContainer) {
+      const labels = radioContainer.querySelectorAll('label');
+      labels.forEach(label => {
+        label.addEventListener('click', () => {
+          labels.forEach(l => {
+            l.classList.remove('bg-primary', 'text-on-primary', 'shadow-md');
+            l.classList.add('bg-surface', 'text-on-surface');
+            const title = l.querySelector('h3');
+            if (title) { title.classList.remove('text-on-primary'); title.classList.add('text-primary'); }
+            const desc = l.querySelector('p');
+            if (desc) { desc.classList.remove('text-on-primary-container'); desc.classList.add('text-outline'); }
+            const badge = l.querySelector('span.absolute');
+            if (badge) badge.remove();
+          });
+
+          label.classList.remove('bg-surface', 'text-on-surface');
+          label.classList.add('bg-primary', 'text-on-primary', 'shadow-md');
+          const activeTitle = label.querySelector('h3');
+          if (activeTitle) { activeTitle.classList.remove('text-primary'); activeTitle.classList.add('text-on-primary'); }
+          const activeDesc = label.querySelector('p');
+          if (activeDesc) { activeDesc.classList.remove('text-outline'); activeDesc.classList.add('text-on-primary-container'); }
+
+          const selectedTag = document.createElement('span');
+          selectedTag.className = 'absolute -top-2 -right-2 px-2 py-0.5 rounded-full bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-sm text-[10px] font-bold shadow-sm';
+          selectedTag.innerText = 'Pilihan Anda';
+          label.appendChild(selectedTag);
+
+          updateCurationScore();
+        });
+      });
+    }
+
+    // --- 2. Photo Upload Simulation ---
+    const photoGrid = document.getElementById('photo-slots-grid');
+    const btnUploadPhoto = document.getElementById('btn-upload-photo');
+    const btnResetPhotos = document.getElementById('btn-reset-photos');
+    const photoCountLabel = document.getElementById('photo-count-label');
+    const photoAiStatus = document.getElementById('photo-ai-status');
+    let activePhotoCount = 5;
+
+    const samplePhotos = [
+      'https://lh3.googleusercontent.com/aida-public/AB6AXuABLe6ggsunIZsz7IZv41LcPUdkyosgl3vDHJIKsz_yELbf8PCny28qYg17Fj0sB3dBGuQ3P23zoVJeEjD4zHTyF83Ge1c6yfxfrHEcqa6xI7tfk7sAUt2J2L3c4iA7ACLrldLbpo9IujPTLmRJR2rPPhUqmedR-xAe4cAAf_HS9Msj3iHGwn_W8ifNhsjl2egkVgAJZ0pKIrniICS89qOWxrhZEr8jMUuGcQwZVY8',
+      'https://lh3.googleusercontent.com/aida-public/AB6AXuBZD_gg20sgo3iQwaIvGituH6KAUnhXsi04kPufO0AUFGDVUTLLotuu9upF04NJPbpIxzY5lyuJI1TLIln7z_96E9SalJr6QEKIJ09iIuuKhxWpsr2D7CyLs53TAMsBYJ3RVRiRzhA4TSnwqEO9kQU7xd5G_rA5Ndw4v7rBrstiqA2IuX7J52wHrE52tPCNxBEY1h5wGpMHoC0wRCQBwrmcV2wtgAviPPi27QU_rNc',
+      'https://lh3.googleusercontent.com/aida-public/AB6AXuDzfWh7TgoHONfJu-FpNZ4VbNTyhBMmnWVFkEu0N-sBRHPwC2FB0UMh0_024SSj70pPti_GE7fpKGLkQ1Ny7l6CHAhC5PIV9YI4vqOqz_kw17yd1j7kj1w-SNdHKCvGfOiQuPb2ArJfydlwFC4uex6Hb3LRjgp8xBHAHvdGSJdLq_MFi5j9YwTdI-_-1xwoOAV7MMSFVBW-1xEep8SmncTnnd8vR4wG90yqsuivYs4'
+    ];
+
+    function updatePhotoStatusUI() {
+      const slots = photoGrid.querySelectorAll('.photo-slot');
+      activePhotoCount = slots.length;
+      photoCountLabel.textContent = activePhotoCount >= 5 ? `${activePhotoCount} Sudut Lengkap` : `${activePhotoCount} / 5 Foto`;
+      const sharpness = Math.min(99, 86 + activePhotoCount * 2);
+      photoAiStatus.textContent = `${activePhotoCount} dari 5 Foto Lolos Rekomendasi Resolusi AI Kurator (Skor Ketajaman: ${sharpness}%)`;
+      updateCurationScore();
+    }
+
+    if (btnUploadPhoto && photoGrid) {
+      btnUploadPhoto.addEventListener('click', () => {
+        const currentCount = photoGrid.querySelectorAll('.photo-slot').length;
+        const newIndex = currentCount + 1;
+        const imgSrc = samplePhotos[currentCount % samplePhotos.length];
+        const slot = document.createElement('div');
+        slot.className = 'photo-slot flex flex-col gap-space-xs';
+        slot.innerHTML = `
+          <div class="relative group aspect-[3/4] rounded-lg overflow-hidden bg-surface-container shadow-sm flex flex-col items-center justify-center">
+            <img class="w-full h-full object-cover" alt="Foto tambahan buku ${newIndex}" src="${imgSrc}"/>
+            <div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-1">
+              <button aria-label="Ganti foto" class="btn-replace-photo p-1 rounded bg-surface-container-lowest text-primary hover:bg-surface" type="button"><span class="material-symbols-outlined text-body-md">sync</span></button>
+              <button aria-label="Hapus foto" class="btn-delete-photo p-1 rounded bg-surface-container-lowest text-error hover:bg-error-container" type="button"><span class="material-symbols-outlined text-body-md">delete</span></button>
+            </div>
+            <span class="absolute top-1 right-1 px-1.5 py-0.5 rounded bg-secondary text-on-secondary font-label-sm text-[10px]">Baru</span>
+          </div>
+          <div class="text-center">
+            <span class="font-title-md text-label-md text-primary block">Foto ${newIndex}: Detail</span>
+            <span class="font-label-sm text-outline text-[11px]">Unggahan Baru</span>
+          </div>
+        `;
+        photoGrid.appendChild(slot);
+        updatePhotoStatusUI();
+        showToast(`Foto ${newIndex} berhasil ditambahkan ke preview!`);
+      });
+
+      photoGrid.addEventListener('click', (e) => {
+        const delBtn = e.target.closest('.btn-delete-photo');
+        const repBtn = e.target.closest('.btn-replace-photo');
+        if (delBtn) {
+          const slot = delBtn.closest('.photo-slot');
+          if (photoGrid.querySelectorAll('.photo-slot').length <= 1) {
+            showToast('Minimal harus ada 1 foto utama buku.', 'warning');
+            return;
+          }
+          slot.remove();
+          updatePhotoStatusUI();
+          showToast('Foto dihapus dari daftar.', 'delete');
+        } else if (repBtn) {
+          const slot = repBtn.closest('.photo-slot');
+          const img = slot.querySelector('img');
+          const randomSrc = samplePhotos[Math.floor(Math.random() * samplePhotos.length)];
+          img.src = randomSrc;
+          showToast('Foto berhasil diperbarui.', 'sync');
+        }
+      });
+    }
+
+    if (btnResetPhotos) {
+      btnResetPhotos.addEventListener('click', () => {
+        showToast('Batch 5 foto utama telah disinkronkan ulang.', 'auto_awesome');
+      });
+    }
+
+    // --- 3. Dynamic Price Calculation & Form Validation & Curation Score ---
+    const titleInput = document.getElementById('book-title');
+    const authorInput = document.getElementById('book-author');
+    const publisherInput = document.getElementById('book-publisher');
+    const genreSelect = document.getElementById('book-genre');
+    const originalPriceInput = document.getElementById('original-price');
+    const sellerPriceInput = document.getElementById('seller-price');
+    const discountBadge = document.getElementById('discount-badge');
+    const netIncomeText = document.getElementById('net-income-text');
+    const smartPriceRec = document.getElementById('smart-price-recommendation');
+    const sellerStory = document.getElementById('seller-story');
+    const storyCharCount = document.getElementById('story-char-count');
+    const curationScoreBadge = document.getElementById('curation-score-badge');
+    const curationScoreBar = document.getElementById('curation-score-bar');
+    const curationScoreNote = document.getElementById('curation-score-note');
+
+    function parseRupiah(val) {
+      return parseInt(String(val).replace(/[^0-9]/g, ''), 10) || 0;
+    }
+
+    function formatRupiah(num) {
+      return num.toLocaleString('id-ID');
+    }
+
+    function updatePricing() {
+      const orig = parseRupiah(originalPriceInput.value);
+      const sell = parseRupiah(sellerPriceInput.value);
+      const net = Math.round(sell * 0.92);
+      netIncomeText.innerHTML = `Estimasi pendapatan bersih: <strong>Rp ${formatRupiah(net)}</strong> (Biaya platform kurasi 8%)`;
+
+      if (orig > 0 && sell > 0 && sell < orig) {
+        const disc = Math.round(((orig - sell) / orig) * 100);
+        discountBadge.textContent = `Hemat ${disc}%`;
+        smartPriceRec.innerHTML = `<strong>✨ Harga Kompetitif &amp; Teruji:</strong> Penawaran Anda <span class="font-bold">${disc}% lebih hemat</span> dari harga baru. Berdasarkan algoritma pembeli aktif BOOKVERSE di Yogyakarta &amp; Jakarta, judul ini diprediksi laku dalam kurun waktu <strong>kurang dari 48 jam!</strong>`;
+      } else {
+        discountBadge.textContent = 'Harga Katalog';
+        smartPriceRec.innerHTML = `<strong>💡 Tips Harga:</strong> Pastikan harga jual lebih rendah dari banderol toko agar lebih cepat menarik minat pembaca.`;
+      }
+      updateCurationScore();
+    }
+
+    function updateCurationScore() {
+      let score = 0;
+      // Photos (max 30)
+      score += Math.min(30, activePhotoCount * 6);
+      // Metadata (max 25)
+      if (titleInput.value.trim().length > 2) score += 8;
+      if (authorInput.value.trim().length > 2) score += 7;
+      if (publisherInput.value.trim().length > 2) score += 5;
+      if (genreSelect.value) score += 5;
+      // Condition & Checklist (max 30)
+      const checkedCondition = document.querySelector('input[name="main-condition"]:checked');
+      if (checkedCondition) score += 14;
+      const checkedBoxes = document.querySelectorAll('.checklist-item:checked').length;
+      score += Math.min(16, checkedBoxes * 4);
+      // Price (max 15)
+      const sell = parseRupiah(sellerPriceInput.value);
+      if (sell >= 5000) score += 15;
+
+      score = Math.min(100, score);
+      let label = 'Perlu Dilengkapi';
+      if (score >= 90) label = 'Sangat Layak';
+      else if (score >= 75) label = 'Layak Tayang';
+      else if (score >= 55) label = 'Cukup';
+
+      curationScoreBadge.textContent = `${score} / 100 (${label})`;
+      curationScoreBar.style.width = `${score}%`;
+      curationScoreNote.textContent = score >= 80
+        ? `Kelengkapan foto (${activePhotoCount}/5), metadata naskah, dan transparansi kondisi fisik memenuhi standar kurasi utama BOOKVERSE.`
+        : `Lengkapi metadata, foto, dan checklist kondisi fisik untuk meningkatkan skor kurasi di atas 80.`;
+    }
+
+    [originalPriceInput, sellerPriceInput].forEach(inp => {
+      if (inp) inp.addEventListener('input', updatePricing);
+    });
+
+    [titleInput, authorInput, publisherInput, genreSelect].forEach(el => {
+      if (el) el.addEventListener('input', updateCurationScore);
+    });
+
+    document.querySelectorAll('.checklist-item').forEach(cb => {
+      cb.addEventListener('change', updateCurationScore);
+    });
+
+    if (sellerStory && storyCharCount) {
+      sellerStory.addEventListener('input', () => {
+        storyCharCount.textContent = `${sellerStory.value.length} / 600 karakter`;
+      });
+    }
+
+    const btnCekIsbn = document.getElementById('btn-cek-isbn');
+    if (btnCekIsbn) {
+      btnCekIsbn.addEventListener('click', () => {
+        showToast('Data ISBN 978-979-418-055-6 terverifikasi dengan katalog resmi.', 'verified');
+      });
+    }
+
+    // --- 4. Form Submission & Validation & Success Modal ---
+    const form = document.getElementById('book-upload-form');
+    const successModal = document.getElementById('success-modal');
+    const modalSummary = document.getElementById('modal-summary');
+    const btnCloseModal = document.getElementById('btn-close-modal');
+    const btnModalTutup = document.getElementById('btn-modal-tutup');
+    const btnModalLihatKoleksi = document.getElementById('btn-modal-lihat-koleksi');
+    const btnSaveDraft = document.getElementById('btn-save-draft');
+
+    if (btnSaveDraft) {
+      btnSaveDraft.addEventListener('click', () => {
+        showToast('Draf naskah berhasil disimpan!', 'bookmark');
+      });
+    }
+
+    function closeSuccessModal() {
+      successModal.classList.add('hidden');
+      successModal.classList.remove('flex');
+    }
+
+    if (btnCloseModal) btnCloseModal.addEventListener('click', closeSuccessModal);
+    if (btnModalTutup) btnModalTutup.addEventListener('click', closeSuccessModal);
+
+    // Consignment data store
+    const consignmentBooks = [
+      { title: 'Bumi Manusia', author: 'Pramoedya Ananta Toer', price: 'Rp 65.000', status: 'Aktif', views: 'Dilihat 342x • 3 di keranjang', img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAEOmDPKVeBKfWlaJ9iDXqal2dkB82h8su9ECjuaq4nAM5LauNyPgt8ka2LM5lKaMhZsWxh6ZaVHWVlBL4X_nOnh4Ld9tz-S2jvpI3Jy3vi1ayjU8SDPilFjdX7lmmh10Pg0j7X4-U4U_SR3tQgFFWbVpJD2m9woaFQpfivhDRofvggYi_2Un5cPGF9qMsJll_c5DXt6NqpiN34IduEmyjmG8AHIp4LbLNXzRee-A0' },
+      { title: 'Cantik Itu Luka', author: 'Eka Kurniawan', price: 'Rp 60.000', status: 'Aktif', views: 'Dilihat 189x • 1 di keranjang', img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuA2vvKBQT8zOdJkdZwj5b2_9IIMHT6jYS0ah3uFYiJTwIRjQJAEkgejKtbd2cLOlt0M1n8PvGQar_L5dRXYVRg-UyaSE0VqXMVLvJoeZqzoMsBNQE0_GSiZyKQBS3_Vew4Yka_k95e0S9xzSRae_2VQxx7AFyKmnQdDzUYhiUwTgO1tEXAya6NIjSQKh_2fXjVhbPHs0fHfgHKylGVZhlVOehNtobfywchhEf__gtA' },
+      { title: 'Max Havelaar', author: 'Multatuli', price: 'Rp 64.000', status: 'Kemas', views: 'Terjual ke Sleman • Menunggu Resi', img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBsCXM6GdcqSSCeV36kAG2MUxCsnfoby8vYFzVqAvPinwCfHvKRXx3_RkSC2YS-ezD4rHthd7H7SSNbc4g9gMJfZptPIwcQiG5T1B1PnFcfS6dNr8mgSWdIHYVlDrm_P6gqKdNR5u87YzmtwyVAROWIq-c9AhTi_KPsMHeHIjU5nQRO4JjdoOKAjVrmFVLvo_iLDb80MQrP_z3FXCWxqJjb8K7e51Gj-aVYfZj0sbo' },
+      { title: 'Laskar Pelangi (Cet. 4)', author: 'Andrea Hirata', price: 'Rp 45.000', status: 'Kurasi', views: 'Sedang diverifikasi tim kurator', img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuABLe6ggsunIZsz7IZv41LcPUdkyosgl3vDHJIKsz_yELbf8PCny28qYg17Fj0sB3dBGuQ3P23zoVJeEjD4zHTyF83Ge1c6yfxfrHEcqa6xI7tfk7sAUt2J2L3c4iA7ACLrldLbpo9IujPTLmRJR2rPPhUqmedR-xAe4cAAf_HS9Msj3iHGwn_W8ifNhsjl2egkVgAJZ0pKIrniICS89qOWxrhZEr8jMUuGcQwZVY8' },
+      { title: 'Filosofi Teras', author: 'Henry Manampiring', price: 'Rp 52.000', status: 'Terjual', views: 'Selesai • Dana masuk saldo', img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBZD_gg20sgo3iQwaIvGituH6KAUnhXsi04kPufO0AUFGDVUTLLotuu9upF04NJPbpIxzY5lyuJI1TLIln7z_96E9SalJr6QEKIJ09iIuuKhxWpsr2D7CyLs53TAMsBYJ3RVRiRzhA4TSnwqEO9kQU7xd5G_rA5Ndw4v7rBrstiqA2IuX7J52wHrE52tPCNxBEY1h5wGpMHoC0wRCQBwrmcV2wtgAviPPi27QU_rNc' }
+    ];
+
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        let isValid = true;
+
+        const fields = [
+          { input: titleInput, err: document.getElementById('error-book-title'), check: v => v.trim().length > 0 },
+          { input: authorInput, err: document.getElementById('error-book-author'), check: v => v.trim().length > 0 },
+          { input: publisherInput, err: document.getElementById('error-book-publisher'), check: v => v.trim().length > 0 },
+          { input: sellerPriceInput, err: document.getElementById('error-seller-price'), check: v => parseRupiah(v) >= 5000 }
+        ];
+
+        fields.forEach(f => {
+          if (!f.check(f.input.value)) {
+            isValid = false;
+            f.input.classList.add('border-error');
+            f.err.classList.remove('hidden');
+          } else {
+            f.input.classList.remove('border-error');
+            f.err.classList.add('hidden');
+          }
+        });
+
+        if (!isValid) {
+          showToast('Mohon lengkapi kolom wajib yang ditandai merah.', 'error');
+          return;
+        }
+
+        const sellPrice = formatRupiah(parseRupiah(sellerPriceInput.value));
+        const selectedCond = document.querySelector('input[name="main-condition"]:checked')?.parentElement?.parentElement?.querySelector('h3')?.textContent || 'Bekas - Sangat Layak';
+
+        modalSummary.innerHTML = `
+          <div class="flex justify-between"><span class="text-outline">Judul Buku:</span><span class="font-bold text-primary text-right">${titleInput.value}</span></div>
+          <div class="flex justify-between"><span class="text-outline">Penulis:</span><span class="text-on-surface text-right">${authorInput.value}</span></div>
+          <div class="flex justify-between"><span class="text-outline">Kondisi:</span><span class="text-on-surface text-right">${selectedCond}</span></div>
+          <div class="flex justify-between"><span class="text-outline">Harga Tayang:</span><span class="font-bold text-secondary text-right">Rp ${sellPrice}</span></div>
+          <div class="flex justify-between"><span class="text-outline">Skor Kurasi:</span><span class="font-bold text-primary text-right">${curationScoreBadge.textContent}</span></div>
+        `;
+
+        // Add to consignment list
+        consignmentBooks.unshift({
+          title: titleInput.value,
+          author: authorInput.value,
+          price: `Rp ${sellPrice}`,
+          status: 'Kurasi',
+          views: 'Baru diajukan • Menunggu kurasi',
+          img: samplePhotos[0]
+        });
+
+        successModal.classList.remove('hidden');
+        successModal.classList.add('flex');
+      });
+    }
+
+    // --- 5. Dashboard Tabs & Consignment Filter ---
+    const dashboardTabs = document.querySelectorAll('.dashboard-tab');
+    const panelUpload = document.getElementById('panel-upload');
+    const panelConsignment = document.getElementById('panel-consignment');
+    const breadcrumbCurrent = document.getElementById('breadcrumb-current');
+    const consignmentContainer = document.getElementById('consignment-list-container');
+    const consignmentFilters = document.querySelectorAll('.consignment-filter');
+    const btnBackToUpload = document.getElementById('btn-back-to-upload');
+    const btnLihatSemuaKoleksi = document.getElementById('btn-lihat-semua-koleksi');
+
+    function getStatusBadgeClass(status) {
+      if (status === 'Aktif') return 'bg-primary-fixed text-on-primary-fixed-variant';
+      if (status === 'Kemas') return 'bg-secondary-fixed text-on-secondary-fixed';
+      if (status === 'Kurasi') return 'bg-tertiary-fixed text-on-tertiary-fixed';
+      return 'bg-surface-container-highest text-on-surface-variant';
+    }
+
+    function renderConsignmentList(filterStatus = 'all') {
+      if (!consignmentContainer) return;
+      const filtered = filterStatus === 'all'
+        ? consignmentBooks
+        : consignmentBooks.filter(b => b.status === filterStatus);
+
+      if (filtered.length === 0) {
+        consignmentContainer.innerHTML = `<div class="p-space-lg text-center text-outline font-body-sm">Tidak ada buku dengan status "${filterStatus}".</div>`;
+        return;
+      }
+
+      consignmentContainer.innerHTML = filtered.map(b => `
+        <div class="p-space-sm rounded-xl bg-surface flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm shadow-sm">
+          <div class="flex items-center gap-space-sm">
+            <img src="${b.img}" alt="${b.title}" class="w-12 h-16 rounded-lg object-cover bg-surface-container shrink-0"/>
+            <div class="flex flex-col">
+              <span class="font-title-md text-title-md text-primary">${b.title}</span>
+              <span class="font-body-sm text-body-sm text-on-surface-variant">${b.author} • <strong class="text-secondary">${b.price}</strong></span>
+              <span class="font-label-sm text-outline mt-0.5">${b.views}</span>
+            </div>
+          </div>
+          <span class="px-3 py-1 rounded-full font-label-md self-start sm:self-center ${getStatusBadgeClass(b.status)}">${b.status}</span>
+        </div>
+      `).join('');
+    }
+
+    function switchTab(tabName) {
+      dashboardTabs.forEach(t => {
+        if (t.dataset.tab === tabName) {
+          t.classList.remove('bg-surface', 'text-on-surface-variant');
+          t.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+        } else {
+          t.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+          t.classList.add('bg-surface', 'text-on-surface-variant');
+        }
+      });
+
+      if (tabName === 'upload') {
+        panelUpload.classList.remove('hidden');
+        panelConsignment.classList.add('hidden');
+        breadcrumbCurrent.textContent = 'Tambah Buku Baru';
+      } else {
+        panelUpload.classList.add('hidden');
+        panelConsignment.classList.remove('hidden');
+        panelConsignment.classList.add('flex');
+        const statusMap = { koleksi: 'all', kemas: 'Kemas', riwayat: 'Terjual' };
+        const titleMap = {
+          koleksi: 'Koleksi Buku Dititip-Jualkan',
+          kemas: 'Pesanan Perlu Dikemas',
+          riwayat: 'Riwayat Penjualan & Saldo'
+        };
+        document.getElementById('consignment-panel-title').textContent = titleMap[tabName] || 'Koleksi Buku';
+        breadcrumbCurrent.textContent = titleMap[tabName] || 'Koleksi Buku';
+        const targetStatus = statusMap[tabName] || 'all';
+        setActiveConsignmentFilter(targetStatus);
+        renderConsignmentList(targetStatus);
+      }
+    }
+
+    function setActiveConsignmentFilter(status) {
+      consignmentFilters.forEach(btn => {
+        if (btn.dataset.status === status) {
+          btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+          btn.classList.add('bg-primary', 'text-on-primary');
+        } else {
+          btn.classList.remove('bg-primary', 'text-on-primary');
+          btn.classList.add('bg-surface-container', 'text-on-surface-variant');
+        }
+      });
+    }
+
+    dashboardTabs.forEach(tab => {
+      tab.addEventListener('click', () => switchTab(tab.dataset.tab));
+    });
+
+    consignmentFilters.forEach(btn => {
+      btn.addEventListener('click', () => {
+        setActiveConsignmentFilter(btn.dataset.status);
+        renderConsignmentList(btn.dataset.status);
+      });
+    });
+
+    if (btnBackToUpload) btnBackToUpload.addEventListener('click', () => switchTab('upload'));
+    if (btnLihatSemuaKoleksi) btnLihatSemuaKoleksi.addEventListener('click', () => switchTab('koleksi'));
+    if (btnModalLihatKoleksi) {
+      btnModalLihatKoleksi.addEventListener('click', () => {
+        closeSuccessModal();
+        switchTab('koleksi');
+      });
+    }
+
+    // Sidebar mini filter
+    const sidebarFilters = document.querySelectorAll('.sidebar-filter');
+    const sidebarItems = document.querySelectorAll('.sidebar-listing-item');
+    sidebarFilters.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const status = btn.dataset.status;
+        sidebarFilters.forEach(b => {
+          b.classList.remove('bg-primary', 'text-on-primary');
+          b.classList.add('bg-surface-container', 'text-on-surface-variant');
+        });
+        btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+        btn.classList.add('bg-primary', 'text-on-primary');
+
+        sidebarItems.forEach(item => {
+          if (status === 'all' || item.dataset.status === status) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    const btnTarikSaldo = document.getElementById('btn-tarik-saldo');
+    if (btnTarikSaldo) {
+      btnTarikSaldo.addEventListener('click', () => {
+        showToast('Permintaan penarikan saldo Rp 1.420.000 sedang diproses ke BCA.', 'account_balance_wallet');
+      });
+    }
+
+    updateCurationScore();
+  });
+</script></main><footer class="w-full bg-surface-container-low text-on-surface mt-space-xl"><div class="max-w-7xl mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop"><div class="flex flex-col gap-space-sm"><div class="flex items-center gap-space-xs"><span class="font-headline-md text-headline-md text-primary">BOOKVERSE</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Platform kurasi dan marketplace sirkular buku bekas terpercaya di Indonesia. Merawat literasi, menghidupkan kembali lembaran ilmu bagi para pembaca setia.</p><div class="flex items-center gap-space-xs text-primary pt-space-xs"><span class="material-symbols-outlined text-headline-sm">verified</span><span class="font-title-md text-title-md">Garansi 100% Layak Baca</span></div></div><div class="flex flex-col gap-space-xs"><span class="font-title-md text-title-md text-primary mb-space-xs">Jelajah Platform</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="beranda.html#katalog-section">Katalog Buku Bekas</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="promo.html">Paket Bundling Mahasiswa</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="beranda.html#katalog-section">Standar Kualitas &amp; Kurasi</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="dashboard-penjual.html">Titip Jual / Konsinyasi</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="beranda.html#katalog-section">Koleksi Langka &amp; Antik</a></div><div class="flex flex-col gap-space-xs"><span class="font-title-md text-title-md text-primary mb-space-xs">Bantuan &amp; Kebijakan</span><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Panduan Membeli &amp; Menawar</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Cek Kondisi Fisik Buku</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="chat.html">Kebijakan Pengembalian Dana</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="chat.html">Pusat Resolusi Transaksi</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors" href="chat.html">Hubungi Tim Kurator</a></div><div class="flex flex-col gap-space-sm"><span class="font-title-md text-title-md text-primary">Dukungan Logistik &amp; Bayar</span><p class="font-body-sm text-body-sm text-on-surface-variant">Melayani kiriman kilat seluruh nusantara dengan kemasan tahan cuaca dan ramah lingkungan.</p><div class="flex flex-wrap gap-space-xs pt-space-xs"><span class="px-space-xs py-0.5 rounded bg-surface-container font-label-md text-label-md text-on-surface-variant">QRIS</span><span class="px-space-xs py-0.5 rounded bg-surface-container font-label-md text-label-md text-on-surface-variant">BCA / Mandiri</span><span class="px-space-xs py-0.5 rounded bg-surface-container font-label-md text-label-md text-on-surface-variant">JNE &amp; SiCepat</span><span class="px-space-xs py-0.5 rounded bg-surface-container font-label-md text-label-md text-on-surface-variant">Instant Kurir</span></div><div class="pt-space-xs"><span class="font-label-md text-label-md text-secondary tracking-wide uppercase">Komunitas &amp; Offline Hub</span><p class="font-body-sm text-body-sm text-on-surface-variant">Blok M, Jakarta Selatan &amp; Sagan, Yogyakarta</p></div></div></div><div class="bg-surface-container py-space-md"><div class="max-w-7xl mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex flex-col sm:flex-row items-center justify-between gap-space-xs text-on-surface-variant font-body-sm text-body-sm"><span>© 2025 BOOKVERSE Indonesia. Seluruh hak cipta dilindungi.</span><span>Dibuat dengan cinta untuk pembaca buku Indonesia.</span></div></div></footer>
+
+
+
+<script>
+(function(){var f=location.pathname.split('/').pop()||'index.html';
+document.querySelectorAll('nav[data-active-classes]').forEach(function(nav){
+var cls=(nav.getAttribute('data-active-classes')||'').split(' ').filter(Boolean);
+nav.querySelectorAll('a[href]').forEach(function(a){
+var p=a.getAttribute('href').split('#')[0]; if(p===f && !(f==='beranda.html' && a.getAttribute('href').indexOf('#')>-1 && a.dataset.path!=='katalog')){
+a.classList.remove('text-on-surface-variant'); cls.forEach(function(c){a.classList.add(c);});}});});})();
+</script></body></html>

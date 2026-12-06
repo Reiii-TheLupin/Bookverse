@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Masuk — BOOKVERSE</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400&amp;family=Plus+Jakarta+Sans:ital,wght@0,400..700;1,400&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface": "#fff8f5",
+            "surface-container-low": "#fdf1ec",
+            "surface-container": "#f8ebe6",
+            "surface-container-high": "#f2e6e1",
+            "surface-container-lowest": "#ffffff",
+            "primary": "#1b4332",
+            "primary-dark": "#012d1d",
+            "primary-fixed": "#c1ecd4",
+            "on-surface": "#1c1917",
+            "on-surface-variant": "#57534e",
+            "amber-cta": "#f59e0b",
+            "amber-cta-hover": "#d97706",
+            "outline-variant": "#c1c8c2",
+          },
+          fontFamily: {
+            "serif": ["Literata", "serif"],
+            "sans": ["Plus Jakarta Sans", "sans-serif"],
+          },
+        }
+      }
+    };
+  </script>
+  <style>
+    @layer base {
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        overscroll-behavior: none;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+</head>
+
+<body class="bg-surface font-sans text-on-surface antialiased min-h-screen">
+  <div class="min-h-screen w-full grid grid-cols-1 lg:grid-cols-2">
+    <!-- Panel Kiri: Editorial Hijau Hutan (#1b4332) -->
+    <aside
+      class="bg-primary text-white min-h-[420px] lg:min-h-screen flex flex-col justify-between p-8 sm:p-12 lg:p-16 relative overflow-hidden">
+      <!-- Dekorasi Latar Belakang Halus -->
+      <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-primary-fixed/10 blur-3xl pointer-events-none">
+      </div>
+      <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-amber-cta/10 blur-3xl pointer-events-none">
+      </div>
+      <!-- Pojok Kiri Atas: Logo BOOKVERSE -->
+      <div class="relative z-10 flex items-center gap-3">
+        <div
+          class="w-11 h-11 rounded-lg bg-white/10 backdrop-blur-sm border border-white/15 flex items-center justify-center text-white shrink-0">
+          <span class="material-symbols-outlined text-2xl">menu_book</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-serif font-bold text-xl tracking-tight text-white leading-tight">BOOKVERSE</span>
+          <span class="font-sans text-xs text-white/75 tracking-normal">Tambah Ilmu dengan Baca Buku</span>
+        </div>
+      </div>
+      <!-- Tengah: Tipografi Editorial Besar -->
+      <div class="relative z-10 my-12 lg:my-0 max-w-lg flex flex-col gap-6">
+        <h1 class="font-serif font-semibold text-3xl sm:text-4xl lg:text-5xl leading-[1.18] tracking-tight text-white">
+          Setiap Halaman Membuka Dunia Baru.
+        </h1>
+        <p class="font-sans text-base sm:text-lg text-white/80 leading-relaxed">
+          “Merawat literasi melalui kurasi buku bekas terpercaya—agar setiap lembaran ilmu tetap hidup dan terjangkau
+          bagi generasi pembelajar.”
+        </p>
+      </div>
+      <!-- Bawah Kiri: Tautan Kembali & Badge Komunitas -->
+      <div class="relative z-10 flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-white/15">
+        <a class="inline-flex items-center gap-1.5 font-sans text-sm font-medium text-white/90 hover:text-white transition-colors"
+          href="beranda.html#katalog-section">
+          <span>←</span>
+          <span>Kembali ke Katalog</span>
+        </a>
+        <div
+          class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-medium text-primary-fixed">
+          <span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">school</span>
+          <span>Dipercaya 28.000+ Pelajar &amp; Mahasiswa</span>
+        </div>
+      </div>
+    </aside>
+    <!-- Panel Kanan: Form Login & Registrasi (#fff8f5) -->
+    <main class="bg-surface min-h-screen flex flex-col justify-between p-6 sm:p-12 lg:p-16">
+      <!-- Spacer atas untuk keseimbangan vertikal -->
+      <div class="hidden lg:block"></div>
+      <!-- Konten Terpusat Vertikal & Horizontal -->
+      <div class="w-full max-w-md mx-auto flex flex-col gap-7 my-auto py-8">
+        <!-- Tab Switcher Bersih -->
+        <div class="bg-surface-container p-1.5 rounded-xl grid grid-cols-2 gap-1.5">
+          <button
+            class="py-2.5 px-4 rounded-lg font-sans text-sm font-semibold bg-primary text-white shadow-sm transition-all"
+            id="tab-login" type="button">
+            Masuk
+          </button>
+          <button
+            class="py-2.5 px-4 rounded-lg font-sans text-sm font-semibold text-on-surface-variant hover:text-on-surface transition-all"
+            id="tab-register" type="button">
+            Daftar Pelajar
+          </button>
+        </div>
+        <!-- Judul & Subjudul -->
+        <div class="flex flex-col gap-1.5">
+          <h2 class="font-serif font-semibold text-2xl sm:text-3xl text-on-surface" id="form-title">
+            Selamat Datang Kembali
+          </h2>
+          <p class="font-sans text-sm text-on-surface-variant leading-relaxed" id="form-subtitle">
+            Masuk untuk melanjutkan petualangan literasimu dan memantau pesanan buku.
+          </p>
+        </div>
+        <!-- Pesan validasi / sukses -->
+        <div class="hidden items-start gap-2 px-4 py-3 rounded-lg font-sans text-sm" id="auth-feedback" role="status"
+          aria-live="polite"></div>
+        <!-- Form Masuk -->
+        <form class="flex flex-col gap-5" id="form-login" novalidate="">
+          <div class="flex flex-col gap-1.5">
+            <label class="font-sans text-xs font-bold text-on-surface tracking-wide" for="login-identifier">
+              Email atau Nomor Ponsel
+            </label>
+            <input
+              class="w-full px-4 py-3 rounded-lg bg-surface-container-lowest border border-outline-variant/60 text-on-surface placeholder:text-on-surface-variant/60 font-sans text-sm focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all"
+              id="login-identifier" placeholder="contoh: nama@cyberuniversity.ac.id atau 0812xxxx" type="text" />
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label class="font-sans text-xs font-bold text-on-surface tracking-wide" for="login-password">
+              Kata Sandi
+            </label>
+            <div class="relative">
+              <input
+                class="w-full px-4 py-3 pr-12 rounded-lg bg-surface-container-lowest border border-outline-variant/60 text-on-surface placeholder:text-on-surface-variant/60 font-sans text-sm focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all"
+                id="login-password" placeholder="Masukkan kata sandi" type="password" />
+              <button aria-label="Tampilkan kata sandi"
+                class="absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-on-surface p-1 transition-colors"
+                data-toggle-pw="login-password" type="button">
+                <span class="material-symbols-outlined text-xl">visibility</span>
+              </button>
+            </div>
+          </div>
+          <div class="flex items-center justify-between">
+            <label class="inline-flex items-center gap-2 cursor-pointer select-none">
+              <input checked=""
+                class="rounded border-outline-variant text-primary focus:ring-primary h-4 w-4 cursor-pointer"
+                id="remember-me" type="checkbox" />
+              <span class="font-sans text-sm text-on-surface-variant">Ingat saya</span>
+            </label>
+            <a class="font-sans text-xs font-semibold text-primary hover:underline" href="#">
+              Lupa Kata Sandi?
+            </a>
+          </div>
+          <button
+            class="w-full py-3.5 px-6 rounded-lg bg-amber-cta hover:bg-amber-cta-hover text-on-surface font-sans text-sm font-bold shadow-sm transition-colors flex items-center justify-center gap-2 mt-1"
+            type="submit">
+            <span>Masuk Sekarang →</span>
+          </button>
+        </form>
+        <!-- Form Daftar Pelajar (Tersembunyi secara default) -->
+        <form class="hidden flex-col gap-4" id="form-register" novalidate="">
+          <div class="flex flex-col gap-1.5">
+            <label class="font-sans text-xs font-bold text-on-surface tracking-wide" for="reg-name">
+              Nama Lengkap
+            </label>
+            <input
+              class="w-full px-4 py-3 rounded-lg bg-surface-container-lowest border border-outline-variant/60 text-on-surface placeholder:text-on-surface-variant/60 font-sans text-sm focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all"
+              id="reg-name" placeholder="Nama sesuai KTM / Kartu Pelajar" type="text" />
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label class="font-sans text-xs font-bold text-on-surface tracking-wide" for="reg-email">
+              Email Kampus / Sekolah
+            </label>
+            <input
+              class="w-full px-4 py-3 rounded-lg bg-surface-container-lowest border border-outline-variant/60 text-on-surface placeholder:text-on-surface-variant/60 font-sans text-sm focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all"
+              id="reg-email" placeholder="contoh: nama@cyberuniversity.ac.id" type="email" />
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label class="font-sans text-xs font-bold text-on-surface tracking-wide" for="reg-password">
+              Kata Sandi
+            </label>
+            <div class="relative">
+              <input
+                class="w-full px-4 py-3 pr-12 rounded-lg bg-surface-container-lowest border border-outline-variant/60 text-on-surface placeholder:text-on-surface-variant/60 font-sans text-sm focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-all"
+                id="reg-password" placeholder="Minimal 8 karakter" type="password" />
+              <button aria-label="Tampilkan kata sandi"
+                class="absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-on-surface p-1 transition-colors"
+                data-toggle-pw="reg-password" type="button">
+                <span class="material-symbols-outlined text-xl">visibility</span>
+              </button>
+            </div>
+          </div>
+          <button
+            class="w-full py-3.5 px-6 rounded-lg bg-amber-cta hover:bg-amber-cta-hover text-on-surface font-sans text-sm font-bold shadow-sm transition-colors flex items-center justify-center gap-2 mt-1"
+            type="submit">
+            <span>Daftar Akun Pelajar →</span>
+          </button>
+        </form>
+        <!-- Pemisah "atau" -->
+        <div class="flex items-center gap-4">
+          <div class="h-px bg-surface-container-high flex-1"></div>
+          <span class="font-sans text-xs text-on-surface-variant">atau</span>
+          <div class="h-px bg-surface-container-high flex-1"></div>
+        </div>
+        <!-- Tombol Masuk dengan Google -->
+        <button
+          class="w-full py-3 px-6 rounded-lg bg-surface-container-lowest hover:bg-surface-container border border-outline-variant/60 text-on-surface font-sans text-sm font-semibold transition-colors flex items-center justify-center gap-3 shadow-sm"
+          id="btn-google" type="button">
+          <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24">
+            <path
+              d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"
+              fill="#4285F4"></path>
+            <path
+              d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"
+              fill="#34A853"></path>
+            <path
+              d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"
+              fill="#FBBC05"></path>
+            <path
+              d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"
+              fill="#EA4335"></path>
+          </svg>
+          <span>Masuk dengan Google</span>
+        </button>
+      </div>
+      <!-- Paling Bawah Kanan: Teks Hak Cipta Minimal -->
+      <div class="w-full max-w-md mx-auto text-center lg:text-right pt-4">
+        <span class="font-sans text-xs text-on-surface-variant">© 2025 BOOKVERSE Indonesia</span>
+      </div>
+    </main>
+  </div>
+  <script>
+    (function () {
+      const HOME = 'beranda.html';
+      const tabLogin = document.getElementById('tab-login');
+      const tabRegister = document.getElementById('tab-register');
+      const formLogin = document.getElementById('form-login');
+      const formRegister = document.getElementById('form-register');
+      const formTitle = document.getElementById('form-title');
+      const formSubtitle = document.getElementById('form-subtitle');
+      const feedback = document.getElementById('auth-feedback');
+
+      function clearFeedback() {
+        feedback.className = 'hidden items-start gap-2 px-4 py-3 rounded-lg font-sans text-sm';
+        feedback.textContent = '';
+      }
+
+      function showFeedback(type, message) {
+        const tone = type === 'error'
+          ? 'bg-red-50 text-red-800 border border-red-200'
+          : 'bg-primary-fixed text-primary border border-primary/20';
+        feedback.className = 'flex items-start gap-2 px-4 py-3 rounded-lg font-sans text-sm ' + tone;
+        feedback.textContent = message;
+      }
+
+      function setMode(mode) {
+        clearFeedback();
+        if (mode === 'login') {
+          tabLogin.className = 'py-2.5 px-4 rounded-lg font-sans text-sm font-semibold bg-primary text-white shadow-sm transition-all';
+          tabRegister.className = 'py-2.5 px-4 rounded-lg font-sans text-sm font-semibold text-on-surface-variant hover:text-on-surface transition-all';
+          formLogin.classList.remove('hidden');
+          formLogin.classList.add('flex');
+          formRegister.classList.add('hidden');
+          formRegister.classList.remove('flex');
+          formTitle.textContent = 'Selamat Datang Kembali';
+          formSubtitle.textContent = 'Masuk untuk melanjutkan petualangan literasimu dan memantau pesanan buku.';
+        } else {
+          tabRegister.className = 'py-2.5 px-4 rounded-lg font-sans text-sm font-semibold bg-primary text-white shadow-sm transition-all';
+          tabLogin.className = 'py-2.5 px-4 rounded-lg font-sans text-sm font-semibold text-on-surface-variant hover:text-on-surface transition-all';
+          formRegister.classList.remove('hidden');
+          formRegister.classList.add('flex');
+          formLogin.classList.add('hidden');
+          formLogin.classList.remove('flex');
+          formTitle.textContent = 'Daftar Akun Pelajar';
+          formSubtitle.textContent = 'Nikmati diskon ekstra s.d. 40% dan akses kurasi buku kuliah terpercaya.';
+        }
+      }
+
+      tabLogin.addEventListener('click', () => setMode('login'));
+      tabRegister.addEventListener('click', () => setMode('register'));
+
+      document.querySelectorAll('[data-toggle-pw]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const input = document.getElementById(btn.getAttribute('data-toggle-pw'));
+          const icon = btn.querySelector('.material-symbols-outlined');
+          if (input.type === 'password') {
+            input.type = 'text';
+            icon.textContent = 'visibility_off';
+          } else {
+            input.type = 'password';
+            icon.textContent = 'visibility';
+          }
+        });
+      });
+
+      // Masuk -> beranda
+      formLogin.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const id = document.getElementById('login-identifier').value.trim();
+        const pw = document.getElementById('login-password').value;
+        if (!id) { showFeedback('error', 'Mohon masukkan email atau nomor ponsel Anda.'); return; }
+        if (pw.length < 6) { showFeedback('error', 'Kata sandi minimal terdiri dari 6 karakter.'); return; }
+        showFeedback('success', 'Berhasil masuk! Selamat datang kembali di BOOKVERSE.');
+        setTimeout(() => { location.href = HOME; }, 900);
+      });
+
+      // Daftar -> beranda
+      formRegister.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('reg-name').value.trim();
+        const email = document.getElementById('reg-email').value.trim();
+        const pw = document.getElementById('reg-password').value;
+        if (!name) { showFeedback('error', 'Mohon isi nama lengkap sesuai KTM atau Kartu Pelajar.'); return; }
+        if (!email || !email.includes('@')) { showFeedback('error', 'Mohon masukkan alamat email yang valid.'); return; }
+        if (pw.length < 8) { showFeedback('error', 'Kata sandi minimal terdiri dari 8 karakter.'); return; }
+        showFeedback('success', 'Pendaftaran berhasil! Akun pelajar untuk ' + name + ' sudah aktif.');
+        setTimeout(() => { location.href = HOME; }, 1500);
+      });
+
+      // Masuk dengan Google -> beranda
+      document.getElementById('btn-google').addEventListener('click', () => { location.href = HOME; });
+    })();
+  </script>
+</body>
+
+</html>

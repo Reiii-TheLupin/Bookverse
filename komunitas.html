@@ -1,0 +1,596 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Komunitas &amp; Offline Hub BOOKVERSE</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-on-surface": "#faeee9",
+            "tertiary-fixed": "#ffdeae",
+            "error-container": "#ffdad6",
+            "outline": "#717973",
+            "on-secondary-fixed": "#3d050e",
+            "inverse-surface": "#352f2c",
+            "secondary-fixed-dim": "#ffb3b6",
+            "on-surface-variant": "#414844",
+            "error": "#ba1a1a",
+            "on-secondary-container": "#783339",
+            "on-secondary-fixed-variant": "#753137",
+            "on-primary": "#ffffff",
+            "surface-tint": "#3f6653",
+            "on-surface": "#201a18",
+            "on-tertiary-fixed-variant": "#604100",
+            "on-secondary": "#ffffff",
+            "surface-container-high": "#f2e6e1",
+            "surface-container-low": "#fdf1ec",
+            "secondary-fixed": "#ffdada",
+            "surface": "#fff8f5",
+            "primary": "#012d1d",
+            "on-tertiary": "#ffffff",
+            "tertiary-fixed-dim": "#fdba45",
+            "surface-container-lowest": "#ffffff",
+            "secondary-container": "#fd9fa4",
+            "primary-fixed-dim": "#a5d0b9",
+            "on-primary-container": "#86af99",
+            "outline-variant": "#c1c8c2",
+            "surface-variant": "#ece0db",
+            "surface-dim": "#e3d8d3",
+            "on-error": "#ffffff",
+            "surface-bright": "#fff8f5",
+            "on-background": "#201a18",
+            "secondary": "#93474d",
+            "on-error-container": "#93000a",
+            "primary-container": "#1b4332",
+            "on-primary-fixed": "#002114",
+            "on-tertiary-container": "#d89a25",
+            "inverse-primary": "#a5d0b9",
+            "on-tertiary-fixed": "#281900",
+            "primary-fixed": "#c1ecd4",
+            "tertiary": "#352200",
+            "on-primary-fixed-variant": "#274e3d",
+            "surface-container-highest": "#ece0db",
+            "background": "#fff8f5",
+            "surface-container": "#f8ebe6",
+            "tertiary-container": "#523600"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin-tablet": "2rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "gutter-desktop": "1.5rem",
+            "space-lg": "1.5rem",
+            "gutter": "1rem",
+            "margin-desktop": "3rem",
+            "margin": "1rem",
+            "space-md": "1rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "label-md": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Literata"],
+            "headline-lg": ["Literata"],
+            "headline-md": ["Literata"],
+            "body-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "title-md": ["Plus Jakarta Sans"],
+            "display-lg": ["Literata"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-sm": ["Literata"],
+            "headline-lg-mobile": ["Literata"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "body-md": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "fontWeight": "600" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .warm-shadow-low {
+      box-shadow: 0 4px 12px rgba(44, 38, 35, 0.06), 0 1px 3px rgba(44, 38, 35, 0.04);
+    }
+    .warm-shadow-high {
+      box-shadow: 0 12px 28px rgba(44, 38, 35, 0.10), 0 4px 8px rgba(44, 38, 35, 0.04);
+    }
+    .book-spine-inset {
+      box-shadow: inset 4px 0 10px rgba(32, 26, 24, 0.12);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-40 bg-surface/95 backdrop-blur-sm warm-shadow-low">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 py-3.5 gap-4">
+<!-- Brand & Left Search -->
+<div class="flex items-center gap-6 flex-1">
+<a class="flex items-center gap-2.5 shrink-0 group" href="beranda.html"><div class="w-10 h-10 rounded-lg bg-[#1b4332] flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[22px] text-white">menu_book</span></div><div class="flex flex-col"><span class="font-['Literata'] font-bold text-xl text-[#1b4332] tracking-tight leading-none">BOOKVERSE</span><span class="font-['Plus_Jakarta_Sans'] text-[11px] text-[#57534e] leading-tight mt-0.5">Tambah Ilmu dengan Baca Buku</span></div></a>
+<div class="hidden md:flex items-center relative w-full max-w-sm">
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] absolute left-3.5 pointer-events-none">search</span>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-full pl-10 pr-4 py-2 text-body-sm font-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-all" placeholder="Cari judul, pengarang, penerbit, atau ISBN..." type="text">
+</div>
+</div>
+<!-- Navigation Links (Desktop) -->
+<nav class="hidden lg:flex items-center gap-7">
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="beranda.html#katalog-section">Katalog</a>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="promo.html">Promo Pelajar</a>
+<a class="text-body-md font-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="dashboard-penjual.html">Titip Jual</a>
+<a class="text-body-md font-body-md text-primary font-bold border-b-2 border-primary pb-1 hover:text-primary transition-colors duration-200" href="komunitas.html">Komunitas</a>
+</nav>
+<!-- Trailing Icon Actions & Profile -->
+<div class="flex items-center gap-3 md:gap-4 shrink-0">
+<button aria-label="Favorit" class="p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors duration-200 active:scale-95">
+<span class="material-symbols-outlined text-[22px]">favorite</span>
+</button>
+<button aria-label="Keranjang Belanja" class="p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors duration-200 active:scale-95 relative">
+<span class="material-symbols-outlined text-[22px]">shopping_cart</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-tertiary-fixed-dim"></span>
+</button>
+<div class="flex items-center gap-2.5 pl-1">
+<img alt="Mahasiswa Terverifikasi" class="w-9 h-9 rounded-full object-cover border border-outline-variant" data-alt="Portrait of a smiling Indonesian university student wearing glasses in a warm sunlit independent bookstore, soft natural lighting, warm archival cream and forest green tones, editorial literary photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAEzNo11YCTcCUDmOdC0Aq96WuF8LsyLrgT360_L3F47QPq3LdJ81hFTC4rfPcHyXHPGw0D2H6G-mjoCGeWikeM-CamIMqlqM1NlPYrJdiTYmD5q5_xkpIxSDchAV1-AtFcKaA_78nKDJ18jsc4JprFfaT7jZ6teVG5NwLnV8NGe9016C16TsjW0VMv4vfrshgdD-W4uIN4-BLXplWL0LpO2GwQ189EXeNW9R46Go">
+<span class="hidden sm:inline text-label-md font-label-md text-on-surface">Raihan D.</span><span class="material-symbols-outlined text-[18px] text-on-surface-variant">keyboard_arrow_down</span></div>
+</div>
+</div>
+</header>
+<main class="w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 py-8 md:py-12 space-y-16 md:space-y-20">
+<!-- Hero Header -->
+<section class="relative rounded-xl bg-surface-container-low border border-outline-variant overflow-hidden p-6 md:p-10 lg:p-12 warm-shadow-low">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+<div class="lg:col-span-7 space-y-5">
+<div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary-fixed border border-primary-container text-primary text-label-md font-label-md">
+<span class="material-symbols-outlined text-[16px]">local_library</span>
+<span>Ekosistem Literasi Sirkular</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary tracking-tight">
+            Komunitas Pembaca &amp; Offline Hub BOOKVERSE
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+            Ruang temu pecinta literasi, tempat baca santai, dan titik ambil-antar buku bekas bebas ongkir.
+          </p>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="hero-cta-link inline-flex items-center gap-2 bg-tertiary-fixed-dim hover:bg-on-tertiary-container text-on-tertiary-fixed font-label-md text-label-md px-6 py-3.5 rounded-lg transition-colors duration-200 active:scale-95" href="#lokasi-hub">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<span>Jelajahi Offline Hub</span>
+</a>
+<a class="hero-cta-link inline-flex items-center gap-2 border border-primary-container text-primary hover:bg-primary-container/10 font-label-md text-label-md px-6 py-3.5 rounded-lg transition-colors duration-200 active:scale-95" href="#agenda-komunitas">
+<span class="material-symbols-outlined text-[18px]">event</span>
+<span>Lihat Agenda Klub Baca</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-5">
+<div class="relative rounded-xl overflow-hidden border border-outline-variant warm-shadow-high aspect-[4/3]">
+<img class="w-full h-full object-cover" data-alt="Cozy independent Indonesian community bookstore and reading lounge with wooden bookshelves filled with curated secondhand books, warm golden afternoon sunlight streaming through windows, vintage brass lamps, and students reading quietly over coffee, warm archival paper and forest green palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXmrxsiGd4pnrnRDDWIPsrFoETEijAEENicdip-hTNsrbwR8fPfI9i-jAkZvzjfp_a4JC2ZapekdHseOVV4wgYqPQFhmKByAv_iKm4zJMxjySHbcXUzOUn5FMsuIUSqByVu3oYQuZvFQIRnLQpKPjhwLY-pRHXhdIVs9aFP1jK-gyiiLxKz7Kngc5J_UzeJzkNmgYxavTyeynhUb_0Za3AKLsmDAlYXWutx0x-VRQ">
+<div class="absolute bottom-3 left-3 right-3 bg-surface/90 backdrop-blur-sm border border-outline-variant rounded-lg p-3 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-primary text-[20px]">verified</span>
+<span class="font-label-md text-label-md text-on-surface">12.400+ Buku Terselamatkan</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary bg-primary-fixed px-2.5 py-0.5 rounded-full">Bebas Ongkir</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Lokasi Offline Hub Kami -->
+<section class="space-y-8" id="lokasi-hub">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider">Titik Temu &amp; Kurasi</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary">
+            Lokasi Offline Hub Kami
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Datang langsung untuk membaca di tempat, menitipkan buku layak baca, atau mengambil pesanan tanpa biaya kirim.
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8">
+<!-- Hub 1: Hub Sagan, Yogyakarta -->
+<article class="bg-surface-container rounded-xl border border-outline-variant overflow-hidden flex flex-col warm-shadow-low hover:warm-shadow-high transition-shadow duration-300">
+<div class="relative h-56 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Warm heritage-style bookstore interior in Sagan Yogyakarta featuring teakwood tables, stacked vintage Indonesian literature, indoor plants, and a cozy coffee reading corner with soft morning light, archival cream and deep forest green aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCb1pCXR1u518twBC1kBqxE0C3xgQc64Anoprbe44rBxDpSUkf3u5z5gW5xRzi8pLJvtGkimsPe9kv6kKTkfRDeynrMuuYq9Gpo1FrIOCeEXbebnOOW-nd3zo9QEQeOxeXW6DnWsZ4qhXtPVStO4mV6s9_97f6Ge8KTdEDHxJLNMfBVkKvE2MsbzFEUJ3GUmNtvyZKQBwyQ_pR8VcPwJtcDfUcc3m3_WYl0-UncNmY">
+<div class="absolute top-4 left-4 bg-surface/95 backdrop-blur-sm border border-outline-variant px-3 py-1 rounded-full flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-primary">Buka 09.00-21.00 WIB</span>
+</div>
+</div>
+<div class="p-6 md:p-8 flex-1 flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">Hub Sagan, Yogyakarta</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-start gap-2 mt-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">location_on</span>
+<span>Jl. Sagan Baru No. 14, Sleman, Yogyakarta</span>
+</p>
+</div>
+<div class="space-y-2.5 pt-2">
+<p class="font-label-md text-label-md text-on-surface">Fasilitas Hub:</p>
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface border border-outline-variant text-body-sm font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-primary">local_cafe</span>
+                    Pojok Baca Kopi
+                  </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface border border-outline-variant text-body-sm font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-primary">inventory_2</span>
+                    Drop-off Titip Jual
+                  </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-primary-fixed border border-primary-container text-body-sm font-body-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">local_shipping</span>
+                    Click &amp; Collect Gratis Ongkir
+                  </span>
+</div>
+</div>
+</div>
+<button class="w-full inline-flex items-center justify-center gap-2 bg-tertiary-fixed-dim hover:bg-on-tertiary-container text-on-tertiary-fixed font-label-md text-label-md px-5 py-3.5 rounded-lg transition-colors duration-200 active:scale-95" onclick="openHubModal('Hub Sagan, Yogyakarta', 'Jl. Sagan Baru No. 14, Sleman, Yogyakarta', '09.00-21.00 WIB')">
+<span class="material-symbols-outlined text-[18px]">map</span>
+<span>Lihat Peta &amp; Jadwalkan Drop-off</span>
+</button>
+</div>
+</article>
+<!-- Hub 2: Hub Blok M, Jakarta Selatan -->
+<article class="bg-surface-container rounded-xl border border-outline-variant overflow-hidden flex flex-col warm-shadow-low hover:warm-shadow-high transition-shadow duration-300">
+<div class="relative h-56 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Modern literary community space in Blok M South Jakarta with warm wooden bookshelves, intimate discussion seating area, curated secondhand book displays, and warm ambient pendant lighting, editorial warm cream and deep green tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBG0b3-MJEse0ZNeIZK6RS223qgfwYg8houCWLeeRUnPuVRqow2ApQwbVs15vGG13_WR_xp_85Fj0kB6pLNB10hOWMDTM-ykWn939abv0W3v3lJQxN64BbNyfAPnwURDOST8bV1ifYeMXYL7I0dzmMMqd0GQoZSjxQjifHphHcRKuosIstBUNMPTsGj-92ID91QfqnRpfvzknGbJ3oDm3X_-nTbtBrfasV4vxbi6uk">
+<div class="absolute top-4 left-4 bg-surface/95 backdrop-blur-sm border border-outline-variant px-3 py-1 rounded-full flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-primary">Buka 10.00-22.00 WIB</span>
+</div>
+</div>
+<div class="p-6 md:p-8 flex-1 flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary">Hub Blok M, Jakarta Selatan</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-start gap-2 mt-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary shrink-0 mt-0.5">location_on</span>
+<span>Jl. Melawai Raya No. 28, Kebayoran Baru</span>
+</p>
+</div>
+<div class="space-y-2.5 pt-2">
+<p class="font-label-md text-label-md text-on-surface">Fasilitas Hub:</p>
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface border border-outline-variant text-body-sm font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-primary">forum</span>
+                    Ruang Diskusi Sastra
+                  </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface border border-outline-variant text-body-sm font-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-primary">fact_check</span>
+                    Kurasi Langsung
+                  </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-primary-fixed border border-primary-container text-body-sm font-body-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">shopping_bag</span>
+                    Click &amp; Collect
+                  </span>
+</div>
+</div>
+</div>
+<button class="w-full inline-flex items-center justify-center gap-2 bg-tertiary-fixed-dim hover:bg-on-tertiary-container text-on-tertiary-fixed font-label-md text-label-md px-5 py-3.5 rounded-lg transition-colors duration-200 active:scale-95" onclick="openHubModal('Hub Blok M, Jakarta Selatan', 'Jl. Melawai Raya No. 28, Kebayoran Baru', '10.00-22.00 WIB')">
+<span class="material-symbols-outlined text-[18px]">map</span>
+<span>Lihat Peta &amp; Jadwalkan Drop-off</span>
+</button>
+</div>
+</article>
+</div>
+</section>
+<!-- Agenda & Klub Baca Mendatang -->
+<section class="space-y-8" id="agenda-komunitas">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider">Pertemuan &amp; Diskusi</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary">
+            Agenda &amp; Klub Baca Mendatang
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Terbuka untuk mahasiswa, kolektor, dan pembaca umum. Tempat terbatas untuk menjaga kehangatan diskusi.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Event 1 -->
+<article class="bg-surface-container-low rounded-xl border border-outline-variant p-6 flex flex-col justify-between space-y-6 warm-shadow-low hover:warm-shadow-high transition-shadow duration-300">
+<div class="space-y-4">
+<div class="flex items-center justify-between gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed border border-primary-container text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">location_on</span>
+                Hub Sagan
+              </span>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-fixed px-2.5 py-1 rounded-full">Sisa 6 Kursi</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">
+              Bedah Buku: Bumi Manusia &amp; Sejarah Pergerakan
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Diskusi santai membedah konteks sejarah awal abad ke-20 dalam tetralogi Buru bersama pegiat literasi Yogyakarta.
+            </p>
+</div>
+<div class="space-y-4 pt-4 border-t border-outline-variant">
+<div class="flex items-center justify-between text-body-sm font-body-sm text-on-surface">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">calendar_today</span>
+                Sabtu, 25 Mei 2024
+              </span>
+<span class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">group</span>
+<span class="participant-count" data-count="19" data-max="25">19/25 Peserta</span>
+</span>
+</div>
+<button class="w-full py-2.5 px-4 rounded-lg border border-primary-container text-primary hover:bg-primary-container hover:text-on-primary font-label-md text-label-md transition-colors duration-200 active:scale-95" onclick="toggleRegister(this, 'Bedah Buku: Bumi Manusia')">
+              Daftar Gratis
+            </button>
+</div>
+</article>
+<!-- Event 2 -->
+<article class="bg-surface-container-low rounded-xl border border-outline-variant p-6 flex flex-col justify-between space-y-6 warm-shadow-low hover:warm-shadow-high transition-shadow duration-300">
+<div class="space-y-4">
+<div class="flex items-center justify-between gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed border border-primary-container text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">location_on</span>
+                Hub Blok M
+              </span>
+<span class="font-label-sm text-label-sm text-on-tertiary-fixed-variant bg-tertiary-fixed px-2.5 py-1 rounded-full">Kuota 30 Orang</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">
+              Tukar Buku Akhir Pekan &amp; Ngopi Bareng
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Bawa maksimal 3 buku bekas layak baca milikmu dan tukarkan langsung dengan koleksi pembaca lain sambil menikmati kopi seduh.
+            </p>
+</div>
+<div class="space-y-4 pt-4 border-t border-outline-variant">
+<div class="flex items-center justify-between text-body-sm font-body-sm text-on-surface">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">calendar_today</span>
+                Minggu, 2 Juni 2024
+              </span>
+<span class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">group</span>
+<span class="participant-count" data-count="18" data-max="30">18/30 Peserta</span>
+</span>
+</div>
+<button class="w-full py-2.5 px-4 rounded-lg border border-primary-container text-primary hover:bg-primary-container hover:text-on-primary font-label-md text-label-md transition-colors duration-200 active:scale-95" onclick="toggleRegister(this, 'Tukar Buku Akhir Pekan')">
+              Daftar Gratis
+            </button>
+</div>
+</article>
+<!-- Event 3 -->
+<article class="bg-surface-container-low rounded-xl border border-outline-variant p-6 flex flex-col justify-between space-y-6 warm-shadow-low hover:warm-shadow-high transition-shadow duration-300">
+<div class="space-y-4">
+<div class="flex items-center justify-between gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px]">videocam</span>
+                Online / Hybrid
+              </span>
+<span class="font-label-sm text-label-sm text-primary bg-primary-fixed px-2.5 py-1 rounded-full">Terbuka Umum</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">
+              Workshop Merawat Buku Lawas &amp; Patina Kertas
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Pelajari teknik membersihkan bercak foxing, memperbaiki jilid renggang, dan menyimpan buku langka di iklim tropis.
+            </p>
+</div>
+<div class="space-y-4 pt-4 border-t border-outline-variant">
+<div class="flex items-center justify-between text-body-sm font-body-sm text-on-surface">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary">calendar_today</span>
+                Rabu, 5 Juni 2024
+              </span>
+<span class="flex items-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">group</span>
+<span class="participant-count" data-count="42" data-max="50">42/50 Peserta</span>
+</span>
+</div>
+<button class="w-full py-2.5 px-4 rounded-lg border border-primary-container text-primary hover:bg-primary-container hover:text-on-primary font-label-md text-label-md transition-colors duration-200 active:scale-95" onclick="toggleRegister(this, 'Workshop Merawat Buku Lawas')">
+              Daftar Gratis
+            </button>
+</div>
+</article>
+</div>
+</section>
+<!-- Ulasan & Cerita Pembaca Sirkular -->
+<section class="space-y-8">
+<div class="space-y-2">
+<span class="font-label-md text-label-md text-secondary uppercase tracking-wider">Suara Komunitas</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-primary">
+          Ulasan &amp; Cerita Pembaca Sirkular
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Quote 1 -->
+<blockquote class="bg-surface-container-lowest rounded-xl border border-outline-variant p-6 flex flex-col justify-between space-y-6 warm-shadow-low">
+<div class="space-y-3">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-[28px]">format_quote</span>
+<p class="font-body-md text-body-md text-on-surface italic">
+              "Nemu buku referensi arsitektur terbitan 2012 di Hub Sagan dengan harga setengahnya. Kondisinya masih mulus, bahkan ada catatan pensil tipis dari pemilik sebelumnya yang justru membantu."
+            </p>
+</div>
+<footer class="flex items-center gap-3 pt-4 border-t border-outline-variant"><div class="w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 py-12"><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-outline-variant"><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary font-bold">Tentang BOOKVERSE</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Platform literasi sirkular untuk mahasiswa, kolektor, dan komunitas pembaca Indonesia.</p><ul class="space-y-2 pt-1"><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Kisah Kami</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="komunitas.html">Lokasi Offline Hub</a></li></ul></div><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary font-bold">Jelajah Platform</h3><ul class="space-y-2"><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="beranda.html#katalog-section">Katalog Buku</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="promo.html">Promo Pelajar</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="dashboard-penjual.html">Titip Jual</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="komunitas.html">Komunitas &amp; Klub Baca</a></li></ul></div><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary font-bold">Bantuan &amp; Kebijakan</h3><ul class="space-y-2"><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="chat.html">Pusat Bantuan</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Garansi 100% Layak Baca</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Syarat &amp; Ketentuan</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Kebijakan Privasi</a></li></ul></div><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary font-bold">Dukungan Logistik &amp; Bayar</h3><ul class="space-y-2"><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="komunitas.html">Click &amp; Collect Gratis Ongkir</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="lacak.html">Pengiriman Nasional</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="keranjang.html">Metode Pembayaran</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="profil.html">Kurasi Terverifikasi</a></li></ul></div></div><div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4"><p class="font-body-sm text-body-sm text-on-surface-variant">© 2025 BOOKVERSE Indonesia. Seluruh hak cipta dilindungi.</p><p class="font-body-sm text-body-sm text-on-surface-variant">Dibuat dengan cinta untuk pembaca buku Indonesia.</p></div></div></footer>
+</blockquote>
+<!-- Quote 2 -->
+<blockquote class="bg-surface-container-lowest rounded-xl border border-outline-variant p-6 flex flex-col justify-between space-y-6 warm-shadow-low">
+<div class="space-y-3">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-[28px]">format_quote</span>
+<p class="font-body-md text-body-md text-on-surface italic">
+              "Titip jual 12 novel sastra lama di Hub Blok M prosesnya cepat sekali. Kuratornya teliti, dan senang tahu buku-buku itu sekarang dibaca mahasiswa lain tanpa menumpuk di rak."
+            </p>
+</div>
+<footer class="flex items-center gap-3 pt-4 border-t border-outline-variant"><div class="w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 py-12"><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-outline-variant"><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary font-bold">Tentang BOOKVERSE</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Platform literasi sirkular untuk mahasiswa, kolektor, dan komunitas pembaca Indonesia.</p><ul class="space-y-2 pt-1"><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Kisah Kami</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="komunitas.html">Lokasi Offline Hub</a></li></ul></div><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary font-bold">Jelajah Platform</h3><ul class="space-y-2"><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="beranda.html#katalog-section">Katalog Buku</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="promo.html">Promo Pelajar</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="dashboard-penjual.html">Titip Jual</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="komunitas.html">Komunitas &amp; Klub Baca</a></li></ul></div><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary font-bold">Bantuan &amp; Kebijakan</h3><ul class="space-y-2"><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="chat.html">Pusat Bantuan</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Garansi 100% Layak Baca</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Syarat &amp; Ketentuan</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Kebijakan Privasi</a></li></ul></div><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary font-bold">Dukungan Logistik &amp; Bayar</h3><ul class="space-y-2"><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="komunitas.html">Click &amp; Collect Gratis Ongkir</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="lacak.html">Pengiriman Nasional</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="keranjang.html">Metode Pembayaran</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="profil.html">Kurasi Terverifikasi</a></li></ul></div></div><div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4"><p class="font-body-sm text-body-sm text-on-surface-variant">© 2025 BOOKVERSE Indonesia. Seluruh hak cipta dilindungi.</p><p class="font-body-sm text-body-sm text-on-surface-variant">Dibuat dengan cinta untuk pembaca buku Indonesia.</p></div></div></footer>
+</blockquote>
+<!-- Quote 3 -->
+<blockquote class="bg-surface-container-lowest rounded-xl border border-outline-variant p-6 flex flex-col justify-between space-y-6 warm-shadow-low">
+<div class="space-y-3">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-[28px]">format_quote</span>
+<p class="font-body-md text-body-md text-on-surface italic">
+              "Fitur Click &amp; Collect di Hub Blok M sangat menyelamatkan uang jajan. Pesan pagi, sore pulang kuliah langsung ambil tanpa ongkir sambil ikut diskusi sastra."
+            </p>
+</div>
+<footer class="flex items-center gap-3 pt-4 border-t border-outline-variant"><div class="w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 py-12"><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-outline-variant"><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary font-bold">Tentang BOOKVERSE</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Platform literasi sirkular untuk mahasiswa, kolektor, dan komunitas pembaca Indonesia.</p><ul class="space-y-2 pt-1"><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Kisah Kami</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="komunitas.html">Lokasi Offline Hub</a></li></ul></div><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary font-bold">Jelajah Platform</h3><ul class="space-y-2"><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="beranda.html#katalog-section">Katalog Buku</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="promo.html">Promo Pelajar</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="dashboard-penjual.html">Titip Jual</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="komunitas.html">Komunitas &amp; Klub Baca</a></li></ul></div><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary font-bold">Bantuan &amp; Kebijakan</h3><ul class="space-y-2"><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="chat.html">Pusat Bantuan</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Garansi 100% Layak Baca</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Syarat &amp; Ketentuan</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Kebijakan Privasi</a></li></ul></div><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary font-bold">Dukungan Logistik &amp; Bayar</h3><ul class="space-y-2"><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="komunitas.html">Click &amp; Collect Gratis Ongkir</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="lacak.html">Pengiriman Nasional</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="keranjang.html">Metode Pembayaran</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="profil.html">Kurasi Terverifikasi</a></li></ul></div></div><div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4"><p class="font-body-sm text-body-sm text-on-surface-variant">© 2025 BOOKVERSE Indonesia. Seluruh hak cipta dilindungi.</p><p class="font-body-sm text-body-sm text-on-surface-variant">Dibuat dengan cinta untuk pembaca buku Indonesia.</p></div></div></footer>
+</blockquote>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant mt-12"><div class="w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 py-12"><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-outline-variant"><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary font-bold">Tentang BOOKVERSE</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Platform literasi sirkular untuk mahasiswa, kolektor, dan komunitas pembaca Indonesia.</p><ul class="space-y-2 pt-1"><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Kisah Kami</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="komunitas.html">Lokasi Offline Hub</a></li></ul></div><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary font-bold">Jelajah Platform</h3><ul class="space-y-2"><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="beranda.html#katalog-section">Katalog Buku</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="promo.html">Promo Pelajar</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="dashboard-penjual.html">Titip Jual</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="komunitas.html">Komunitas &amp; Klub Baca</a></li></ul></div><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary font-bold">Bantuan &amp; Kebijakan</h3><ul class="space-y-2"><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="chat.html">Pusat Bantuan</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Garansi 100% Layak Baca</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Syarat &amp; Ketentuan</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Kebijakan Privasi</a></li></ul></div><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary font-bold">Dukungan Logistik &amp; Bayar</h3><ul class="space-y-2"><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="komunitas.html">Click &amp; Collect Gratis Ongkir</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="lacak.html">Pengiriman Nasional</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="keranjang.html">Metode Pembayaran</a></li><li><a class="text-body-sm font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="profil.html">Kurasi Terverifikasi</a></li></ul></div></div><div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4"><p class="font-body-sm text-body-sm text-on-surface-variant">© 2025 BOOKVERSE Indonesia. Seluruh hak cipta dilindungi.</p><p class="font-body-sm text-body-sm text-on-surface-variant">Dibuat dengan cinta untuk pembaca buku Indonesia.</p></div></div></footer>
+<!-- Modal Peta & Jadwalkan Drop-off -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-on-surface/50 backdrop-blur-sm p-4" id="hubModal">
+<div class="bg-surface rounded-xl border border-outline-variant max-w-md w-full p-6 space-y-5 warm-shadow-high">
+<div class="flex items-start justify-between gap-4">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary" id="modalHubTitle">Hub BOOKVERSE</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1" id="modalHubAddress"></p>
+</div>
+<button class="p-1.5 rounded-full hover:bg-surface-container text-on-surface-variant" onclick="closeHubModal()">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="bg-surface-container rounded-lg p-4 border border-outline-variant space-y-2">
+<p class="font-label-md text-label-md text-primary flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span>Jam Operasional: <span id="modalHubHours"></span></span>
+</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Pilih waktu kunjungan untuk drop-off titip jual atau pengambilan pesanan Click &amp; Collect.
+        </p>
+</div>
+<div class="space-y-3">
+<label class="block font-label-md text-label-md text-on-surface">Pilih Slot Waktu Drop-off</label>
+<select class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3 py-2.5 text-body-sm font-body-sm text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container" id="dropoffSlot">
+<option>Hari Ini — 14.00 - 16.00 WIB</option>
+<option>Besok — 10.00 - 12.00 WIB</option>
+<option>Besok — 16.00 - 18.00 WIB</option>
+</select>
+</div>
+<div class="flex gap-3 pt-2">
+<button class="flex-1 py-2.5 px-4 rounded-lg border border-outline-variant text-on-surface font-label-md text-label-md hover:bg-surface-container transition-colors" onclick="closeHubModal()">
+          Tutup
+        </button>
+<button class="flex-1 py-2.5 px-4 rounded-lg bg-tertiary-fixed-dim hover:bg-on-tertiary-container text-on-tertiary-fixed font-label-md text-label-md transition-colors" onclick="confirmDropoff()">
+          Konfirmasi Jadwal
+        </button>
+</div>
+</div>
+</div>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 bg-primary-container text-on-primary px-4 py-3 rounded-lg warm-shadow-high font-body-sm text-body-sm" id="toast">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed-dim">check_circle</span>
+<span id="toastMessage">Berhasil!</span>
+</div>
+<script>
+    // Smooth scroll for Hero CTA links
+    document.querySelectorAll('.hero-cta-link').forEach((link) => {
+      link.addEventListener('click', (e) => {
+        const targetId = link.getAttribute('href');
+        if (targetId && targetId.startsWith('#')) {
+          const targetEl = document.querySelector(targetId);
+          if (targetEl) {
+            e.preventDefault();
+            targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+      });
+    });
+
+    function openHubModal(title, address, hours) {
+      document.getElementById('modalHubTitle').textContent = title;
+      document.getElementById('modalHubAddress').textContent = address;
+      document.getElementById('modalHubHours').textContent = hours;
+      const modal = document.getElementById('hubModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeHubModal() {
+      const modal = document.getElementById('hubModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Close modal when clicking backdrop or pressing Escape
+    document.getElementById('hubModal').addEventListener('click', (e) => {
+      if (e.target.id === 'hubModal') {
+        closeHubModal();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeHubModal();
+      }
+    });
+
+    function confirmDropoff() {
+      const slot = document.getElementById('dropoffSlot').value;
+      closeHubModal();
+      showToast('Jadwal drop-off (' + slot + ') berhasil disimpan! Kode antrean dikirim ke email.');
+    }
+
+    function toggleRegister(btn, eventName) {
+      const card = btn.closest('article');
+      const countEl = card ? card.querySelector('.participant-count') : null;
+
+      if (btn.dataset.registered === 'true') {
+        btn.dataset.registered = 'false';
+        btn.textContent = 'Daftar Gratis';
+        btn.classList.remove('bg-primary-container', 'text-on-primary');
+        btn.classList.add('border', 'border-primary-container', 'text-primary');
+        if (countEl) {
+          const current = parseInt(countEl.dataset.count, 10) - 1;
+          countEl.dataset.count = current;
+          countEl.textContent = `${current}/${countEl.dataset.max} Peserta`;
+        }
+        showToast('Pendaftaran dibatalkan: ' + eventName);
+      } else {
+        btn.dataset.registered = 'true';
+        btn.textContent = 'Terdaftar ✓';
+        btn.classList.add('bg-primary-container', 'text-on-primary');
+        if (countEl) {
+          const current = parseInt(countEl.dataset.count, 10) + 1;
+          countEl.dataset.count = current;
+          countEl.textContent = `${current}/${countEl.dataset.max} Peserta`;
+        }
+        showToast('Berhasil mendaftar: ' + eventName);
+      }
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastMessage').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3500);
+    }
+  </script>
+
+
+
+
+</body></html>

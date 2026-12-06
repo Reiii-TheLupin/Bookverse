@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Daftar Alamat &amp; Pengaturan Akun — BOOKVERSE</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-primary": "#a5d0b9",
+            "outline": "#717973",
+            "on-primary": "#ffffff",
+            "surface-container-low": "#fdf1ec",
+            "outline-variant": "#c1c8c2",
+            "secondary-container": "#fd9fa4",
+            "inverse-surface": "#352f2c",
+            "on-secondary": "#ffffff",
+            "background": "#fff8f5",
+            "secondary": "#93474d",
+            "on-tertiary": "#ffffff",
+            "surface-variant": "#ece0db",
+            "primary-fixed-dim": "#a5d0b9",
+            "on-primary-fixed-variant": "#274e3d",
+            "secondary-fixed": "#ffdada",
+            "surface-tint": "#3f6653",
+            "inverse-on-surface": "#faeee9",
+            "on-surface-variant": "#414844",
+            "on-primary-container": "#86af99",
+            "surface-dim": "#e3d8d3",
+            "tertiary-container": "#523600",
+            "on-surface": "#201a18",
+            "on-secondary-fixed": "#3d050e",
+            "surface": "#fff8f5",
+            "error": "#ba1a1a",
+            "primary-fixed": "#c1ecd4",
+            "on-secondary-container": "#783339",
+            "on-background": "#201a18",
+            "on-tertiary-container": "#d89a25",
+            "surface-bright": "#fff8f5",
+            "surface-container-high": "#f2e6e1",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-fixed-dim": "#fdba45",
+            "surface-container-highest": "#ece0db",
+            "on-secondary-fixed-variant": "#753137",
+            "tertiary-fixed": "#ffdeae",
+            "secondary-fixed-dim": "#ffb3b6",
+            "error-container": "#ffdad6",
+            "on-tertiary-fixed-variant": "#604100",
+            "primary": "#012d1d",
+            "on-error": "#ffffff",
+            "on-tertiary-fixed": "#281900",
+            "tertiary": "#352200",
+            "on-primary-fixed": "#002114",
+            "on-error-container": "#93000a",
+            "surface-container": "#f8ebe6",
+            "primary-container": "#1b4332"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "gutter": "1rem",
+            "space-md": "1rem",
+            "space-xl": "2.5rem",
+            "space-sm": "0.5rem",
+            "margin": "1rem",
+            "margin-tablet": "2rem",
+            "space-xs": "0.25rem",
+            "margin-desktop": "3rem",
+            "gutter-desktop": "1.5rem"
+          },
+          "fontFamily": {
+            "label-md": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Literata"],
+            "display-lg": ["Literata"],
+            "headline-lg": ["Literata"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Literata"],
+            "body-md": ["Plus Jakarta Sans"],
+            "title-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-md": ["Literata"],
+            "headline-sm": ["Literata"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "body-md": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .warm-card-shadow {
+      box-shadow: 0 4px 12px rgba(44, 38, 35, 0.06), 0 1px 3px rgba(44, 38, 35, 0.04);
+    }
+
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+
+<body class="bg-background text-on-background font-body-md text-body-md antialiased min-h-screen flex flex-col">
+  <!-- TopNavBar -->
+  <header class="bg-surface sticky top-0 z-40 shadow-sm">
+    <div class="flex justify-between items-center w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 h-16 md:h-20 gap-4">
+      <!-- Left: Brand + Search -->
+      <div class="flex items-center gap-4 lg:gap-8 flex-1">
+        <a class="flex items-center gap-2.5 shrink-0" href="beranda.html">
+          <div class="w-10 h-10 bg-[#1b4332] rounded-lg flex items-center justify-center shrink-0"><span
+              class="material-symbols-outlined text-white text-[22px]" data-icon="menu_book">menu_book</span></div>
+          <div class="flex flex-col"><span
+              class="font-['Literata'] font-bold text-xl text-[#1b4332] leading-tight tracking-tight">BOOKVERSE</span><span
+              class="font-['Plus_Jakarta_Sans'] text-[11px] text-[#57534e] leading-tight">Tambah Ilmu dengan Baca
+              Buku</span></div>
+        </a>
+        <div class="hidden md:flex items-center relative w-full max-w-md">
+          <span
+            class="material-symbols-outlined text-on-surface-variant absolute left-3.5 text-[20px] pointer-events-none"
+            data-icon="search">search</span>
+          <input
+            class="w-full bg-surface-container-lowest border border-outline-variant rounded-full pl-10 pr-4 py-2 text-body-sm font-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container transition-all"
+            placeholder="Cari judul, pengarang, penerbit, atau ISBN..." type="text">
+        </div>
+      </div>
+      <!-- Center/Right: Nav Links (Desktop) -->
+      <nav class="hidden lg:flex items-center gap-6">
+        <a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+          href="beranda.html#katalog-section">Katalog</a>
+        <a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+          href="promo.html">Promo Pelajar</a>
+        <a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+          href="dashboard-penjual.html">Titip Jual</a>
+        <a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors duration-200"
+          href="komunitas.html">Komunitas</a>
+      </nav>
+      <!-- Trailing Actions -->
+      <div class="flex items-center gap-3 md:gap-4 shrink-0">
+        <button aria-label="Favorit"
+          class="p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors duration-200 active:scale-95">
+          <span class="material-symbols-outlined text-[22px]" data-icon="favorite">favorite</span>
+        </button>
+        <button aria-label="Keranjang Belanja"
+          class="relative p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors duration-200 active:scale-95">
+          <span class="material-symbols-outlined text-[22px]" data-icon="shopping_cart">shopping_cart</span>
+          <span class="absolute top-1 right-1 w-2 h-2 rounded-full bg-on-tertiary-container"></span>
+        </button>
+        <a class="flex items-center gap-2 pl-1 pr-2 py-1 rounded-full bg-primary-fixed/60 border border-primary-container/30"
+          href="profil.html"><img alt="Mahasiswa Terverifikasi"
+            class="w-8 h-8 rounded-full object-cover border border-primary-container"
+            data-alt="Portrait of an Indonesian male university student in his early twenties wearing round glasses and a casual olive linen shirt, smiling warmly in a sunlit independent bookshop filled with wooden shelves and vintage books. Soft natural daylight, warm archival paper tones, editorial photography style."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmjbFCLDGpF0YhX3gOA5w4QtgLDjg0tuukDZXfXUOH7b46OdvhpIyHGjOygTxgWYx9UaHMuY8aIswi1ICLzp4K3-dPlMqGpzi4wlhpGbLgsG9bL14o6_0eSj7zVUXp0VirLIGY_uBhEB_LrCZuqLdVt0z2r6x0IE482HwEOtAZdL3ch6SD8T8hD2uTMTrKFNEvACGERXKYHrYv8Pn-BsKl9z5bbtncoRgfwksr8Ys"><span
+            class="hidden sm:inline text-label-sm font-label-sm text-primary">Raihan D.</span><span
+            class="material-symbols-outlined text-[18px] text-primary" data-icon="expand_more">expand_more</span></a>
+      </div>
+    </div>
+  </header>
+  <!-- Main Content -->
+  <main class="flex-1 w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 py-6 md:py-10">
+    <!-- Breadcrumb -->
+    <nav aria-label="Breadcrumb" class="mb-6">
+      <ol class="flex items-center gap-2 text-body-sm font-body-sm text-on-surface-variant">
+        <li><a class="hover:text-primary transition-colors" href="beranda.html">Beranda</a></li>
+        <li><span class="material-symbols-outlined text-[16px] align-middle"
+            data-icon="chevron_right">chevron_right</span></li>
+        <li><a class="hover:text-primary transition-colors" href="profil.html">Akun Saya</a></li>
+        <li><span class="material-symbols-outlined text-[16px] align-middle"
+            data-icon="chevron_right">chevron_right</span></li>
+        <li aria-current="page" class="text-primary font-semibold">Daftar Alamat &amp; Pengaturan</li>
+      </ol>
+    </nav>
+    <!-- 2-Column Layout -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+      <!-- Left Sidebar (4 cols on desktop) -->
+      <aside class="lg:col-span-4 space-y-6">
+        <!-- Profile Card -->
+        <div class="bg-surface-container-low border border-outline-variant/60 rounded-xl p-6 warm-card-shadow">
+          <div class="flex items-center gap-4">
+            <img alt="Raihan Dwi Putra"
+              class="w-16 h-16 rounded-full object-cover border-2 border-primary-container shrink-0"
+              data-alt="Close-up editorial portrait of Raihan Dwi Putra, an Indonesian university student with neat dark hair and a warm expression, seated beside a stack of classic Indonesian literature books on a wooden desk. Warm archival cream and deep forest green color palette, soft natural window light."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAed7bpFkQ2Wf986VM-4AYTl1YiSi8W9NRNiNcpVXhoACFfh3-lX7bekMLB-E4ZcNM1gFNrHeZqi2B-Ae_9BfS_EwY6kNIPKjclFn5p0vHZLtRmx0DwZadkliek3vw7WnVetVX2cZ8eYNS6-m25m660YRzzvIoxXWdevA9PObfX-egN-WgyzwnoSmQOem9YU77dDObgRgTF3dzTIEowbeniAMu3dohGX46TVEz1R7E">
+            <div>
+              <h2 class="font-headline-sm text-headline-sm text-on-surface">Raihan Dwi Putra</h2>
+              <div
+                class="inline-flex items-center gap-1.5 mt-1 px-2.5 py-0.5 rounded-full bg-primary-fixed border border-primary-container/40 text-primary text-label-sm font-label-sm">
+                <span class="material-symbols-outlined text-[14px]" data-icon="verified"
+                  style="font-variation-settings: 'FILL' 1;">verified</span>
+                <span>Mahasiswa Terverifikasi - Cyber University</span>
+              </div>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-outline-variant/50 grid grid-cols-2 gap-3 text-center">
+            <div class="bg-surface-container rounded-lg p-2.5">
+              <p class="font-headline-sm text-headline-sm text-primary">14</p>
+              <p class="font-body-sm text-body-sm text-on-surface-variant">Buku Dibeli</p>
+            </div>
+            <div class="bg-surface-container rounded-lg p-2.5">
+              <p class="font-headline-sm text-headline-sm text-primary">6</p>
+              <p class="font-body-sm text-body-sm text-on-surface-variant">Titip Jual</p>
+            </div>
+          </div>
+        </div>
+        <!-- Account Navigation Menu -->
+        <nav aria-label="Navigasi Akun"
+          class="bg-surface-container-low border border-outline-variant/60 rounded-xl p-3 warm-card-shadow">
+          <ul class="space-y-1">
+            <li>
+              <a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors"
+                href="profil.html">
+                <span class="material-symbols-outlined text-[20px]" data-icon="receipt_long">receipt_long</span>
+                <span class="font-body-md text-body-md">Riwayat Pembelian</span>
+              </a>
+            </li>
+            <li>
+              <a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors"
+                href="wishlist.html">
+                <span class="material-symbols-outlined text-[20px]" data-icon="bookmarks">bookmarks</span>
+                <span class="font-body-md text-body-md">Rak Impian (Wishlist)</span>
+              </a>
+            </li>
+            <li>
+              <a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors"
+                href="dashboard-penjual.html">
+                <span class="material-symbols-outlined text-[20px]" data-icon="auto_stories">auto_stories</span>
+                <span class="font-body-md text-body-md">Titip Jual Buku Saya</span>
+              </a>
+            </li>
+            <li>
+              <a aria-current="page"
+                class="flex items-center gap-3 px-4 py-3 rounded-lg bg-primary-container text-on-primary font-semibold shadow-sm"
+                href="alamat.html">
+                <span class="material-symbols-outlined text-[20px]" data-icon="location_on"
+                  style="font-variation-settings: 'FILL' 1;">location_on</span>
+                <span class="font-body-md text-body-md">Daftar Alamat Kirim</span>
+              </a>
+            </li>
+            <li>
+              <a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors"
+                href="#pengaturan-keamanan">
+                <span class="material-symbols-outlined text-[20px]" data-icon="manage_accounts">manage_accounts</span>
+                <span class="font-body-md text-body-md">Pengaturan &amp; Keamanan</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+      <!-- Right Column (8 cols on desktop) -->
+      <div class="lg:col-span-8 space-y-8">
+        <!-- Section 1: Daftar Alamat Pengiriman -->
+        <section aria-labelledby="heading-alamat"
+          class="bg-surface-container-low border border-outline-variant/60 rounded-xl p-6 md:p-8 warm-card-shadow">
+          <div
+            class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-outline-variant/50">
+            <div>
+              <h1 class="font-headline-md text-headline-md text-primary" id="heading-alamat">Daftar Alamat Pengiriman
+              </h1>
+              <p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Kelola alamat pengiriman buku dan titik
+                ambil bebas ongkir Anda.</p>
+            </div>
+            <button
+              class="inline-flex items-center justify-center gap-2 bg-on-tertiary-container hover:bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-md text-label-md px-4 py-2.5 rounded-lg transition-colors active:scale-98 shrink-0"
+              onclick="openAddressModal()" type="button">
+              <span class="material-symbols-outlined text-[18px]" data-icon="add">add</span>
+              <span>Tambah Alamat Baru</span>
+            </button>
+          </div>
+          <!-- Address Cards Grid -->
+          <div class="mt-6 space-y-4">
+            <div class="space-y-4" id="address-list">
+              <div class="bg-surface-container-lowest border-2 border-primary-container rounded-xl p-5 relative">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <div class="flex items-center gap-2.5">
+                    <span class="font-title-md text-title-md text-on-surface">Kos Pogung Kidul</span>
+                    <span
+                      class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary-fixed text-primary border border-primary-container/40 text-label-sm font-label-sm">
+                      <span class="material-symbols-outlined text-[13px]" data-icon="check_circle"
+                        style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                      Alamat Utama
+                    </span>
+                  </div>
+                  <span class="text-body-sm font-body-sm text-on-surface-variant">Penerima: Raihan Dwi Putra</span>
+                </div>
+                <p class="font-body-md text-body-md text-on-surface">
+                  Jl. Pogung Kidul No. 14, Sinduadi, Kec. Mlati, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55284
+                </p>
+                <p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                  +62 812-3456-7890 • Catatan: Titip di rak paket depan pos satpam kos
+                </p>
+                <div
+                  class="mt-4 pt-3 border-t border-outline-variant/40 flex flex-wrap items-center justify-between gap-3">
+                  <div class="flex items-center gap-4">
+                    <button
+                      class="inline-flex items-center gap-1.5 text-label-md font-label-md text-primary hover:underline"
+                      onclick="openAddressModal(1)" type="button">
+                      <span class="material-symbols-outlined text-[16px]" data-icon="edit">edit</span>
+                      Ubah
+                    </button>
+                    <button
+                      class="inline-flex items-center gap-1.5 text-label-md font-label-md text-secondary hover:underline"
+                      onclick="requestDeleteAddress(1)" type="button">
+                      <span class="material-symbols-outlined text-[16px]" data-icon="delete">delete</span>
+                      Hapus
+                    </button>
+                  </div>
+
+                </div>
+              </div>
+
+              <div class="bg-surface-container border border-outline-variant/70 rounded-xl p-5">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <div class="flex items-center gap-2.5">
+                    <span class="font-title-md text-title-md text-on-surface">Rumah Orang Tua - Jakarta</span>
+
+                  </div>
+                  <span class="text-body-sm font-body-sm text-on-surface-variant">Penerima: Budi Rahardian</span>
+                </div>
+                <p class="font-body-md text-body-md text-on-surface">
+                  Jl. Kemang Timur No. 42, Bangka, Kec. Mampang Prpt., Kota Jakarta Selatan, DKI Jakarta 12730
+                </p>
+                <p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                  +62 811-9876-5432
+                </p>
+                <div
+                  class="mt-4 pt-3 border-t border-outline-variant/40 flex flex-wrap items-center justify-between gap-3">
+                  <div class="flex items-center gap-4">
+                    <button
+                      class="inline-flex items-center gap-1.5 text-label-md font-label-md text-primary hover:underline"
+                      onclick="openAddressModal(2)" type="button">
+                      <span class="material-symbols-outlined text-[16px]" data-icon="edit">edit</span>
+                      Ubah
+                    </button>
+                    <button
+                      class="inline-flex items-center gap-1.5 text-label-md font-label-md text-secondary hover:underline"
+                      onclick="requestDeleteAddress(2)" type="button">
+                      <span class="material-symbols-outlined text-[16px]" data-icon="delete">delete</span>
+                      Hapus
+                    </button>
+                  </div>
+                  <button
+                    class="px-3.5 py-1.5 rounded-lg border border-primary-container text-primary font-label-md text-label-md hover:bg-primary-container/10 transition-colors"
+                    onclick="setPrimaryAddress(2)" type="button">
+                    Jadikan Utama
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- Info Titik Ambil Gratis Ongkir -->
+            <div
+              class="bg-tertiary-fixed/40 border border-on-tertiary-container/40 rounded-xl p-4 flex items-start gap-3.5">
+              <div
+                class="w-10 h-10 rounded-lg bg-on-tertiary-container/20 text-on-tertiary-fixed-variant flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[22px]" data-icon="storefront">storefront</span>
+              </div>
+              <div class="flex-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="font-title-md text-title-md text-on-tertiary-fixed">Titik Ambil Gratis Ongkir: Hub Sagan,
+                    Yogyakarta</h3>
+                  <span
+                    class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary text-label-sm font-label-sm">Gratis
+                    Ongkir</span>
+                </div>
+                <p class="font-body-sm text-body-sm text-on-tertiary-fixed-variant mt-1">
+                  Jl. Prof. Herman Yohanes No. 18, Sagan, Gondokusuman. Buka setiap hari 09.00 – 21.00 WIB. Ambil
+                  langsung buku pesanan Anda sambil menikmati sudut baca komunitas.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Section 2: Pengaturan & Keamanan Akun -->
+        <section aria-labelledby="heading-keamanan"
+          class="bg-surface-container-low border border-outline-variant/60 rounded-xl p-6 md:p-8 warm-card-shadow"
+          id="pengaturan-keamanan">
+          <div class="pb-5 border-b border-outline-variant/50">
+            <h2 class="font-headline-md text-headline-md text-primary" id="heading-keamanan">Pengaturan &amp; Keamanan
+              Akun</h2>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Perbarui kontak terverifikasi, kata sandi,
+              dan preferensi notifikasi literasi Anda.</p>
+          </div>
+          <!-- Compact Form -->
+          <form class="mt-6 space-y-5"
+            onsubmit="event.preventDefault(); showToast('Pengaturan akun berhasil disimpan!');">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <!-- Email -->
+              <div>
+                <label class="block font-label-md text-label-md text-on-surface mb-1.5" for="email-input">Email Kampus /
+                  Akun</label>
+                <div class="relative">
+                  <input
+                    class="w-full bg-surface-container border border-outline-variant rounded-lg px-3.5 py-2.5 pr-28 text-body-md font-body-md text-on-surface focus:outline-none"
+                    id="email-input" readonly="" type="email" value="raihan.d@cyberuniversity.ac.id">
+                  <span
+                    class="absolute right-2.5 top-1/2 -translate-y-1/2 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-primary-fixed text-primary text-label-sm font-label-sm">
+                    <span class="material-symbols-outlined text-[13px]" data-icon="verified"
+                      style="font-variation-settings: 'FILL' 1;">verified</span>
+                    Terverifikasi
+                  </span>
+                </div>
+              </div>
+              <!-- Nomor WhatsApp -->
+              <div>
+                <label class="block font-label-md text-label-md text-on-surface mb-1.5" for="wa-input">Nomor
+                  WhatsApp</label>
+                <input
+                  class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 py-2.5 text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container focus:border-primary-container"
+                  id="wa-input" type="tel" value="+62 812-3456-7890">
+              </div>
+            </div>
+            <!-- Password Row -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-2">
+              <div>
+                <p class="font-label-md text-label-md text-on-surface">Kata Sandi Akun</p>
+                <p class="font-body-sm text-body-sm text-on-surface-variant" id="password-last-changed">Terakhir diubah
+                  3 bulan yang lalu</p>
+              </div>
+              <button
+                class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg border border-primary-container text-primary font-label-md text-label-md hover:bg-primary-container/10 transition-colors shrink-0"
+                onclick="openPasswordModal()" type="button">
+                <span class="material-symbols-outlined text-[18px]" data-icon="lock_reset">lock_reset</span>
+                <span>Ubah Kata Sandi</span>
+              </button>
+            </div>
+            <!-- Notification Toggles -->
+            <div class="pt-5 border-t border-outline-variant/50 space-y-4">
+              <h3 class="font-title-md text-title-md text-on-surface">Preferensi Notifikasi</h3>
+              <!-- Toggle 1 -->
+              <label
+                class="flex items-center justify-between gap-4 cursor-pointer p-3 rounded-lg bg-surface-container/60 hover:bg-surface-container transition-colors">
+                <div>
+                  <p class="font-body-md text-body-md font-semibold text-on-surface">Update Status Pesanan</p>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">Notifikasi pengiriman, resi, dan kesiapan
+                    ambil di Hub Sagan.</p>
+                </div>
+                <input checked="" class="sr-only peer" type="checkbox">
+                <div
+                  class="w-11 h-6 bg-outline-variant rounded-full peer peer-checked:bg-primary-container relative transition-colors shrink-0 after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:bg-on-primary after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:translate-x-5">
+                </div>
+              </label>
+              <!-- Toggle 2 -->
+              <label
+                class="flex items-center justify-between gap-4 cursor-pointer p-3 rounded-lg bg-surface-container/60 hover:bg-surface-container transition-colors">
+                <div>
+                  <p class="font-body-md text-body-md font-semibold text-on-surface">Promo Pelajar &amp; Voucher KTM</p>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">Diskon khusus mahasiswa dan voucher buku
+                    teks semester baru.</p>
+                </div>
+                <input checked="" class="sr-only peer" type="checkbox">
+                <div
+                  class="w-11 h-6 bg-outline-variant rounded-full peer peer-checked:bg-primary-container relative transition-colors shrink-0 after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:bg-on-primary after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:translate-x-5">
+                </div>
+              </label>
+              <!-- Toggle 3 -->
+              <label
+                class="flex items-center justify-between gap-4 cursor-pointer p-3 rounded-lg bg-surface-container/60 hover:bg-surface-container transition-colors">
+                <div>
+                  <p class="font-body-md text-body-md font-semibold text-on-surface">Info Klub Baca Hub</p>
+                  <p class="font-body-sm text-body-sm text-on-surface-variant">Jadwal diskusi buku mingguan dan bedah
+                    karya di Hub Sagan.</p>
+                </div>
+                <input class="sr-only peer" type="checkbox">
+                <div
+                  class="w-11 h-6 bg-outline-variant rounded-full peer peer-checked:bg-primary-container relative transition-colors shrink-0 after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:bg-on-primary after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:translate-x-5">
+                </div>
+              </label>
+            </div>
+            <div class="pt-3 flex justify-end">
+              <button
+                class="bg-on-tertiary-container hover:bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-md text-label-md px-6 py-2.5 rounded-lg transition-colors active:scale-98"
+                type="submit">
+                Simpan Perubahan
+              </button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+  <!-- Footer -->
+  <footer class="bg-surface-container-low border-t border-outline-variant mt-12">
+    <div class="w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 py-10">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 pb-8 border-b border-outline-variant/50">
+        <div class="lg:col-span-4 space-y-3">
+          <div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-[24px]"
+              data-icon="menu_book">menu_book</span><span
+              class="text-headline-sm font-headline-sm text-primary font-bold">BOOKVERSE</span></div>
+          <p class="text-body-sm font-body-sm text-on-surface-variant">Platform kurasi buku terpercaya untuk mahasiswa
+            dan pembaca Indonesia. Garansi 100% Layak Baca.</p>
+        </div>
+        <div class="lg:col-span-2 space-y-3">
+          <h3 class="text-label-md font-label-md text-on-surface">Tentang BOOKVERSE</h3>
+          <ul class="space-y-2 text-body-sm font-body-sm text-on-surface-variant">
+            <li><a class="hover:text-primary transition-colors" href="#">Tentang Kami</a></li>
+            <li><a class="hover:text-primary transition-colors" href="komunitas.html">Hub Komunitas</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#">Karir</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#">Blog Literasi</a></li>
+          </ul>
+        </div>
+        <div class="lg:col-span-2 space-y-3">
+          <h3 class="text-label-md font-label-md text-on-surface">Jelajah Platform</h3>
+          <ul class="space-y-2 text-body-sm font-body-sm text-on-surface-variant">
+            <li><a class="hover:text-primary transition-colors" href="beranda.html#katalog-section">Katalog Buku</a>
+            </li>
+            <li><a class="hover:text-primary transition-colors" href="promo.html">Promo Pelajar</a></li>
+            <li><a class="hover:text-primary transition-colors" href="dashboard-penjual.html">Titip Jual Buku</a></li>
+            <li><a class="hover:text-primary transition-colors" href="komunitas.html">Klub Baca Hub</a></li>
+          </ul>
+        </div>
+        <div class="lg:col-span-2 space-y-3">
+          <h3 class="text-label-md font-label-md text-on-surface">Bantuan &amp; Kebijakan</h3>
+          <ul class="space-y-2 text-body-sm font-body-sm text-on-surface-variant">
+            <li><a class="hover:text-primary transition-colors" href="chat.html">Pusat Bantuan</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#">Syarat &amp; Ketentuan</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#">Kebijakan Privasi</a></li>
+            <li><a class="hover:text-primary transition-colors" href="#">Garansi Layak Baca</a></li>
+          </ul>
+        </div>
+        <div class="lg:col-span-2 space-y-3">
+          <h3 class="text-label-md font-label-md text-on-surface">Dukungan Logistik &amp; Bayar</h3>
+          <ul class="space-y-2 text-body-sm font-body-sm text-on-surface-variant">
+            <li><a class="hover:text-primary transition-colors" href="komunitas.html">Titik Ambil Hub Sagan</a></li>
+            <li><a class="hover:text-primary transition-colors" href="lacak.html">Lacak Pengiriman</a></li>
+            <li><a class="hover:text-primary transition-colors" href="keranjang.html">Metode Pembayaran</a></li>
+            <li><a class="hover:text-primary transition-colors" href="chat.html">Pengembalian Dana</a></li>
+          </ul>
+        </div>
+      </div>
+      <div
+        class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-body-sm font-body-sm text-on-surface-variant">
+        <p>© 2025 BOOKVERSE Indonesia. Seluruh hak cipta dilindungi.</p>
+        <p>Dibuat dengan cinta untuk pembaca buku Indonesia.</p>
+      </div>
+    </div>
+  </footer>
+  <!-- Modal Tambah / Ubah Alamat -->
+  <div aria-labelledby="address-modal-title" aria-modal="true"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-on-background/50 backdrop-blur-xs p-4"
+    id="address-modal" role="dialog">
+    <div class="bg-surface-container-low border border-outline-variant rounded-xl w-full max-w-lg p-6 warm-card-shadow">
+      <div class="flex items-center justify-between pb-4 border-b border-outline-variant/50">
+        <h3 class="font-headline-sm text-headline-sm text-primary" id="address-modal-title">Tambah Alamat Baru</h3>
+        <button aria-label="Tutup modal"
+          class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors"
+          onclick="closeAddressModal()" type="button">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <form class="mt-5 space-y-4" id="address-form" onsubmit="saveAddress(event)">
+        <input id="address-id" type="hidden">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block font-label-md text-label-md text-on-surface mb-1" for="addr-label">Label Alamat</label>
+            <input
+              class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 py-2 text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container"
+              id="addr-label" placeholder="Contoh: Kos, Rumah, Kampus" required="" type="text">
+          </div>
+          <div>
+            <label class="block font-label-md text-label-md text-on-surface mb-1" for="addr-recipient">Nama
+              Penerima</label>
+            <input
+              class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 py-2 text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container"
+              id="addr-recipient" placeholder="Nama lengkap penerima" required="" type="text">
+          </div>
+        </div>
+        <div>
+          <label class="block font-label-md text-label-md text-on-surface mb-1" for="addr-phone">Nomor Telepon /
+            WhatsApp</label>
+          <input
+            class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 py-2 text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container"
+            id="addr-phone" placeholder="+62 812-xxxx-xxxx" required="" type="tel">
+        </div>
+        <div>
+          <label class="block font-label-md text-label-md text-on-surface mb-1" for="addr-full">Alamat Lengkap</label>
+          <textarea
+            class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 py-2 text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container"
+            id="addr-full" placeholder="Nama jalan, nomor rumah/kos, kecamatan, kota, kode pos" required=""
+            rows="3"></textarea>
+        </div>
+        <div>
+          <label class="block font-label-md text-label-md text-on-surface mb-1" for="addr-note">Catatan Kurir
+            (Opsional)</label>
+          <input
+            class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 py-2 text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container"
+            id="addr-note" placeholder="Contoh: Titip di pos satpam" type="text">
+        </div>
+        <div class="pt-3 flex items-center justify-end gap-3 border-t border-outline-variant/50">
+          <button
+            class="px-4 py-2 rounded-lg border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-colors"
+            onclick="closeAddressModal()" type="button">Batal</button>
+          <button
+            class="bg-on-tertiary-container hover:bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-md text-label-md px-5 py-2 rounded-lg transition-colors"
+            type="submit">Simpan Alamat</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <!-- Modal Konfirmasi Hapus Alamat -->
+  <div aria-labelledby="delete-modal-title" aria-modal="true"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-on-background/50 backdrop-blur-xs p-4"
+    id="delete-modal" role="dialog">
+    <div class="bg-surface-container-low border border-outline-variant rounded-xl w-full max-w-md p-6 warm-card-shadow">
+      <div class="flex items-start gap-3.5">
+        <div
+          class="w-10 h-10 rounded-full bg-error-container text-on-error-container flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[22px]">delete_forever</span>
+        </div>
+        <div>
+          <h3 class="font-headline-sm text-headline-sm text-on-surface" id="delete-modal-title">Hapus Alamat?</h3>
+          <p class="font-body-sm text-body-sm text-on-surface-variant mt-1" id="delete-modal-desc">Apakah Anda yakin
+            ingin menghapus alamat ini dari daftar pengiriman?</p>
+        </div>
+      </div>
+      <div class="mt-6 flex items-center justify-end gap-3">
+        <button
+          class="px-4 py-2 rounded-lg border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-colors"
+          onclick="closeDeleteModal()" type="button">Batal</button>
+        <button
+          class="bg-error hover:bg-on-error-container text-on-error font-label-md text-label-md px-4 py-2 rounded-lg transition-colors"
+          onclick="confirmDeleteAddress()" type="button">Ya, Hapus</button>
+      </div>
+    </div>
+  </div>
+  <!-- Modal Ubah Kata Sandi -->
+  <div aria-labelledby="password-modal-title" aria-modal="true"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-on-background/50 backdrop-blur-xs p-4"
+    id="password-modal" role="dialog">
+    <div class="bg-surface-container-low border border-outline-variant rounded-xl w-full max-w-md p-6 warm-card-shadow">
+      <div class="flex items-center justify-between pb-4 border-b border-outline-variant/50">
+        <h3 class="font-headline-sm text-headline-sm text-primary" id="password-modal-title">Ubah Kata Sandi</h3>
+        <button aria-label="Tutup modal"
+          class="p-1.5 rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors"
+          onclick="closePasswordModal()" type="button">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <form class="mt-5 space-y-4" id="password-form" onsubmit="savePassword(event)">
+        <div>
+          <label class="block font-label-md text-label-md text-on-surface mb-1" for="pw-current">Kata Sandi Saat
+            Ini</label>
+          <input
+            class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 py-2 text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container"
+            id="pw-current" required="" type="password">
+        </div>
+        <div>
+          <label class="block font-label-md text-label-md text-on-surface mb-1" for="pw-new">Kata Sandi Baru</label>
+          <input
+            class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 py-2 text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container"
+            id="pw-new" minlength="6" required="" type="password">
+        </div>
+        <div>
+          <label class="block font-label-md text-label-md text-on-surface mb-1" for="pw-confirm">Konfirmasi Kata Sandi
+            Baru</label>
+          <input
+            class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3.5 py-2 text-body-md font-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary-container"
+            id="pw-confirm" minlength="6" required="" type="password">
+        </div>
+        <div class="pt-3 flex items-center justify-end gap-3 border-t border-outline-variant/50">
+          <button
+            class="px-4 py-2 rounded-lg border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-colors"
+            onclick="closePasswordModal()" type="button">Batal</button>
+          <button
+            class="bg-on-tertiary-container hover:bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-md text-label-md px-5 py-2 rounded-lg transition-colors"
+            type="submit">Simpan Kata Sandi</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <!-- Toast Notification -->
+  <div
+    class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 bg-primary-container text-on-primary px-4 py-3 rounded-lg shadow-lg text-body-sm font-body-sm"
+    id="toast">
+    <span class="material-symbols-outlined text-[18px]" data-icon="info">info</span>
+    <span id="toast-message"></span>
+  </div>
+  <script>
+    let addresses = [
+      {
+        id: 1,
+        label: 'Kos Pogung Kidul',
+        recipient: 'Raihan Dwi Putra',
+        address: 'Jl. Pogung Kidul No. 14, Sinduadi, Kec. Mlati, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55284',
+        phone: '+62 812-3456-7890',
+        note: 'Titip di rak paket depan pos satpam kos',
+        isPrimary: true
+      },
+      {
+        id: 2,
+        label: 'Rumah Orang Tua - Jakarta',
+        recipient: 'Budi Rahardian',
+        address: 'Jl. Kemang Timur No. 42, Bangka, Kec. Mampang Prpt., Kota Jakarta Selatan, DKI Jakarta 12730',
+        phone: '+62 811-9876-5432',
+        note: '',
+        isPrimary: false
+      }
+    ];
+
+    let deleteTargetId = null;
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function renderAddresses() {
+      const container = document.getElementById('address-list');
+      container.innerHTML = addresses.map((addr) => {
+        const cardClasses = addr.isPrimary
+          ? 'bg-surface-container-lowest border-2 border-primary-container rounded-xl p-5 relative'
+          : 'bg-surface-container border border-outline-variant/70 rounded-xl p-5';
+
+        const primaryBadge = addr.isPrimary
+          ? `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary-fixed text-primary border border-primary-container/40 text-label-sm font-label-sm">
+               <span class="material-symbols-outlined text-[13px]" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+               Alamat Utama
+             </span>`
+          : '';
+
+        const noteText = addr.note ? ` • Catatan: ${escapeHtml(addr.note)}` : '';
+
+        const setPrimaryBtn = !addr.isPrimary
+          ? `<button class="px-3.5 py-1.5 rounded-lg border border-primary-container text-primary font-label-md text-label-md hover:bg-primary-container/10 transition-colors" onclick="setPrimaryAddress(${addr.id})" type="button">
+               Jadikan Utama
+             </button>`
+          : '';
+
+        return `
+          <div class="${cardClasses}">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <div class="flex items-center gap-2.5">
+                <span class="font-title-md text-title-md text-on-surface">${escapeHtml(addr.label)}</span>
+                ${primaryBadge}
+              </div>
+              <span class="text-body-sm font-body-sm text-on-surface-variant">Penerima: ${escapeHtml(addr.recipient)}</span>
+            </div>
+            <p class="font-body-md text-body-md text-on-surface">
+              ${escapeHtml(addr.address)}
+            </p>
+            <p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+              ${escapeHtml(addr.phone)}${noteText}
+            </p>
+            <div class="mt-4 pt-3 border-t border-outline-variant/40 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-4">
+                <button class="inline-flex items-center gap-1.5 text-label-md font-label-md text-primary hover:underline" onclick="openAddressModal(${addr.id})" type="button">
+                  <span class="material-symbols-outlined text-[16px]" data-icon="edit">edit</span>
+                  Ubah
+                </button>
+                <button class="inline-flex items-center gap-1.5 text-label-md font-label-md text-secondary hover:underline" onclick="requestDeleteAddress(${addr.id})" type="button">
+                  <span class="material-symbols-outlined text-[16px]" data-icon="delete">delete</span>
+                  Hapus
+                </button>
+              </div>
+              ${setPrimaryBtn}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openAddressModal(id = null) {
+      const modal = document.getElementById('address-modal');
+      const title = document.getElementById('address-modal-title');
+      const form = document.getElementById('address-form');
+      form.reset();
+
+      if (id !== null) {
+        const addr = addresses.find((a) => a.id === id);
+        if (!addr) return;
+        title.textContent = 'Ubah Alamat';
+        document.getElementById('address-id').value = addr.id;
+        document.getElementById('addr-label').value = addr.label;
+        document.getElementById('addr-recipient').value = addr.recipient;
+        document.getElementById('addr-phone').value = addr.phone;
+        document.getElementById('addr-full').value = addr.address;
+        document.getElementById('addr-note').value = addr.note || '';
+      } else {
+        title.textContent = 'Tambah Alamat Baru';
+        document.getElementById('address-id').value = '';
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeAddressModal() {
+      const modal = document.getElementById('address-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function saveAddress(event) {
+      event.preventDefault();
+      const idVal = document.getElementById('address-id').value;
+      const label = document.getElementById('addr-label').value.trim();
+      const recipient = document.getElementById('addr-recipient').value.trim();
+      const phone = document.getElementById('addr-phone').value.trim();
+      const address = document.getElementById('addr-full').value.trim();
+      const note = document.getElementById('addr-note').value.trim();
+
+      if (idVal) {
+        const id = Number(idVal);
+        addresses = addresses.map((a) =>
+          a.id === id ? { ...a, label, recipient, phone, address, note } : a
+        );
+        showToast(`Alamat "${label}" berhasil diperbarui!`);
+      } else {
+        const newId = addresses.length ? Math.max(...addresses.map((a) => a.id)) + 1 : 1;
+        addresses.push({
+          id: newId,
+          label,
+          recipient,
+          phone,
+          address,
+          note,
+          isPrimary: addresses.length === 0
+        });
+        showToast(`Alamat "${label}" berhasil ditambahkan!`);
+      }
+
+      renderAddresses();
+      closeAddressModal();
+    }
+
+    function setPrimaryAddress(id) {
+      const target = addresses.find((a) => a.id === id);
+      if (!target) return;
+      addresses = addresses.map((a) => ({
+        ...a,
+        isPrimary: a.id === id
+      }));
+      renderAddresses();
+      showToast(`${target.label} dijadikan Alamat Utama`);
+    }
+
+    function requestDeleteAddress(id) {
+      const target = addresses.find((a) => a.id === id);
+      if (!target) return;
+      if (target.isPrimary) {
+        showToast('Alamat utama tidak dapat dihapus langsung');
+        return;
+      }
+      deleteTargetId = id;
+      document.getElementById('delete-modal-desc').textContent =
+        `Apakah Anda yakin ingin menghapus alamat "${target.label}" dari daftar pengiriman?`;
+      const modal = document.getElementById('delete-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeDeleteModal() {
+      deleteTargetId = null;
+      const modal = document.getElementById('delete-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function confirmDeleteAddress() {
+      if (deleteTargetId === null) return;
+      const target = addresses.find((a) => a.id === deleteTargetId);
+      addresses = addresses.filter((a) => a.id !== deleteTargetId);
+      renderAddresses();
+      closeDeleteModal();
+      if (target) {
+        showToast(`Alamat "${target.label}" berhasil dihapus`);
+      }
+    }
+
+    function openPasswordModal() {
+      document.getElementById('password-form').reset();
+      const modal = document.getElementById('password-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closePasswordModal() {
+      const modal = document.getElementById('password-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function savePassword(event) {
+      event.preventDefault();
+      const newPw = document.getElementById('pw-new').value;
+      const confirmPw = document.getElementById('pw-confirm').value;
+
+      if (newPw !== confirmPw) {
+        showToast('Konfirmasi kata sandi baru tidak cocok!');
+        return;
+      }
+
+      document.getElementById('password-last-changed').textContent = 'Baru saja diubah';
+      closePasswordModal();
+      showToast('Kata sandi akun berhasil diperbarui!');
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      toastMsg.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(window.toastTimer);
+      window.toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3000);
+    }
+
+    renderAddresses();
+  </script>
+
+
+
+
+</body>
+
+</html>

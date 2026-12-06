@@ -1,0 +1,638 @@
+<!DOCTYPE html><html class="light" lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Pesan &amp; Chat — BOOKVERSE</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "inverse-primary": "#a5d0b9",
+            "outline": "#717973",
+            "on-primary": "#ffffff",
+            "surface-container-low": "#fdf1ec",
+            "outline-variant": "#c1c8c2",
+            "secondary-container": "#fd9fa4",
+            "inverse-surface": "#352f2c",
+            "on-secondary": "#ffffff",
+            "background": "#fff8f5",
+            "secondary": "#93474d",
+            "on-tertiary": "#ffffff",
+            "surface-variant": "#ece0db",
+            "primary-fixed-dim": "#a5d0b9",
+            "on-primary-fixed-variant": "#274e3d",
+            "secondary-fixed": "#ffdada",
+            "surface-tint": "#3f6653",
+            "inverse-on-surface": "#faeee9",
+            "on-surface-variant": "#414844",
+            "on-primary-container": "#86af99",
+            "surface-dim": "#e3d8d3",
+            "tertiary-container": "#523600",
+            "on-surface": "#201a18",
+            "on-secondary-fixed": "#3d050e",
+            "surface": "#fff8f5",
+            "error": "#ba1a1a",
+            "primary-fixed": "#c1ecd4",
+            "on-secondary-container": "#783339",
+            "on-background": "#201a18",
+            "on-tertiary-container": "#d89a25",
+            "surface-bright": "#fff8f5",
+            "surface-container-high": "#f2e6e1",
+            "surface-container-lowest": "#ffffff",
+            "tertiary-fixed-dim": "#fdba45",
+            "surface-container-highest": "#ece0db",
+            "on-secondary-fixed-variant": "#753137",
+            "tertiary-fixed": "#ffdeae",
+            "secondary-fixed-dim": "#ffb3b6",
+            "error-container": "#ffdad6",
+            "on-tertiary-fixed-variant": "#604100",
+            "primary": "#012d1d",
+            "on-error": "#ffffff",
+            "on-tertiary-fixed": "#281900",
+            "tertiary": "#352200",
+            "on-primary-fixed": "#002114",
+            "on-error-container": "#93000a",
+            "surface-container": "#f8ebe6",
+            "primary-container": "#1b4332"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "gutter": "1rem",
+            "space-md": "1rem",
+            "space-xl": "2.5rem",
+            "space-sm": "0.5rem",
+            "margin": "1rem",
+            "margin-tablet": "2rem",
+            "space-xs": "0.25rem",
+            "margin-desktop": "3rem",
+            "gutter-desktop": "1.5rem"
+          },
+          "fontFamily": {
+            "label-md": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Literata"],
+            "display-lg": ["Literata"],
+            "headline-lg": ["Literata"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Literata"],
+            "body-md": ["Plus Jakarta Sans"],
+            "title-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-md": ["Literata"],
+            "headline-sm": ["Literata"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "fontWeight": "700" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "fontWeight": "600" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "body-md": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "fontWeight": "600" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .chat-scroll::-webkit-scrollbar {
+      width: 6px;
+    }
+    .chat-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .chat-scroll::-webkit-scrollbar-thumb {
+      background: rgba(113, 121, 115, 0.25);
+      border-radius: 9999px;
+    }
+    .book-spine-shadow {
+      box-shadow: inset 3px 0 6px rgba(32, 26, 24, 0.14);
+    }
+    .warm-card-shadow {
+      box-shadow: 0 4px 12px rgba(44, 38, 35, 0.06), 0 1px 3px rgba(44, 38, 35, 0.04);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-40 w-full bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 h-16 gap-4">
+<div class="flex items-center gap-6 flex-1 min-w-0">
+<a class="flex items-center gap-2.5 shrink-0" href="beranda.html"><div class="w-9 h-9 rounded-lg bg-[#1b4332] flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-white text-[22px]">menu_book</span></div><div class="flex flex-col"><span class="font-['Literata'] font-bold text-xl text-[#1b4332] dark:text-inverse-primary tracking-tight leading-none">BOOKVERSE</span><span class="font-['Plus_Jakarta_Sans'] text-[11px] text-[#57534e] mt-0.5 leading-none">Tambah Ilmu dengan Baca Buku</span></div></a>
+<div class="hidden md:flex items-center flex-1 max-w-md relative">
+<span class="material-symbols-outlined text-on-surface-variant absolute left-3.5 text-[20px]" data-icon="search">search</span>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-full pl-10 pr-4 py-1.5 font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary transition-all" placeholder="Cari judul, pengarang, penerbit, atau ISBN..." type="text">
+</div>
+</div>
+<nav class="hidden lg:flex items-center gap-7 shrink-0">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="beranda.html#katalog-section">Katalog</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="promo.html">Promo Pelajar</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="dashboard-penjual.html">Titip Jual</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="komunitas.html">Komunitas</a>
+</nav>
+<div class="flex items-center gap-3 shrink-0">
+<button aria-label="Favorit" class="p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[22px]" data-icon="favorite">favorite</span>
+</button>
+<button aria-label="Keranjang Belanja" class="relative p-2 rounded-full text-on-surface-variant hover:text-primary hover:bg-surface-container transition-colors duration-200 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[22px]" data-icon="shopping_cart">shopping_cart</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-secondary"></span>
+</button>
+<a class="flex items-center gap-2 pl-2 border-l border-outline-variant" href="profil.html"><img alt="Raihan D." class="w-8 h-8 rounded-full object-cover border border-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCT34zbQYT3hvsqFpHYJQv6VnVvCSr9mgJBgI__mpp7i5EwTIzFsrSAzsrwq1r1nS7hAuUvA03C_52w54YknXNli6zpTrDV9UasTiC5kG2IlVA-eoGKCV9z1v02KXvfgAe-_4DzQ22n22a3p9nsWBbkc-c48XrkCF4_LK2VRWV3r23NjhQfkJPMZclJ_CdEcaCCloTy0qlrkGkGl6ctxxEZFoAGzdu5J8vvku191G4"><span class="hidden xl:inline font-label-md text-label-md text-primary">Raihan D.</span><span class="material-symbols-outlined text-[18px] text-on-surface-variant">expand_more</span></a>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 py-6">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant mb-5">
+<a class="hover:text-primary transition-colors" href="beranda.html">Beranda</a>
+<span class="material-symbols-outlined text-[16px] text-outline" data-icon="chevron_right">chevron_right</span>
+<a class="hover:text-primary transition-colors" href="profil.html">Akun Saya</a>
+<span class="material-symbols-outlined text-[16px] text-outline" data-icon="chevron_right">chevron_right</span>
+<span class="font-label-md text-label-md text-primary">Pesan &amp; Chat</span>
+</nav>
+<!-- Split-Pane Messaging Container -->
+<div class="bg-surface-container-low border border-outline-variant rounded-xl overflow-hidden warm-card-shadow grid grid-cols-1 lg:grid-cols-12 min-h-[680px] lg:h-[720px]">
+<!-- Left Panel: Daftar Percakapan -->
+<aside class="lg:col-span-4 border-b lg:border-b-0 lg:border-r border-outline-variant bg-surface-container-low flex flex-col h-full">
+<div class="p-4 border-b border-outline-variant space-y-3">
+<div class="flex items-center justify-between">
+<h1 class="font-headline-sm text-headline-sm text-primary">Kotak Masuk</h1>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">4 Aktif</span>
+</div>
+<!-- Search Chat -->
+<div class="relative">
+<span class="material-symbols-outlined text-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 text-[18px]" data-icon="search">search</span>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-full pl-9 pr-4 py-2 font-body-sm text-body-sm text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary" id="chat-search" placeholder="Cari percakapan atau nama toko..." type="text">
+</div>
+<!-- Filter Chips -->
+<div class="flex items-center gap-2 overflow-x-auto pb-0.5" id="filter-chips">
+<button class="filter-chip px-3.5 py-1.5 rounded-full font-label-sm text-label-sm bg-primary-container text-on-primary border border-primary-container transition-colors whitespace-nowrap" data-filter="all" type="button">Semua</button>
+<button class="filter-chip px-3.5 py-1.5 rounded-full font-label-sm text-label-sm bg-surface text-on-surface border border-outline-variant hover:border-primary transition-colors whitespace-nowrap" data-filter="seller" type="button">Penjual</button>
+<button class="filter-chip px-3.5 py-1.5 rounded-full font-label-sm text-label-sm bg-surface text-on-surface border border-outline-variant hover:border-primary transition-colors whitespace-nowrap" data-filter="curator" type="button">Tim Kurator</button>
+</div>
+</div>
+<!-- Contact List -->
+<div class="flex-1 overflow-y-auto chat-scroll divide-y divide-outline-variant/60" id="conversation-list">
+<!-- Active Selected: Pustaka Sagan Klasik -->
+<button class="conversation-item w-full text-left p-4 bg-surface-container-high border-l-4 border-primary flex items-start gap-3 transition-colors" data-category="seller" data-chat-id="pustaka-sagan" type="button">
+<div class="relative shrink-0">
+<div class="w-11 h-11 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-headline-sm text-headline-sm">PS</div>
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-surface-tint border-2 border-surface-container-high"></span>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<div class="flex items-center gap-1 min-w-0">
+<span class="font-title-md text-title-md text-on-surface truncate">Pustaka Sagan Klasik</span>
+<span class="material-symbols-outlined text-primary text-[16px] shrink-0" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<span class="chat-time font-label-sm text-label-sm text-on-surface-variant shrink-0">14:22</span>
+</div>
+<p class="font-label-sm text-label-sm text-primary-container mt-0.5">Mitra Hub Sagan</p>
+<p class="chat-preview font-body-sm text-body-sm text-on-surface-variant truncate mt-1">Kertasnya masih bersih, tanpa coretan stabilo...</p>
+</div>
+</button>
+<!-- Tim Kurator BOOKVERSE -->
+<button class="conversation-item w-full text-left p-4 hover:bg-surface-container transition-colors flex items-start gap-3" data-category="curator" data-chat-id="tim-kurator" type="button">
+<div class="relative shrink-0">
+<div class="w-11 h-11 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]" data-icon="auto_stories">auto_stories</span>
+</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<span class="font-title-md text-title-md text-on-surface truncate">Tim Kurator BOOKVERSE</span>
+<span class="chat-time font-label-sm text-label-sm text-on-surface-variant shrink-0">Kemarin</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-tertiary-fixed-variant mt-0.5">Konsultasi Kondisi Buku</p>
+<p class="chat-preview font-body-sm text-body-sm text-on-surface-variant truncate mt-1">Skor 8.8/10 sudah lolos uji keutuhan jilid.</p>
+</div>
+</button>
+<!-- Koleksi Sastra Sudut Kota -->
+<button class="conversation-item w-full text-left p-4 hover:bg-surface-container transition-colors flex items-start gap-3" data-category="seller" data-chat-id="sudut-kota" type="button">
+<div class="relative shrink-0">
+<div class="w-11 h-11 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center font-headline-sm text-headline-sm">KS</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<span class="font-title-md text-title-md text-on-surface truncate">Koleksi Sastra Sudut Kota</span>
+<span class="chat-time font-label-sm text-label-sm text-on-surface-variant shrink-0">12 Mei</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Penjual Terverifikasi</p>
+<p class="chat-preview font-body-sm text-body-sm text-on-surface-variant truncate mt-1">Terima kasih sudah memesan, paket segera dikirim.</p>
+</div>
+</button>
+<!-- Hub Blok M -->
+<button class="conversation-item w-full text-left p-4 hover:bg-surface-container transition-colors flex items-start gap-3" data-category="seller" data-chat-id="hub-blok-m" type="button">
+<div class="relative shrink-0">
+<div class="w-11 h-11 rounded-full bg-surface-container-highest text-on-surface flex items-center justify-center font-headline-sm text-headline-sm">HB</div>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<span class="font-title-md text-title-md text-on-surface truncate">Hub Blok M</span>
+<span class="chat-time font-label-sm text-label-sm text-on-surface-variant shrink-0">09 Mei</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Titik Ambil Mandiri</p>
+<p class="chat-preview font-body-sm text-body-sm text-on-surface-variant truncate mt-1">Pesanan Anda siap diambil di loker 04.</p>
+</div>
+</button>
+</div>
+</aside>
+<!-- Right Panel: Ruang Obrolan Aktif -->
+<section class="lg:col-span-8 flex flex-col h-full bg-surface">
+<!-- Store Header -->
+<div class="px-5 py-3.5 border-b border-outline-variant bg-surface-container-low flex items-center justify-between gap-4">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-headline-sm text-headline-sm shrink-0" id="active-chat-avatar">PS</div>
+<div class="min-w-0">
+<div class="flex items-center gap-1.5">
+<h2 class="font-title-md text-title-md text-on-surface truncate font-['Literata']" id="active-chat-name">Pustaka Sagan Klasik</h2>
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0" data-icon="verified" id="active-chat-verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<span class="inline-block w-2 h-2 rounded-full bg-surface-tint"></span>
+<span id="active-chat-status">Mitra Hub Sagan • Aktif 3 menit lalu</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<button class="px-3 py-1.5 rounded-lg border border-primary-container text-primary-container font-label-md text-label-md hover:bg-primary-container/10 transition-colors hidden sm:inline-flex items-center gap-1.5" id="btn-kunjungi-toko" type="button">
+<span class="material-symbols-outlined text-[18px]" data-icon="storefront">storefront</span>
+<span>Kunjungi Toko</span>
+</button>
+<button aria-label="Opsi lainnya" class="p-2 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="more_vert">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Product Context Card -->
+<div class="px-5 py-3 bg-surface-container border-b border-outline-variant flex items-center justify-between gap-4" id="product-context-card">
+<div class="flex items-center gap-3.5 min-w-0">
+<img alt="Sampul Bumi Manusia" class="w-11 h-16 object-cover rounded border border-outline-variant book-spine-shadow shrink-0" data-alt="A vintage Indonesian literary novel book cover of Bumi Manusia resting on aged archival paper, warm cream and deep forest green tones, subtle linen texture, soft natural window lighting, and classic editorial typography." id="context-book-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKtff6uY-cwTfouJFZjzErTsNHXSz-KsygaSt80_RPpo7OD7mis8uuAeLhAztweH7wRLNepwDg2703AE1HHb6Tv5CVTkhQXxi5bCq6UX27iw216SR2yFMvlKq54ek5qC6uozweTgpS4By4aNf6SqQ9TFF2wOfvkjf5gjI-tCx1OuAsQBoZyCT37DAHr2eEozyk0DcEUDA843fJo4TDS2mXEfSVi3faTpKFthnLdlM">
+<div class="min-w-0">
+<p class="font-label-sm text-label-sm text-on-surface-variant" id="context-book-label">Menanyakan Buku:</p>
+<p class="font-title-md text-title-md text-on-surface truncate" id="context-book-title">Bumi Manusia - Pramoedya Ananta Toer • Bekas 8.8/10 • Rp 65.000</p>
+</div>
+</div>
+<a class="shrink-0 px-4 py-2 rounded-lg bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-md text-label-md hover:bg-on-tertiary-container transition-colors" href="detail-buku.html" id="btn-lihat-buku">
+            Lihat Buku
+          </a>
+</div>
+<!-- Chat Messages Area -->
+<div class="flex-1 overflow-y-auto chat-scroll p-5 space-y-4 bg-background" id="chat-messages">
+<div class="flex justify-center">
+<span class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Hari Ini</span>
+</div>
+<!-- Buyer Message -->
+<div class="flex justify-end">
+<div class="max-w-[80%] sm:max-w-[70%] bg-primary-container text-on-primary rounded-xl rounded-tr-sm px-4 py-3 space-y-1">
+<p class="font-body-md text-body-md">Halo Kak, untuk buku Bumi Manusia ini kondisi kertasnya bagaimana ya? Apakah ada halaman yang menguning parah atau bekas stabilo?</p>
+<div class="flex items-center justify-end gap-1 text-on-primary-container font-label-sm text-label-sm">
+<span>14:15</span>
+<span class="material-symbols-outlined text-[14px]" data-icon="done_all">done_all</span>
+</div>
+</div>
+</div>
+<!-- Seller Message with Photo Attachment -->
+<div class="flex justify-start">
+<div class="max-w-[80%] sm:max-w-[70%] bg-surface-container-low border border-outline-variant text-on-surface rounded-xl rounded-tl-sm px-4 py-3 space-y-2.5">
+<p class="font-body-md text-body-md">Halo Kak! Kertasnya masih bersih, tanpa coretan stabilo atau lipatan parah. Hanya sedikit warna alami kertas tua di bagian pinggir karena cetakan lama.</p>
+<div class="rounded-lg overflow-hidden border border-outline-variant bg-surface-container-lowest">
+<img alt="Foto kondisi kertas dan jilid buku" class="w-full h-44 object-cover" data-alt="A close-up top-down photograph of open vintage novel pages showing clean cream archival paper, crisp black literary text, intact bookbinding spine, and warm natural daylight in an independent bookshop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbOResky-FZx4vwiH6fD-RPBfCDLhZbg3ZRkje8wlrP4bjwzPF9KLowGY_B5X7_DvMZ1iiezgoNRzp9M-Gc5qcJpOBfFkljZWtB1nYaR7o7qIs6t2LkQ4EmM8dLJSbt9evpxp27GXfAgfrR5SbkLUHF_n1abFCchOGmvxV1o7qM3bTxcfD9H9NfdbvPPr9TtxpfqVC-1R21c51sO8tvsrU13iInw1S6JjtYTDMBjg">
+<div class="px-3 py-1.5 bg-surface-container font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px]" data-icon="photo_camera">photo_camera</span>
+<span>Lampiran: Kondisi halaman &amp; jilid (8.8/10)</span>
+</div>
+</div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">14:19</span>
+</div>
+</div>
+<!-- Buyer Message -->
+<div class="flex justify-end">
+<div class="max-w-[80%] sm:max-w-[70%] bg-primary-container text-on-primary rounded-xl rounded-tr-sm px-4 py-3 space-y-1">
+<p class="font-body-md text-body-md">Wah, masih sangat bagus ya. Untuk pengirimannya apakah pakai pelindung karton siku supaya ujung bukunya tidak penyok?</p>
+<div class="flex items-center justify-end gap-1 text-on-primary-container font-label-sm text-label-sm">
+<span>14:20</span>
+<span class="material-symbols-outlined text-[14px]" data-icon="done_all">done_all</span>
+</div>
+</div>
+</div>
+<!-- Seller Message -->
+<div class="flex justify-start">
+<div class="max-w-[80%] sm:max-w-[70%] bg-surface-container-low border border-outline-variant text-on-surface rounded-xl rounded-tl-sm px-4 py-3 space-y-1">
+<p class="font-body-md text-body-md">Betul Kak, standar pengiriman Mitra Hub Sagan selalu dilapisi bubble wrap dan karton siku tebal di keempat sudutnya agar aman sampai tujuan.</p>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">14:22</span>
+</div>
+</div>
+</div>
+<!-- Quick-Reply Chips & Message Input -->
+<div class="p-4 border-t border-outline-variant bg-surface-container-low space-y-3">
+<div class="flex items-center gap-2 overflow-x-auto pb-1" id="quick-replies">
+<button class="quick-reply-btn px-3.5 py-1.5 rounded-full bg-surface border border-outline-variant text-on-surface font-body-sm text-body-sm hover:border-primary hover:text-primary transition-colors whitespace-nowrap" type="button">Apakah masih tersedia?</button>
+<button class="quick-reply-btn px-3.5 py-1.5 rounded-full bg-surface border border-outline-variant text-on-surface font-body-sm text-body-sm hover:border-primary hover:text-primary transition-colors whitespace-nowrap" type="button">Bisa foto halaman depan?</button>
+<button class="quick-reply-btn px-3.5 py-1.5 rounded-full bg-surface border border-outline-variant text-on-surface font-body-sm text-body-sm hover:border-primary hover:text-primary transition-colors whitespace-nowrap" type="button">Kirim hari ini?</button>
+</div>
+<form class="flex items-center gap-2.5" id="chat-form">
+<button aria-label="Lampirkan Foto" class="p-2.5 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:text-primary hover:border-primary transition-colors shrink-0" title="Lampirkan Foto" type="button">
+<span class="material-symbols-outlined text-[20px]" data-icon="add_photo_alternate">add_photo_alternate</span>
+</button>
+<input class="flex-1 bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-1 focus:ring-primary focus:border-primary" id="message-input" placeholder="Tulis pesan untuk Pustaka Sagan Klasik..." type="text">
+<button class="px-5 py-2.5 rounded-lg bg-tertiary-fixed-dim text-on-tertiary-fixed font-label-md text-label-md hover:bg-on-tertiary-container transition-colors inline-flex items-center gap-1.5 shrink-0 active:scale-95" type="submit">
+<span>Kirim</span>
+<span class="material-symbols-outlined text-[18px]" data-icon="send">send</span>
+</button>
+</form>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline mt-12"><div class="w-full max-w-7xl mx-auto px-4 md:px-8 lg:px-12 py-10 space-y-8"><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8"><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary dark:text-inverse-primary font-['Literata']">Tentang BOOKVERSE</h3><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant"><li><a class="hover:text-primary transition-colors" href="#">Kisah Kami</a></li><li><a class="hover:text-primary transition-colors" href="#">Standar Kurasi Buku</a></li><li><a class="hover:text-primary transition-colors" href="komunitas.html">Mitra Toko &amp; Hub</a></li><li><a class="hover:text-primary transition-colors" href="#">Karier</a></li></ul></div><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary dark:text-inverse-primary font-['Literata']">Jelajah Platform</h3><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant"><li><a class="hover:text-primary transition-colors" href="beranda.html#katalog-section">Katalog Buku Bekas</a></li><li><a class="hover:text-primary transition-colors" href="promo.html">Promo Pelajar</a></li><li><a class="hover:text-primary transition-colors" href="dashboard-penjual.html">Titip Jual Buku</a></li><li><a class="hover:text-primary transition-colors" href="komunitas.html">Komunitas Pembaca</a></li></ul></div><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary dark:text-inverse-primary font-['Literata']">Bantuan &amp; Kebijakan</h3><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant"><li><a class="hover:text-primary transition-colors" href="chat.html">Pusat Bantuan</a></li><li><a class="hover:text-primary transition-colors" href="#">Garansi 100% Layak Baca</a></li><li><a class="hover:text-primary transition-colors" href="#">Syarat &amp; Ketentuan</a></li><li><a class="hover:text-primary transition-colors" href="#">Kebijakan Privasi</a></li></ul></div><div class="space-y-3"><h3 class="font-title-md text-title-md text-primary dark:text-inverse-primary font-['Literata']">Dukungan Logistik &amp; Bayar</h3><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant"><li><a class="hover:text-primary transition-colors" href="komunitas.html">Titik Ambil Mandiri (Hub)</a></li><li><a class="hover:text-primary transition-colors" href="lacak.html">Pengiriman Karton Siku</a></li><li><a class="hover:text-primary transition-colors" href="keranjang.html">Metode Pembayaran</a></li><li><a class="hover:text-primary transition-colors" href="lacak.html">Lacak Pesanan</a></li></ul></div></div><div class="pt-6 border-t border-outline-variant dark:border-outline flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-body-sm text-body-sm text-on-surface-variant dark:text-surface-variant"><p>© 2025 BOOKVERSE Indonesia. Seluruh hak cipta dilindungi.</p><p>Dibuat dengan cinta untuk pembaca buku Indonesia.</p></div></div></footer>
+<div class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-inverse-surface text-inverse-on-surface font-body-sm text-body-sm warm-card-shadow transition-all" id="toast-notification" role="status">
+<span class="material-symbols-outlined text-inverse-primary text-[18px]">info</span>
+<span id="toast-message"></span>
+</div>
+<script>
+    (function () {
+      const chatForm = document.getElementById('chat-form');
+      const messageInput = document.getElementById('message-input');
+      const chatMessages = document.getElementById('chat-messages');
+      const quickReplyBtns = document.querySelectorAll('.quick-reply-btn');
+      const filterChips = document.querySelectorAll('.filter-chip');
+      const conversationItems = document.querySelectorAll('.conversation-item');
+      const chatSearch = document.getElementById('chat-search');
+
+      const activeChatAvatar = document.getElementById('active-chat-avatar');
+      const activeChatName = document.getElementById('active-chat-name');
+      const activeChatVerified = document.getElementById('active-chat-verified');
+      const activeChatStatus = document.getElementById('active-chat-status');
+      const productContextCard = document.getElementById('product-context-card');
+      const contextBookLabel = document.getElementById('context-book-label');
+      const contextBookTitle = document.getElementById('context-book-title');
+      const btnLihatBuku = document.getElementById('btn-lihat-buku');
+      const btnKunjungiToko = document.getElementById('btn-kunjungi-toko');
+      const toastNotification = document.getElementById('toast-notification');
+      const toastMessage = document.getElementById('toast-message');
+
+      let activeChatId = 'pustaka-sagan';
+      let activeFilter = 'all';
+      let toastTimer = null;
+
+      const conversationsData = {
+        'pustaka-sagan': {
+          initials: 'PS',
+          avatarClass: 'bg-primary-container text-on-primary',
+          name: 'Pustaka Sagan Klasik',
+          verified: true,
+          status: 'Mitra Hub Sagan • Aktif 3 menit lalu',
+          bookLabel: 'Menanyakan Buku:',
+          bookTitle: 'Bumi Manusia - Pramoedya Ananta Toer • Bekas 8.8/10 • Rp 65.000',
+          dateLabel: 'Hari Ini',
+          messages: [
+            { sender: 'buyer', text: 'Halo Kak, untuk buku Bumi Manusia ini kondisi kertasnya bagaimana ya? Apakah ada halaman yang menguning parah atau bekas stabilo?', time: '14:15' },
+            {
+              sender: 'seller',
+              text: 'Halo Kak! Kertasnya masih bersih, tanpa coretan stabilo atau lipatan parah. Hanya sedikit warna alami kertas tua di bagian pinggir karena cetakan lama.',
+              time: '14:19',
+              attachment: {
+                src: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCbOResky-FZx4vwiH6fD-RPBfCDLhZbg3ZRkje8wlrP4bjwzPF9KLowGY_B5X7_DvMZ1iiezgoNRzp9M-Gc5qcJpOBfFkljZWtB1nYaR7o7qIs6t2LkQ4EmM8dLJSbt9evpxp27GXfAgfrR5SbkLUHF_n1abFCchOGmvxV1o7qM3bTxcfD9H9NfdbvPPr9TtxpfqVC-1R21c51sO8tvsrU13iInw1S6JjtYTDMBjg',
+                caption: 'Lampiran: Kondisi halaman & jilid (8.8/10)'
+              }
+            },
+            { sender: 'buyer', text: 'Wah, masih sangat bagus ya. Untuk pengirimannya apakah pakai pelindung karton siku supaya ujung bukunya tidak penyok?', time: '14:20' },
+            { sender: 'seller', text: 'Betul Kak, standar pengiriman Mitra Hub Sagan selalu dilapisi bubble wrap dan karton siku tebal di keempat sudutnya agar aman sampai tujuan.', time: '14:22' }
+          ]
+        },
+        'tim-kurator': {
+          initials: 'TK',
+          avatarClass: 'bg-tertiary-fixed text-on-tertiary-fixed',
+          name: 'Tim Kurator BOOKVERSE',
+          verified: true,
+          status: 'Konsultasi Kondisi Buku • Online',
+          bookLabel: 'Hasil Kurasi:',
+          bookTitle: 'Bumi Manusia - Pramoedya Ananta Toer • Skor Keutuhan 8.8/10',
+          dateLabel: 'Kemarin',
+          messages: [
+            { sender: 'buyer', text: 'Halo Tim Kurator, apakah buku Bumi Manusia di Pustaka Sagan Klasik sudah melewati pengecekan jilid?', time: '10:05' },
+            { sender: 'seller', text: 'Halo Kak! Skor 8.8/10 sudah lolos uji keutuhan jilid. Tidak ada halaman lepas, punggung buku kokoh, dan bebas jamur.', time: '10:14' }
+          ]
+        },
+        'sudut-kota': {
+          initials: 'KS',
+          avatarClass: 'bg-secondary-fixed text-on-secondary-fixed',
+          name: 'Koleksi Sastra Sudut Kota',
+          verified: false,
+          status: 'Penjual Terverifikasi • Aktif 1 jam lalu',
+          bookLabel: 'Pesanan #BV-2041:',
+          bookTitle: 'Laskar Pelangi - Andrea Hirata • Bekas 9.0/10 • Rp 58.000',
+          dateLabel: '12 Mei',
+          messages: [
+            { sender: 'buyer', text: 'Kak, pesanan saya untuk Laskar Pelangi sudah diproses ya?', time: '16:40' },
+            { sender: 'seller', text: 'Terima kasih sudah memesan, paket segera dikirim sore ini melalui kurir reguler.', time: '16:45' }
+          ]
+        },
+        'hub-blok-m': {
+          initials: 'HB',
+          avatarClass: 'bg-surface-container-highest text-on-surface',
+          name: 'Hub Blok M',
+          verified: true,
+          status: 'Titik Ambil Mandiri • Buka s.d. 20:00',
+          bookLabel: 'Pengambilan Mandiri:',
+          bookTitle: 'Filosofi Teras - Henry Manampiring • Loker 04',
+          dateLabel: '09 Mei',
+          messages: [
+            { sender: 'seller', text: 'Pesanan Anda siap diambil di loker 04. Silakan tunjukkan kode QR pesanan Anda saat tiba di Hub Blok M.', time: '11:30' }
+          ]
+        }
+      };
+
+      function showToast(text) {
+        toastMessage.textContent = text;
+        toastNotification.classList.remove('hidden');
+        toastNotification.classList.add('flex');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastNotification.classList.add('hidden');
+          toastNotification.classList.remove('flex');
+        }, 2800);
+      }
+
+      function createMessageBubble(msg) {
+        const wrapper = document.createElement('div');
+        if (msg.sender === 'buyer') {
+          wrapper.className = 'flex justify-end';
+          wrapper.innerHTML = `
+            <div class="max-w-[80%] sm:max-w-[70%] bg-primary-container text-on-primary rounded-xl rounded-tr-sm px-4 py-3 space-y-1">
+              <p class="font-body-md text-body-md"></p>
+              <div class="flex items-center justify-end gap-1 text-on-primary-container font-label-sm text-label-sm">
+                <span>${msg.time}</span>
+                <span class="material-symbols-outlined text-[14px]">done_all</span>
+              </div>
+            </div>
+          `;
+          wrapper.querySelector('p').textContent = msg.text;
+        } else {
+          wrapper.className = 'flex justify-start';
+          let attachmentHtml = '';
+          if (msg.attachment) {
+            attachmentHtml = `
+              <div class="rounded-lg overflow-hidden border border-outline-variant bg-surface-container-lowest">
+                <img alt="Foto lampiran" class="w-full h-44 object-cover" src="${msg.attachment.src}"/>
+                <div class="px-3 py-1.5 bg-surface-container font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-[15px]">photo_camera</span>
+                  <span>${msg.attachment.caption}</span>
+                </div>
+              </div>
+            `;
+          }
+          wrapper.innerHTML = `
+            <div class="max-w-[80%] sm:max-w-[70%] bg-surface-container-low border border-outline-variant text-on-surface rounded-xl rounded-tl-sm px-4 py-3 space-y-2.5">
+              <p class="font-body-md text-body-md"></p>
+              ${attachmentHtml}
+              <span class="block font-label-sm text-label-sm text-on-surface-variant">${msg.time}</span>
+            </div>
+          `;
+          wrapper.querySelector('p').textContent = msg.text;
+        }
+        return wrapper;
+      }
+
+      function renderActiveConversation(chatId) {
+        const data = conversationsData[chatId];
+        if (!data) return;
+        activeChatId = chatId;
+
+        activeChatAvatar.className = `w-10 h-10 rounded-full ${data.avatarClass} flex items-center justify-center font-headline-sm text-headline-sm shrink-0`;
+        activeChatAvatar.textContent = data.initials;
+        activeChatName.textContent = data.name;
+        activeChatVerified.style.display = data.verified ? 'inline-block' : 'none';
+        activeChatStatus.textContent = data.status;
+
+        contextBookLabel.textContent = data.bookLabel;
+        contextBookTitle.textContent = data.bookTitle;
+        messageInput.placeholder = `Tulis pesan untuk ${data.name}...`;
+
+        chatMessages.innerHTML = `
+          <div class="flex justify-center">
+            <span class="px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">${data.dateLabel}</span>
+          </div>
+        `;
+        data.messages.forEach(function (msg) {
+          chatMessages.appendChild(createMessageBubble(msg));
+        });
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+      }
+
+      function appendUserMessage(text) {
+        const trimmed = text.trim();
+        if (!trimmed) return;
+        const now = new Date();
+        const timeStr = now.getHours().toString().padStart(2, '0') + ':' + now.getMinutes().toString().padStart(2, '0');
+        const newMsg = { sender: 'buyer', text: trimmed, time: timeStr };
+
+        if (conversationsData[activeChatId]) {
+          conversationsData[activeChatId].messages.push(newMsg);
+        }
+
+        chatMessages.appendChild(createMessageBubble(newMsg));
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+
+        const activeItem = document.querySelector(`.conversation-item[data-chat-id="${activeChatId}"]`);
+        if (activeItem) {
+          const previewEl = activeItem.querySelector('.chat-preview');
+          const timeEl = activeItem.querySelector('.chat-time');
+          if (previewEl) previewEl.textContent = trimmed;
+          if (timeEl) timeEl.textContent = timeStr;
+        }
+      }
+
+      function applyFilters() {
+        const query = chatSearch.value.toLowerCase();
+        conversationItems.forEach(function (item) {
+          const cat = item.getAttribute('data-category');
+          const text = item.textContent.toLowerCase();
+          const matchesFilter = activeFilter === 'all' || cat === activeFilter;
+          const matchesSearch = text.includes(query);
+          item.style.display = (matchesFilter && matchesSearch) ? 'flex' : 'none';
+        });
+      }
+
+      conversationItems.forEach(function (item) {
+        item.addEventListener('click', function () {
+          conversationItems.forEach(function (el) {
+            el.classList.remove('bg-surface-container-high', 'border-l-4', 'border-primary');
+            el.classList.add('hover:bg-surface-container');
+          });
+          item.classList.add('bg-surface-container-high', 'border-l-4', 'border-primary');
+          item.classList.remove('hover:bg-surface-container');
+
+          const chatId = item.getAttribute('data-chat-id');
+          renderActiveConversation(chatId);
+        });
+      });
+
+      chatForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        appendUserMessage(messageInput.value);
+        messageInput.value = '';
+      });
+
+      quickReplyBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          messageInput.value = btn.textContent.trim();
+          messageInput.focus();
+        });
+      });
+
+      filterChips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeFilter = chip.getAttribute('data-filter');
+          filterChips.forEach(function (c) {
+            c.classList.remove('bg-primary-container', 'text-on-primary', 'border-primary-container');
+            c.classList.add('bg-surface', 'text-on-surface', 'border-outline-variant');
+          });
+          chip.classList.remove('bg-surface', 'text-on-surface', 'border-outline-variant');
+          chip.classList.add('bg-primary-container', 'text-on-primary', 'border-primary-container');
+          applyFilters();
+        });
+      });
+
+      chatSearch.addEventListener('input', applyFilters);
+
+      btnLihatBuku.addEventListener('click', function (e) {
+        e.preventDefault();
+        location.href='detail-buku.html';
+      });
+
+      btnKunjungiToko.addEventListener('click', function () {
+        showToast('Membuka halaman toko: ' + activeChatName.textContent);
+      });
+    })();
+  </script>
+
+
+
+
+</body></html>
