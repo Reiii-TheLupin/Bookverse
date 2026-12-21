@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tes Koneksi Supabase — BOOKVERSE</title>
+<script src="js/vendor/supabase.js"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/bv.js"></script>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px; line-height: 1.5; }
+  li { margin: 8px 0; } .ok { color: #0a7a2f; } .no { color: #b3261e; } small { color: #666; }
+</style>
+</head>
+<body>
+<h1>Tes koneksi Supabase</h1>
+<p>Halaman ini hanya untuk memastikan database sudah tersambung. Boleh dihapus nanti.</p>
+<ul id="hasil"><li>Memeriksa…</li></ul>
+<p><a href="index.html">→ Ke halaman login</a></p>
+<script>
+(async () => {
+  const out = document.getElementById('hasil'); out.innerHTML = '';
+  const add = (ok, text, hint) => { const li = document.createElement('li'); li.className = ok ? 'ok' : 'no';
+    li.innerHTML = (ok ? '✔ ' : '✘ ') + text + (hint ? '<br><small>' + hint + '</small>' : ''); out.appendChild(li); };
+
+  const books = await sb.from('books').select('id', { count: 'exact', head: true });
+  if (books.error) add(false, 'Tabel buku tidak bisa dibaca: ' + books.error.message,
+    'Kemungkinan skrip supabase/01_schema.sql belum dijalankan di SQL Editor.');
+  else add(books.count > 0, 'Tabel buku terbaca: ' + books.count + ' buku', books.count > 0 ? '' : 'Tabel ada tapi kosong — jalankan ulang 01_schema.sql.');
+
+  const promos = await sb.from('promos').select('code');
+  if (promos.error) add(false, 'Tabel promo gagal dibaca: ' + promos.error.message);
+  else add(promos.data.length > 0, 'Kode promo: ' + promos.data.map((p) => p.code).join(', '));
+
+  const cart = await sb.from('cart_items').select('book_id');
+  add(!!cart.error, 'Keranjang terkunci untuk pengunjung (benar, harus login dulu)', cart.error ? '' : 'Seharusnya ditolak — periksa aturan RLS.');
+
+  const u = await BV.user();
+  add(true, u ? 'Sudah login sebagai ' + u.email : 'Belum login (normal kalau kamu belum masuk)');
+  if (u) {
+    const p = await sb.from('profiles').select('full_name, student_verified, coins').single();
+    if (p.error) add(false, 'Profil tidak terbaca: ' + p.error.message, 'Akun ini mungkin dibuat sebelum skrip SQL dijalankan.');
+    else add(true, 'Profil: ' + p.data.full_name + ' · pelajar terverifikasi: ' + p.data.student_verified + ' · koin: ' + p.data.coins);
+  }
+})();
+</script>
+</body>
+</html>
